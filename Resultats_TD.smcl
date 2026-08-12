@@ -1,0 +1,3811 @@
+{smcl}
+{com}{sf}{ul off}{txt}{.-}
+      name:  {res}<unnamed>
+       {txt}log:  {res}C:\Users\hp\Documents\STATA\Resultats_TD.smcl
+  {txt}log type:  {res}smcl
+ {txt}opened on:  {res}15 Feb 2026, 10:12:19
+{txt}
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. *2.1. Importation
+. import excel using "Base123456", sheet("Feuille5") firstrow clear
+{res}{text}(13 vars, 500 obs)
+
+{com}. save "Feuille5.dta", replace
+{txt}{p 0 4 2}
+(file {bf}
+Feuille5.dta{rm}
+not found)
+{p_end}
+{p 0 4 2}
+file {bf}
+Feuille5.dta{rm}
+saved
+{p_end}
+
+{com}. 
+. *2.2. Chargement 
+. * Méthode 1 : Chemin absolu
+. use "`Donnees'Base6", clear
+{txt}
+{com}. * Méthode 2 : Chemin relatif
+. use "Base6", clear
+{txt}
+{com}. * Méthode 3 et 4 : Interface graphique (à faire manuellement)
+. * 3. Double-clic sur le fichier
+. * 4. File > Open
+. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. *2.3. Overview 
+. * Méthode 1 : Browse (visualisation)
+. browse
+{txt}
+{com}. * Méthode 2 : Edit (édition)
+. edit
+{txt}
+{com}. * Méthode 3 : List (affichage console)
+. list in 1/5
+
+     {txt}{c TLC}{hline 10}{c TT}{hline 6}{c TT}{hline 8}{c TT}{hline 5}{c TT}{hline 8}{c TT}{hline 10}{c TT}{hline 7}{c TT}{hline 11}{c TT}{hline 7}{c TT}{hline 10}{c TT}{hline 9}{c TRC}
+  1. {c |} identi~t {c |} sexe {c |} classe {c |} age {c |} niveau {c |} situat~n {c |} note1 {c |}  activite {c |} tabac {c |} experi~e {c |} ivresse {c |}
+     {c |} {res}   11500 {txt}{c |} {res}   1 {txt}{c |} {res}     4 {txt}{c |} {res} 13 {txt}{c |} {res}     3 {txt}{c |} {res}       2 {txt}{c |} {res} 12.2 {txt}{c |} {res}43.232006 {txt}{c |} {res}    1 {txt}{c |} {res}       1 {txt}{c |} {res}      0 {txt}{c |}
+     {c LT}{hline 10}{c BT}{hline 6}{c BT}{hline 8}{c BT}{hline 5}{c BT}{hline 8}{c BT}{hline 1}{c TT}{hline 8}{c BT}{hline 7}{c BT}{hline 11}{c BT}{hline 1}{c TT}{hline 5}{c BT}{hline 10}{c BT}{hline 9}{c RT}
+     {c |}                        alcool             {c |}            note2             {c |}            N             {c |}
+     {c |}            {res}Moins de 10 usages             {txt}{c |}            {res}12.94             {txt}{c |}            {res}.             {txt}{c |}
+     {c BLC}{hline 43}{c BT}{hline 30}{c BT}{hline 26}{c BRC}
+
+     {c TLC}{hline 10}{c TT}{hline 6}{c TT}{hline 8}{c TT}{hline 5}{c TT}{hline 8}{c TT}{hline 10}{c TT}{hline 7}{c TT}{hline 11}{c TT}{hline 7}{c TT}{hline 10}{c TT}{hline 9}{c TRC}
+  2. {c |} identi~t {c |} sexe {c |} classe {c |} age {c |} niveau {c |} situat~n {c |} note1 {c |}  activite {c |} tabac {c |} experi~e {c |} ivresse {c |}
+     {c |} {res}   11501 {txt}{c |} {res}   1 {txt}{c |} {res}     5 {txt}{c |} {res}140 {txt}{c |} {res}     2 {txt}{c |} {res}       1 {txt}{c |} {res}12.55 {txt}{c |} {res}28.727064 {txt}{c |} {res}    0 {txt}{c |} {res}       1 {txt}{c |} {res}      0 {txt}{c |}
+     {c LT}{hline 10}{c BT}{hline 6}{c BT}{hline 8}{c BT}{hline 5}{c BT}{hline 8}{c BT}{hline 1}{c TT}{hline 8}{c BT}{hline 7}{c BT}{hline 11}{c BT}{hline 1}{c TT}{hline 5}{c BT}{hline 10}{c BT}{hline 9}{c RT}
+     {c |}                        alcool             {c |}            note2             {c |}            N             {c |}
+     {c |}            {res}Moins de 10 usages             {txt}{c |}            {res}14.72             {txt}{c |}            {res}.             {txt}{c |}
+     {c BLC}{hline 43}{c BT}{hline 30}{c BT}{hline 26}{c BRC}
+
+     {c TLC}{hline 10}{c TT}{hline 6}{c TT}{hline 8}{c TT}{hline 5}{c TT}{hline 8}{c TT}{hline 10}{c TT}{hline 7}{c TT}{hline 11}{c TT}{hline 7}{c TT}{hline 10}{c TT}{hline 9}{c TRC}
+  3. {c |} identi~t {c |} sexe {c |} classe {c |} age {c |} niveau {c |} situat~n {c |} note1 {c |}  activite {c |} tabac {c |} experi~e {c |} ivresse {c |}
+     {c |} {res}   11502 {txt}{c |} {res}   0 {txt}{c |} {res}     6 {txt}{c |} {res} 12 {txt}{c |} {res}     2 {txt}{c |} {res}       3 {txt}{c |} {res}12.17 {txt}{c |} {res}     1900 {txt}{c |} {res}    0 {txt}{c |} {res}       1 {txt}{c |} {res}      1 {txt}{c |}
+     {c LT}{hline 10}{c BT}{hline 6}{c BT}{hline 8}{c BT}{hline 5}{c BT}{hline 8}{c BT}{hline 1}{c TT}{hline 8}{c BT}{hline 7}{c BT}{hline 11}{c BT}{hline 1}{c TT}{hline 5}{c BT}{hline 10}{c BT}{hline 9}{c RT}
+     {c |}                        alcool             {c |}            note2             {c |}            N             {c |}
+     {c |}            {res}Moins de 10 usages             {txt}{c |}            {res}13.66             {txt}{c |}            {res}.             {txt}{c |}
+     {c BLC}{hline 43}{c BT}{hline 30}{c BT}{hline 26}{c BRC}
+
+     {c TLC}{hline 10}{c TT}{hline 6}{c TT}{hline 8}{c TT}{hline 5}{c TT}{hline 8}{c TT}{hline 10}{c TT}{hline 7}{c TT}{hline 11}{c TT}{hline 7}{c TT}{hline 10}{c TT}{hline 9}{c TRC}
+  4. {c |} identi~t {c |} sexe {c |} classe {c |} age {c |} niveau {c |} situat~n {c |} note1 {c |}  activite {c |} tabac {c |} experi~e {c |} ivresse {c |}
+     {c |} {res}   11503 {txt}{c |} {res}   0 {txt}{c |} {res}     4 {txt}{c |} {res} 13 {txt}{c |} {res}     2 {txt}{c |} {res}       1 {txt}{c |} {res}12.83 {txt}{c |} {res}24.310804 {txt}{c |} {res}    0 {txt}{c |} {res}       1 {txt}{c |} {res}      1 {txt}{c |}
+     {c LT}{hline 10}{c BT}{hline 6}{c BT}{hline 8}{c BT}{hline 5}{c BT}{hline 8}{c BT}{hline 1}{c TT}{hline 8}{c BT}{hline 7}{c BT}{hline 11}{c BT}{hline 1}{c TT}{hline 5}{c BT}{hline 10}{c BT}{hline 9}{c RT}
+     {c |}                        alcool             {c |}            note2             {c |}            N             {c |}
+     {c |}            {res}Moins de 10 usages             {txt}{c |}            {res}14.98             {txt}{c |}            {res}.             {txt}{c |}
+     {c BLC}{hline 43}{c BT}{hline 30}{c BT}{hline 26}{c BRC}
+
+     {c TLC}{hline 10}{c TT}{hline 6}{c TT}{hline 8}{c TT}{hline 5}{c TT}{hline 8}{c TT}{hline 10}{c TT}{hline 7}{c TT}{hline 11}{c TT}{hline 7}{c TT}{hline 10}{c TT}{hline 9}{c TRC}
+  5. {c |} identi~t {c |} sexe {c |} classe {c |} age {c |} niveau {c |} situat~n {c |} note1 {c |}  activite {c |} tabac {c |} experi~e {c |} ivresse {c |}
+     {c |} {res}   11504 {txt}{c |} {res}   0 {txt}{c |} {res}     3 {txt}{c |} {res} 15 {txt}{c |} {res}     2 {txt}{c |} {res}       1 {txt}{c |} {res}11.64 {txt}{c |} {res}28.305847 {txt}{c |} {res}    8 {txt}{c |} {res}       1 {txt}{c |} {res}      0 {txt}{c |}
+     {c LT}{hline 10}{c BT}{hline 6}{c BT}{hline 8}{c BT}{hline 5}{c BT}{hline 8}{c BT}{hline 1}{c TT}{hline 8}{c BT}{hline 7}{c BT}{hline 11}{c BT}{hline 1}{c TT}{hline 5}{c BT}{hline 10}{c BT}{hline 9}{c RT}
+     {c |}                        alcool             {c |}            note2             {c |}            N             {c |}
+     {c |}            {res}Moins de 10 usages             {txt}{c |}            {res}14.92             {txt}{c |}            {res}.             {txt}{c |}
+     {c BLC}{hline 43}{c BT}{hline 30}{c BT}{hline 26}{c BRC}
+
+{com}. * Description de la base
+. describe
+
+{txt}Contains data from {res}Base6.dta
+{txt} Observations:{res}           148                  
+{txt}    Variables:{res}            14                  15 Feb 2025 12:19
+{txt}{hline}
+Variable      Storage   Display    Value
+    name         type    format    label      Variable label
+{hline}
+{p 0 48}{res}{bind:identifiant    }{txt}{bind: int     }{bind:{txt}%10.0g    }{space 1}{bind:         }{bind:  }{res}{res}identifiant{p_end}
+{p 0 48}{bind:sexe           }{txt}{bind: byte    }{bind:{txt}%10.0g    }{space 1}{bind:         }{bind:  }{res}{res}sexe{p_end}
+{p 0 48}{bind:classe         }{txt}{bind: byte    }{bind:{txt}%10.0g    }{space 1}{bind:         }{bind:  }{res}{res}classe{p_end}
+{p 0 48}{bind:age            }{txt}{bind: int     }{bind:{txt}%10.0g    }{space 1}{bind:         }{bind:  }{res}{res}age{p_end}
+{p 0 48}{bind:niveau         }{txt}{bind: byte    }{bind:{txt}%10.0g    }{space 1}{bind:         }{bind:  }{res}{res}niveau{p_end}
+{p 0 48}{bind:situation      }{txt}{bind: byte    }{bind:{txt}%10.0g    }{space 1}{bind:         }{bind:  }{res}{res}situation{p_end}
+{p 0 48}{bind:note1          }{txt}{bind: double  }{bind:{txt}%10.0g    }{space 1}{bind:         }{bind:  }{res}{res}note1{p_end}
+{p 0 48}{bind:activite       }{txt}{bind: double  }{bind:{txt}%10.0g    }{space 1}{bind:         }{bind:  }{res}{res}activite{p_end}
+{p 0 48}{bind:tabac          }{txt}{bind: byte    }{bind:{txt}%10.0g    }{space 1}{bind:         }{bind:  }{res}{res}tabac{p_end}
+{p 0 48}{bind:experience     }{txt}{bind: byte    }{bind:{txt}%10.0g    }{space 1}{bind:         }{bind:  }{res}{res}experience{p_end}
+{p 0 48}{bind:ivresse        }{txt}{bind: byte    }{bind:{txt}%10.0g    }{space 1}{bind:         }{bind:  }{res}{res}ivresse{p_end}
+{p 0 48}{bind:alcool         }{txt}{bind: str23   }{bind:{txt}%23s      }{space 1}{bind:         }{bind:  }{res}{res}alcool{p_end}
+{p 0 48}{bind:note2          }{txt}{bind: double  }{bind:{txt}%10.0g    }{space 1}{bind:         }{bind:  }{res}{res}note2{p_end}
+{p 0 48}{bind:N              }{txt}{bind: byte    }{bind:{txt}%10.0g    }{space 1}{bind:         }{bind:  }{res}{res}{p_end}
+{txt}{hline}
+Sorted by: 
+
+{com}. * Afficher la 20ième ligne
+. list in 20
+
+     {txt}{c TLC}{hline 10}{c TT}{hline 6}{c TT}{hline 8}{c TT}{hline 5}{c TT}{hline 8}{c TT}{hline 10}{c TT}{hline 7}{c TT}{hline 11}{c TT}{hline 7}{c TT}{hline 10}{c TT}{hline 9}{c TRC}
+ 20. {c |} identi~t {c |} sexe {c |} classe {c |} age {c |} niveau {c |} situat~n {c |} note1 {c |}  activite {c |} tabac {c |} experi~e {c |} ivresse {c |}
+     {c |} {res}   11519 {txt}{c |} {res}   0 {txt}{c |} {res}     4 {txt}{c |} {res} 14 {txt}{c |} {res}     3 {txt}{c |} {res}       1 {txt}{c |} {res}10.56 {txt}{c |} {res}15.541275 {txt}{c |} {res}    0 {txt}{c |} {res}       1 {txt}{c |} {res}      0 {txt}{c |}
+     {c LT}{hline 10}{c BT}{hline 6}{c BT}{hline 8}{c BT}{hline 5}{c BT}{hline 8}{c BT}{hline 1}{c TT}{hline 8}{c BT}{hline 7}{c BT}{hline 11}{c BT}{hline 1}{c TT}{hline 5}{c BT}{hline 10}{c BT}{hline 9}{c RT}
+     {c |}                        alcool             {c |}            note2             {c |}            N             {c |}
+     {c |}            {res}Moins de 10 usages             {txt}{c |}            {res}11.71             {txt}{c |}            {res}.             {txt}{c |}
+     {c BLC}{hline 43}{c BT}{hline 30}{c BT}{hline 26}{c BRC}
+
+{com}. * Afficher les 10 premières lignes
+. list in 1/10
+
+     {txt}{c TLC}{hline 10}{c TT}{hline 6}{c TT}{hline 8}{c TT}{hline 5}{c TT}{hline 8}{c TT}{hline 10}{c TT}{hline 7}{c TT}{hline 11}{c TT}{hline 7}{c TT}{hline 10}{c TT}{hline 9}{c TRC}
+  1. {c |} identi~t {c |} sexe {c |} classe {c |} age {c |} niveau {c |} situat~n {c |} note1 {c |}  activite {c |} tabac {c |} experi~e {c |} ivresse {c |}
+     {c |} {res}   11500 {txt}{c |} {res}   1 {txt}{c |} {res}     4 {txt}{c |} {res} 13 {txt}{c |} {res}     3 {txt}{c |} {res}       2 {txt}{c |} {res} 12.2 {txt}{c |} {res}43.232006 {txt}{c |} {res}    1 {txt}{c |} {res}       1 {txt}{c |} {res}      0 {txt}{c |}
+     {c LT}{hline 10}{c BT}{hline 6}{c BT}{hline 8}{c BT}{hline 5}{c BT}{hline 8}{c BT}{hline 1}{c TT}{hline 8}{c BT}{hline 7}{c BT}{hline 11}{c BT}{hline 1}{c TT}{hline 5}{c BT}{hline 10}{c BT}{hline 9}{c RT}
+     {c |}                        alcool             {c |}            note2             {c |}            N             {c |}
+     {c |}            {res}Moins de 10 usages             {txt}{c |}            {res}12.94             {txt}{c |}            {res}.             {txt}{c |}
+     {c BLC}{hline 43}{c BT}{hline 30}{c BT}{hline 26}{c BRC}
+
+     {c TLC}{hline 10}{c TT}{hline 6}{c TT}{hline 8}{c TT}{hline 5}{c TT}{hline 8}{c TT}{hline 10}{c TT}{hline 7}{c TT}{hline 11}{c TT}{hline 7}{c TT}{hline 10}{c TT}{hline 9}{c TRC}
+  2. {c |} identi~t {c |} sexe {c |} classe {c |} age {c |} niveau {c |} situat~n {c |} note1 {c |}  activite {c |} tabac {c |} experi~e {c |} ivresse {c |}
+     {c |} {res}   11501 {txt}{c |} {res}   1 {txt}{c |} {res}     5 {txt}{c |} {res}140 {txt}{c |} {res}     2 {txt}{c |} {res}       1 {txt}{c |} {res}12.55 {txt}{c |} {res}28.727064 {txt}{c |} {res}    0 {txt}{c |} {res}       1 {txt}{c |} {res}      0 {txt}{c |}
+     {c LT}{hline 10}{c BT}{hline 6}{c BT}{hline 8}{c BT}{hline 5}{c BT}{hline 8}{c BT}{hline 1}{c TT}{hline 8}{c BT}{hline 7}{c BT}{hline 11}{c BT}{hline 1}{c TT}{hline 5}{c BT}{hline 10}{c BT}{hline 9}{c RT}
+     {c |}                        alcool             {c |}            note2             {c |}            N             {c |}
+     {c |}            {res}Moins de 10 usages             {txt}{c |}            {res}14.72             {txt}{c |}            {res}.             {txt}{c |}
+     {c BLC}{hline 43}{c BT}{hline 30}{c BT}{hline 26}{c BRC}
+
+     {c TLC}{hline 10}{c TT}{hline 6}{c TT}{hline 8}{c TT}{hline 5}{c TT}{hline 8}{c TT}{hline 10}{c TT}{hline 7}{c TT}{hline 11}{c TT}{hline 7}{c TT}{hline 10}{c TT}{hline 9}{c TRC}
+  3. {c |} identi~t {c |} sexe {c |} classe {c |} age {c |} niveau {c |} situat~n {c |} note1 {c |}  activite {c |} tabac {c |} experi~e {c |} ivresse {c |}
+     {c |} {res}   11502 {txt}{c |} {res}   0 {txt}{c |} {res}     6 {txt}{c |} {res} 12 {txt}{c |} {res}     2 {txt}{c |} {res}       3 {txt}{c |} {res}12.17 {txt}{c |} {res}     1900 {txt}{c |} {res}    0 {txt}{c |} {res}       1 {txt}{c |} {res}      1 {txt}{c |}
+     {c LT}{hline 10}{c BT}{hline 6}{c BT}{hline 8}{c BT}{hline 5}{c BT}{hline 8}{c BT}{hline 1}{c TT}{hline 8}{c BT}{hline 7}{c BT}{hline 11}{c BT}{hline 1}{c TT}{hline 5}{c BT}{hline 10}{c BT}{hline 9}{c RT}
+     {c |}                        alcool             {c |}            note2             {c |}            N             {c |}
+     {c |}            {res}Moins de 10 usages             {txt}{c |}            {res}13.66             {txt}{c |}            {res}.             {txt}{c |}
+     {c BLC}{hline 43}{c BT}{hline 30}{c BT}{hline 26}{c BRC}
+
+     {c TLC}{hline 10}{c TT}{hline 6}{c TT}{hline 8}{c TT}{hline 5}{c TT}{hline 8}{c TT}{hline 10}{c TT}{hline 7}{c TT}{hline 11}{c TT}{hline 7}{c TT}{hline 10}{c TT}{hline 9}{c TRC}
+  4. {c |} identi~t {c |} sexe {c |} classe {c |} age {c |} niveau {c |} situat~n {c |} note1 {c |}  activite {c |} tabac {c |} experi~e {c |} ivresse {c |}
+     {c |} {res}   11503 {txt}{c |} {res}   0 {txt}{c |} {res}     4 {txt}{c |} {res} 13 {txt}{c |} {res}     2 {txt}{c |} {res}       1 {txt}{c |} {res}12.83 {txt}{c |} {res}24.310804 {txt}{c |} {res}    0 {txt}{c |} {res}       1 {txt}{c |} {res}      1 {txt}{c |}
+     {c LT}{hline 10}{c BT}{hline 6}{c BT}{hline 8}{c BT}{hline 5}{c BT}{hline 8}{c BT}{hline 1}{c TT}{hline 8}{c BT}{hline 7}{c BT}{hline 11}{c BT}{hline 1}{c TT}{hline 5}{c BT}{hline 10}{c BT}{hline 9}{c RT}
+     {c |}                        alcool             {c |}            note2             {c |}            N             {c |}
+     {c |}            {res}Moins de 10 usages             {txt}{c |}            {res}14.98             {txt}{c |}            {res}.             {txt}{c |}
+     {c BLC}{hline 43}{c BT}{hline 30}{c BT}{hline 26}{c BRC}
+
+     {c TLC}{hline 10}{c TT}{hline 6}{c TT}{hline 8}{c TT}{hline 5}{c TT}{hline 8}{c TT}{hline 10}{c TT}{hline 7}{c TT}{hline 11}{c TT}{hline 7}{c TT}{hline 10}{c TT}{hline 9}{c TRC}
+  5. {c |} identi~t {c |} sexe {c |} classe {c |} age {c |} niveau {c |} situat~n {c |} note1 {c |}  activite {c |} tabac {c |} experi~e {c |} ivresse {c |}
+     {c |} {res}   11504 {txt}{c |} {res}   0 {txt}{c |} {res}     3 {txt}{c |} {res} 15 {txt}{c |} {res}     2 {txt}{c |} {res}       1 {txt}{c |} {res}11.64 {txt}{c |} {res}28.305847 {txt}{c |} {res}    8 {txt}{c |} {res}       1 {txt}{c |} {res}      0 {txt}{c |}
+     {c LT}{hline 10}{c BT}{hline 6}{c BT}{hline 8}{c BT}{hline 5}{c BT}{hline 8}{c BT}{hline 1}{c TT}{hline 8}{c BT}{hline 7}{c BT}{hline 11}{c BT}{hline 1}{c TT}{hline 5}{c BT}{hline 10}{c BT}{hline 9}{c RT}
+     {c |}                        alcool             {c |}            note2             {c |}            N             {c |}
+     {c |}            {res}Moins de 10 usages             {txt}{c |}            {res}14.92             {txt}{c |}            {res}.             {txt}{c |}
+     {c BLC}{hline 43}{c BT}{hline 30}{c BT}{hline 26}{c BRC}
+
+     {c TLC}{hline 10}{c TT}{hline 6}{c TT}{hline 8}{c TT}{hline 5}{c TT}{hline 8}{c TT}{hline 10}{c TT}{hline 7}{c TT}{hline 11}{c TT}{hline 7}{c TT}{hline 10}{c TT}{hline 9}{c TRC}
+  6. {c |} identi~t {c |} sexe {c |} classe {c |} age {c |} niveau {c |} situat~n {c |} note1 {c |}  activite {c |} tabac {c |} experi~e {c |} ivresse {c |}
+     {c |} {res}   11505 {txt}{c |} {res}   0 {txt}{c |} {res}     3 {txt}{c |} {res} 15 {txt}{c |} {res}     3 {txt}{c |} {res}       1 {txt}{c |} {res}12.46 {txt}{c |} {res}30.212255 {txt}{c |} {res}    0 {txt}{c |} {res}       1 {txt}{c |} {res}      0 {txt}{c |}
+     {c LT}{hline 10}{c BT}{hline 6}{c BT}{hline 8}{c BT}{hline 5}{c BT}{hline 8}{c BT}{hline 1}{c TT}{hline 8}{c BT}{hline 7}{c BT}{hline 11}{c BT}{hline 1}{c TT}{hline 5}{c BT}{hline 10}{c BT}{hline 9}{c RT}
+     {c |}                        alcool             {c |}            note2             {c |}            N             {c |}
+     {c |}            {res}Moins de 10 usages             {txt}{c |}            {res}15.88             {txt}{c |}            {res}.             {txt}{c |}
+     {c BLC}{hline 43}{c BT}{hline 30}{c BT}{hline 26}{c BRC}
+
+     {c TLC}{hline 10}{c TT}{hline 6}{c TT}{hline 8}{c TT}{hline 5}{c TT}{hline 8}{c TT}{hline 10}{c TT}{hline 7}{c TT}{hline 11}{c TT}{hline 7}{c TT}{hline 10}{c TT}{hline 9}{c TRC}
+  7. {c |} identi~t {c |} sexe {c |} classe {c |} age {c |} niveau {c |} situat~n {c |} note1 {c |}  activite {c |} tabac {c |} experi~e {c |} ivresse {c |}
+     {c |} {res}   11506 {txt}{c |} {res}   0 {txt}{c |} {res}     5 {txt}{c |} {res} 13 {txt}{c |} {res}     2 {txt}{c |} {res}       1 {txt}{c |} {res}14.67 {txt}{c |} {res}37.363724 {txt}{c |} {res}    0 {txt}{c |} {res}       1 {txt}{c |} {res}      0 {txt}{c |}
+     {c LT}{hline 10}{c BT}{hline 6}{c BT}{hline 8}{c BT}{hline 5}{c BT}{hline 8}{c BT}{hline 1}{c TT}{hline 8}{c BT}{hline 7}{c BT}{hline 11}{c BT}{hline 1}{c TT}{hline 5}{c BT}{hline 10}{c BT}{hline 9}{c RT}
+     {c |}                        alcool             {c |}            note2             {c |}            N             {c |}
+     {c |}            {res}Moins de 10 usages             {txt}{c |}            {res}14.83             {txt}{c |}            {res}.             {txt}{c |}
+     {c BLC}{hline 43}{c BT}{hline 30}{c BT}{hline 26}{c BRC}
+
+     {c TLC}{hline 10}{c TT}{hline 6}{c TT}{hline 8}{c TT}{hline 5}{c TT}{hline 8}{c TT}{hline 10}{c TT}{hline 7}{c TT}{hline 11}{c TT}{hline 7}{c TT}{hline 10}{c TT}{hline 9}{c TRC}
+  8. {c |} identi~t {c |} sexe {c |} classe {c |} age {c |} niveau {c |} situat~n {c |} note1 {c |}  activite {c |} tabac {c |} experi~e {c |} ivresse {c |}
+     {c |} {res}   11507 {txt}{c |} {res}   0 {txt}{c |} {res}     6 {txt}{c |} {res} 12 {txt}{c |} {res}     2 {txt}{c |} {res}       1 {txt}{c |} {res} 15.9 {txt}{c |} {res}22.911659 {txt}{c |} {res}    0 {txt}{c |} {res}       1 {txt}{c |} {res}      1 {txt}{c |}
+     {c LT}{hline 10}{c BT}{hline 6}{c BT}{hline 8}{c BT}{hline 5}{c BT}{hline 8}{c BT}{hline 1}{c TT}{hline 8}{c BT}{hline 7}{c BT}{hline 11}{c BT}{hline 1}{c TT}{hline 5}{c BT}{hline 10}{c BT}{hline 9}{c RT}
+     {c |}                        alcool             {c |}            note2             {c |}            N             {c |}
+     {c |}            {res}Moins de 10 usages             {txt}{c |}            {res}13.98             {txt}{c |}            {res}.             {txt}{c |}
+     {c BLC}{hline 43}{c BT}{hline 30}{c BT}{hline 26}{c BRC}
+
+     {c TLC}{hline 10}{c TT}{hline 6}{c TT}{hline 8}{c TT}{hline 5}{c TT}{hline 8}{c TT}{hline 10}{c TT}{hline 7}{c TT}{hline 11}{c TT}{hline 7}{c TT}{hline 10}{c TT}{hline 9}{c TRC}
+  9. {c |} identi~t {c |} sexe {c |} classe {c |} age {c |} niveau {c |} situat~n {c |} note1 {c |}  activite {c |} tabac {c |} experi~e {c |} ivresse {c |}
+     {c |} {res}   11508 {txt}{c |} {res}   0 {txt}{c |} {res}     6 {txt}{c |} {res} 12 {txt}{c |} {res}     3 {txt}{c |} {res}       1 {txt}{c |} {res}13.05 {txt}{c |} {res}42.206154 {txt}{c |} {res}    0 {txt}{c |} {res}       1 {txt}{c |} {res}      0 {txt}{c |}
+     {c LT}{hline 10}{c BT}{hline 6}{c BT}{hline 8}{c BT}{hline 5}{c BT}{hline 8}{c BT}{hline 1}{c TT}{hline 8}{c BT}{hline 7}{c BT}{hline 11}{c BT}{hline 1}{c TT}{hline 5}{c BT}{hline 10}{c BT}{hline 9}{c RT}
+     {c |}                        alcool             {c |}            note2             {c |}            N             {c |}
+     {c |}            {res}Moins de 10 usages             {txt}{c |}            {res}13.38             {txt}{c |}            {res}.             {txt}{c |}
+     {c BLC}{hline 43}{c BT}{hline 30}{c BT}{hline 26}{c BRC}
+
+     {c TLC}{hline 10}{c TT}{hline 6}{c TT}{hline 8}{c TT}{hline 5}{c TT}{hline 8}{c TT}{hline 10}{c TT}{hline 7}{c TT}{hline 11}{c TT}{hline 7}{c TT}{hline 10}{c TT}{hline 9}{c TRC}
+ 10. {c |} identi~t {c |} sexe {c |} classe {c |} age {c |} niveau {c |} situat~n {c |} note1 {c |}  activite {c |} tabac {c |} experi~e {c |} ivresse {c |}
+     {c |} {res}   11509 {txt}{c |} {res}   1 {txt}{c |} {res}     6 {txt}{c |} {res} 12 {txt}{c |} {res}     2 {txt}{c |} {res}       1 {txt}{c |} {res}14.47 {txt}{c |} {res}20.183559 {txt}{c |} {res}    0 {txt}{c |} {res}       1 {txt}{c |} {res}      0 {txt}{c |}
+     {c LT}{hline 10}{c BT}{hline 6}{c BT}{hline 8}{c BT}{hline 5}{c BT}{hline 8}{c BT}{hline 1}{c TT}{hline 8}{c BT}{hline 7}{c BT}{hline 11}{c BT}{hline 1}{c TT}{hline 5}{c BT}{hline 10}{c BT}{hline 9}{c RT}
+     {c |}                        alcool             {c |}            note2             {c |}            N             {c |}
+     {c |}            {res}Moins de 10 usages             {txt}{c |}            {res}13.34             {txt}{c |}            {res}.             {txt}{c |}
+     {c BLC}{hline 43}{c BT}{hline 30}{c BT}{hline 26}{c BRC}
+
+{com}. * Afficher les 3 dernières variables
+. describe note2 alcool N
+
+{txt}Variable      Storage   Display    Value
+    name         type    format    label      Variable label
+{hline}
+{p 0 48}{res}{bind:note2          }{txt}{bind: double  }{bind:{txt}%10.0g    }{space 1}{bind:         }{bind:  }{res}{res}note2{p_end}
+{p 0 48}{bind:alcool         }{txt}{bind: str23   }{bind:{txt}%23s      }{space 1}{bind:         }{bind:  }{res}{res}alcool{p_end}
+{p 0 48}{bind:N              }{txt}{bind: byte    }{bind:{txt}%10.0g    }{space 1}{bind:         }{bind:  }{res}{res}{p_end}
+{txt}
+{com}. * Supprimer la colonne vide N
+. capture drop N
+{txt}
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. *2.4. Exportation/Sauvegarde 
+. export excel BASE6, replace
+{res}{txt}file {bf:BASE6.xls} saved
+
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. *3. APUREMENT DES DONNEES
+.  *3.1. Collecte des données 
+.  *3.1.1. Scénario 1 : Cas de la fusion des bases de données
+. * Charger et trier la base Se
+. use "se", clear
+{txt}
+{com}. sort identifiant
+{txt}
+{com}. save, replace
+{txt}{p 0 4 2}
+file {bf}
+se.dta{rm}
+saved
+{p_end}
+
+{com}. * Charger et trier la base Ba
+. use "Ba", clear
+{txt}
+{com}. sort identifiant
+{txt}
+{com}. save, replace
+{txt}{p 0 4 2}
+file {bf}
+Ba.dta{rm}
+saved
+{p_end}
+
+{com}. * Fusionner les deux bases sur l'identifiant
+. merge 1:1 identifiant using "se"
+{res}
+{txt}{col 5}Result{col 33}Number of obs
+{col 5}{hline 41}
+{col 5}Not matched{col 30}{res}               0
+{txt}{col 5}Matched{col 30}{res}          11,638{txt}  (_merge==3)
+{col 5}{hline 41}
+
+{com}. * Supprimer la variable _merge
+. drop _merge
+{txt}
+{com}. * Sauvegarder la base fusionnée
+. save "BaseFusion", replace
+{txt}{p 0 4 2}
+(file {bf}
+BaseFusion.dta{rm}
+not found)
+{p_end}
+{p 0 4 2}
+file {bf}
+BaseFusion.dta{rm}
+saved
+{p_end}
+
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. *3.1.2. Scénario 2 : Cas de la concaténation des bases de données 
+. * Préparation de Base1
+. use "Base1", clear
+{txt}
+{com}. destring sexe age tabac experience, replace
+{txt}sexe: all characters numeric; {res}replaced {txt}as {res}byte
+{txt}(1 missing value generated)
+{res}{txt}age: all characters numeric; {res}replaced {txt}as {res}byte
+{txt}(1 missing value generated)
+{res}{txt}tabac: all characters numeric; {res}replaced {txt}as {res}byte
+{txt}(1 missing value generated)
+{res}{txt}experience: all characters numeric; {res}replaced {txt}as {res}byte
+{txt}(1 missing value generated)
+{res}{txt}
+{com}. save, replace
+{txt}{p 0 4 2}
+file {bf}
+Base1.dta{rm}
+saved
+{p_end}
+
+{com}. * Préparation de Base2
+. use "Base2", clear
+{txt}
+{com}. destring identifiant, replace
+{txt}identifiant: all characters numeric; {res}replaced {txt}as {res}int
+{txt}
+{com}. capture rename nivo niveau
+{txt}
+{com}. save, replace
+{txt}{p 0 4 2}
+file {bf}
+Base2.dta{rm}
+saved
+{p_end}
+
+{com}. * Préparation de Base3
+. use "Base3", clear
+{txt}
+{com}. destring identifiant, replace
+{txt}identifiant: all characters numeric; {res}replaced {txt}as {res}int
+{txt}
+{com}. capture rename note note1
+{txt}
+{com}. save, replace
+{txt}{p 0 4 2}
+file {bf}
+Base3.dta{rm}
+saved
+{p_end}
+
+{com}. * Préparation de Base4
+. use "Base4", clear
+{txt}
+{com}. save, replace
+{txt}{p 0 4 2}
+file {bf}
+Base4.dta{rm}
+saved
+{p_end}
+
+{com}. * Préparation de Base5
+. use "Base5", clear
+{txt}
+{com}. save, replace
+{txt}{p 0 4 2}
+file {bf}
+Base5.dta{rm}
+saved
+{p_end}
+
+{com}. * Préparation de Base6
+. use "Base6", clear
+{txt}
+{com}. capture drop N
+{txt}
+{com}. save, replace
+{txt}{p 0 4 2}
+file {bf}
+Base6.dta{rm}
+saved
+{p_end}
+
+{com}. * Concaténation
+. use "Base1.dta", clear
+{txt}
+{com}. append using "Base2" "Base3" "Base4.dta" "Base5" "Base6"
+{txt}{p 0 7 2}
+(variable
+{bf:age} was {bf:byte}, now {bf:int} to accommodate using data's values)
+{p_end}
+
+{com}. sort identifiant
+{txt}
+{com}. save "BaseConcat", replace
+{txt}{p 0 4 2}
+(file {bf}
+BaseConcat.dta{rm}
+not found)
+{p_end}
+{p 0 4 2}
+file {bf}
+BaseConcat.dta{rm}
+saved
+{p_end}
+
+{com}. 
+. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. *3.2. GESTION DES DOUBLONS
+. *Détection des doublons
+. duplicates report identifiant
+
+{p 0 4}{txt}Duplicates in terms of {res} identifiant{p_end}
+
+{txt}{hline 10}{c TT}{hline 27}
+   Copies {c |} Observations       Surplus
+{hline 10}{c +}{hline 27}
+        1 {c |}        {res}11624             0
+        {txt}2 {c |}           {res}30            15
+{txt}{hline 10}{c BT}{hline 27}
+
+{com}. *Création d'une variable indicatrice de doublon
+. by identifiant: gen doublon = cond(_N==1, 0, _n)
+{txt}
+{com}. *Vérification des doublons
+. tab doublon
+
+    {txt}doublon {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+          0 {c |}{res}     11,624       99.74       99.74
+{txt}          1 {c |}{res}         15        0.13       99.87
+{txt}          2 {c |}{res}         15        0.13      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}     11,654      100.00
+{txt}
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. *Comptage et suppression des doublons
+. display as result "Suppression des doublons..."
+{res}Suppression des doublons...
+{txt}
+{com}. count if doublon > 1
+  {res}15
+{txt}
+{com}. local nb_doublons = r(N)
+{txt}
+{com}. drop if doublon > 1
+{txt}(15 observations deleted)
+
+{com}. drop doublon
+{txt}
+{com}. display as result "Nombre de doublons supprimés : `nb_doublons'"
+{res}Nombre de doublons supprimés : 15
+{txt}
+{com}. *Suppression des observations sans identifiant
+. display as result "Suppression des observations sans identifiant..."
+{res}Suppression des observations sans identifiant...
+{txt}
+{com}. count if identifiant == .
+  {res}1
+{txt}
+{com}. local nb_sans_id = r(N)
+{txt}
+{com}. drop if identifiant == .
+{txt}(1 observation deleted)
+
+{com}. display as result "Nombre d'observations sans identifiant supprimées : `nb_sans_id'"
+{res}Nombre d'observations sans identifiant supprimées : 1
+{txt}
+{com}. *Vérification finale de la base nettoyée
+. count
+  {res}11,638
+{txt}
+{com}. display as result "Nombre d'observations après nettoyage : " r(N)
+{res}Nombre d'observations après nettoyage : 11638
+{txt}
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. graph box age
+{res}{txt}
+{com}. graph export "C:\Users\hp\Documents\STATA\Graphiques\Graphiquesboxplot_age_avant_traitement.png", replace
+{txt}{p 0 4 2}
+(file {bf}
+C:\Users\hp\Documents\STATA\Graphiques\Graphiquesboxplot_age_avant_traitement.png{rm}
+not found)
+{p_end}
+{p 0 4 2}
+file {bf}
+C:\Users\hp\Documents\STATA\Graphiques\Graphiquesboxplot_age_avant_traitement.png{rm}
+saved as
+PNG
+format
+{p_end}
+
+{com}. replace age = . if age > 16
+{txt}(1 real change made, 1 to missing)
+
+{com}. summarize age, detail
+
+                             {txt}age
+{hline 61}
+      Percentiles      Smallest
+ 1%    {res}       11             10
+{txt} 5%    {res}       11             10
+{txt}10%    {res}       12             10       {txt}Obs         {res}     11,626
+{txt}25%    {res}       12             10       {txt}Sum of wgt. {res}     11,626
+
+{txt}50%    {res}       13                      {txt}Mean          {res} 13.17951
+                        {txt}Largest       Std. dev.     {res} 1.232616
+{txt}75%    {res}       14             16
+{txt}90%    {res}       15             16       {txt}Variance      {res} 1.519343
+{txt}95%    {res}       15             16       {txt}Skewness      {res} -.020305
+{txt}99%    {res}       15             16       {txt}Kurtosis      {res} 2.048658
+{txt}
+{com}. replace age = r(p50) if age == .
+{txt}(12 real changes made)
+
+{com}. graph box age
+{res}{txt}
+{com}. graph export "C:\Users\hp\Documents\STATA\Graphiques\boxplot_age_apres_traitement.png", replace
+{txt}{p 0 4 2}
+(file {bf}
+C:\Users\hp\Documents\STATA\Graphiques\boxplot_age_apres_traitement.png{rm}
+not found)
+{p_end}
+{p 0 4 2}
+file {bf}
+C:\Users\hp\Documents\STATA\Graphiques\boxplot_age_apres_traitement.png{rm}
+saved as
+PNG
+format
+{p_end}
+
+{com}. display as result "Valeurs extrêmes de 'age' (>16) traitées"
+{res}Valeurs extrêmes de 'age' (>16) traitées
+{txt}
+{com}. 
+. * Valeurs extrêmes - Note2
+. graph box note2
+{res}{txt}
+{com}. graph export "C:\Users\hp\Documents\STATA\Graphiques\boxplot_note2.png", replace
+{txt}{p 0 4 2}
+(file {bf}
+C:\Users\hp\Documents\STATA\Graphiques\boxplot_note2.png{rm}
+not found)
+{p_end}
+{p 0 4 2}
+file {bf}
+C:\Users\hp\Documents\STATA\Graphiques\boxplot_note2.png{rm}
+saved as
+PNG
+format
+{p_end}
+
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. * Valeurs extrêmes - Activité
+. graph box activite
+{res}{txt}
+{com}. graph export "C:\Users\hp\Documents\STATA\Graphiques\boxplot_activite_avant_traitement.png", replace
+{txt}{p 0 4 2}
+(file {bf}
+C:\Users\hp\Documents\STATA\Graphiques\boxplot_activite_avant_traitement.png{rm}
+not found)
+{p_end}
+{p 0 4 2}
+file {bf}
+C:\Users\hp\Documents\STATA\Graphiques\boxplot_activite_avant_traitement.png{rm}
+saved as
+PNG
+format
+{p_end}
+
+{com}. replace activite = . if activite > 61.98546
+{txt}(1 real change made, 1 to missing)
+
+{com}. summarize activite, detail
+
+                          {txt}activite
+{hline 61}
+      Percentiles      Smallest
+ 1%    {res} 4.145043       .7706548
+{txt} 5%    {res}  8.78683       .7864812
+{txt}10%    {res}  12.8496       .9958211       {txt}Obs         {res}     11,637
+{txt}25%    {res} 18.32101       1.071309       {txt}Sum of wgt. {res}     11,637
+
+{txt}50%    {res} 23.28795                      {txt}Mean          {res} 23.54067
+                        {txt}Largest       Std. dev.     {res} 8.504356
+{txt}75%    {res}  28.7221        58.3664
+{txt}90%    {res} 34.37342       59.26327       {txt}Variance      {res} 72.32408
+{txt}95%    {res} 37.97349       60.53485       {txt}Skewness      {res} .1969471
+{txt}99%    {res} 45.17201       61.98546       {txt}Kurtosis      {res} 3.403928
+{txt}
+{com}. replace activite = r(p50) if activite == .
+{txt}(1 real change made)
+
+{com}. graph box activite
+{res}{txt}
+{com}. graph export "C:\Users\hp\Documents\STATA\Graphiques\boxplot_activite_apres_traitement.png", replace
+{txt}{p 0 4 2}
+(file {bf}
+C:\Users\hp\Documents\STATA\Graphiques\boxplot_activite_apres_traitement.png{rm}
+not found)
+{p_end}
+{p 0 4 2}
+file {bf}
+C:\Users\hp\Documents\STATA\Graphiques\boxplot_activite_apres_traitement.png{rm}
+saved as
+PNG
+format
+{p_end}
+
+{com}. display as result "Valeurs extrêmes de 'activite' traitées"
+{res}Valeurs extrêmes de 'activite' traitées
+{txt}
+{com}. 
+. * Valeurs aberrantes - Tabac
+. replace tabac = 0 if tabac == 8
+{txt}(1 real change made)
+
+{com}. display as result "Valeurs aberrantes de 'tabac' (=8) remplacées par 0"
+{res}Valeurs aberrantes de 'tabac' (=8) remplacées par 0
+{txt}
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. * 3.4. Encodage des variables, attribution des labels et des étiquettes
+. 
+. * Sexe
+. count if missing(sexe) 
+  {res}0
+{txt}
+{com}. capture label drop sexe
+{txt}
+{com}. label define sexe 0 "garçon"
+{txt}
+{com}. label define sexe 1 "fille", add
+{txt}
+{com}. label value sexe sexe
+{txt}
+{com}. recode sexe (0=1 "garçon") (1=2 "fille"), gen(sexe_chart) label(sexe_chart)
+{txt}(11638 differences between {bf:sexe} and {bf:sexe_chart})
+
+{com}. drop sexe
+{txt}
+{com}. rename sexe_chart sexe
+{res}{txt}
+{com}. label variable sexe "Sexe de l'élève"
+{txt}
+{com}. 
+. * Age
+. count if missing(age)
+  {res}0
+{txt}
+{com}. label variable age "Age de l'élève en année révolue"
+{txt}
+{com}. recode age (10/12=0 "Moins de 13 ans") (13/16=1 "Plus de 13 ans"), gen(classe_age) label(classe_age)
+{txt}(11638 differences between {bf:age} and {bf:classe_age})
+
+{com}. recode classe_age (0=1 "Moins de 13 ans") (1=2 "Plus de 13 ans"), gen(classe_age_chart) label(classe_age_chart)
+{txt}(11638 differences between {bf:classe_age} and {bf:classe_age_chart})
+
+{com}. drop classe_age
+{txt}
+{com}. rename classe_age_chart classe_age
+{res}{txt}
+{com}. label variable classe_age "Classe d'âge de l'élève" 
+{txt}
+{com}. 
+. * Classe
+. count if missing(classe)
+  {res}0
+{txt}
+{com}. capture label drop classe
+{txt}
+{com}. label define classe 3 "Troisième" 4 "Quatrième" 5 "Cinquième" 6 "Sixième"
+{txt}
+{com}. label value classe classe
+{txt}
+{com}. label variable classe "Classe que fait actuellement l'élève"
+{txt}
+{com}. 
+. * Niveau
+. count if missing(niveau)
+  {res}0
+{txt}
+{com}. capture label drop niveau
+{txt}
+{com}. label define niveau 1 "Défavorisé" 2 "Intermédiaire" 3 "Favorisé"
+{txt}
+{com}. label value niveau niveau
+{txt}
+{com}. label variable niveau "Niveau social des parents de l'élève"
+{txt}
+{com}. 
+. * Situation
+. count if missing(situation)
+  {res}0
+{txt}
+{com}. capture label drop situation
+{txt}
+{com}. label define situation 1 "Nucléaire" 2 "Recompensée" 3 "Monoparentale"
+{txt}
+{com}. label value situation situation
+{txt}
+{com}. label variable situation  "Situation familliale de l'élève"
+{txt}
+{com}. 
+. * Activité
+. count if missing(activite)
+  {res}0
+{txt}
+{com}. label variable activite "Nombre d'heure de sport par mois effectué par l'élève"
+{txt}
+{com}. 
+. *Tabac
+. count if missing(tabac)
+  {res}0
+{txt}
+{com}. capture label drop tabac
+{txt}
+{com}. label define tabac 0 "Non fumeur" 1 "Fumeur"
+{txt}
+{com}. label value tabac tabac
+{txt}
+{com}. recode tabac (0=1 "Non fumeur") (1=2 "Fumeur"), gen(tabac_chart) label(tabac_chart)
+{txt}(11638 differences between {bf:tabac} and {bf:tabac_chart})
+
+{com}. drop tabac
+{txt}
+{com}. rename tabac_chart tabac
+{res}{txt}
+{com}. label variable tabac "Tabagisme quotidien de l'élève"
+{txt}
+{com}. 
+. 
+. *Experience
+. count if missing(experience)
+  {res}0
+{txt}
+{com}. capture label drop experience
+{txt}
+{com}. label define experience 0 "Oui" 1 "Aucune"
+{txt}
+{com}. label value experience experience
+{txt}
+{com}. recode experience (0=1 "Oui") (1=2 "Aucune"), gen(experience_chart) label(experience_chart)
+{txt}(11638 differences between {bf:experience} and {bf:experience_chart})
+
+{com}. drop experience
+{txt}
+{com}. rename experience_chart experience
+{res}{txt}
+{com}. label variable experience "Expérimentation des boissons alcoolisées par l'élève"
+{txt}
+{com}. 
+. *Ivresse
+. count if missing(ivresse)
+  {res}0
+{txt}
+{com}. capture label drop ivresse
+{txt}
+{com}. label define ivresse 0 "Oui" 1 "Jamais"
+{txt}
+{com}. label value ivresse ivresse
+{txt}
+{com}. recode ivresse (0=1 "Oui") (1=2 "Jamais"), gen(ivresse_chart) label(ivresse_chart)
+{txt}(11638 differences between {bf:ivresse} and {bf:ivresse_chart})
+
+{com}. drop ivresse
+{txt}
+{com}. rename ivresse_chart ivresse
+{res}{txt}
+{com}. label variable ivresse "L'élève a t-il déjà été ivre au cours de sa vie?"
+{txt}
+{com}. 
+. *Alcool
+. 
+. count if missing(alcool)
+  {res}0
+{txt}
+{com}. encode alcool, gen(Alcool1)
+{txt}
+{com}. recode Alcool (1=0 "Moins de 10 usages") (2=1 "Plus de 10 usages"), gen(Alcool2) label(Alcool2)
+{txt}(11638 differences between {bf:Alcool1} and {bf:Alcool2})
+
+{com}. drop alcool Alcool1
+{txt}
+{com}. rename Alcool2 alcool
+{res}{txt}
+{com}. label variable alcool "Fréquence d'usage d'alcool par l'élève le mois précédent l'enquête"
+{txt}
+{com}. 
+. * Note1
+. count if missing(note1)
+  {res}13
+{txt}
+{com}. label variable note1 "Moyenne générale en fin d'année précédente"
+{txt}
+{com}. 
+. * Note2
+. count if missing(note2)
+  {res}0
+{txt}
+{com}. label variable note2 "Moyenne générale de l'année en cours"
+{txt}
+{com}. 
+. * Différence de notes
+. gen note = note1 - note2
+{txt}(13 missing values generated)
+
+{com}. count if missing(note)
+  {res}13
+{txt}
+{com}. label variable note "Ecart de moyenne"
+{txt}
+{com}. 
+. order identifiant age classe_age niveau situation activite tabac experience ivresse alcool note1 note2 note
+{txt}
+{com}. 
+. * tab situation, gen(situation)
+. 
+. save, replace
+{txt}{p 0 4 2}
+file {bf}
+BaseConcat.dta{rm}
+saved
+{p_end}
+
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. use "BaseConcat.dta", clear
+{txt}
+{com}. 
+. * 4.1. Variables qualitatives
+. 
+. * 4.1.1. Répartition selon le sexe
+. tab sexe, missing
+
+    {txt}Sexe de {c |}
+    l'élève {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+     garçon {c |}{res}      5,906       50.75       50.75
+{txt}      fille {c |}{res}      5,732       49.25      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}     11,638      100.00
+{txt}
+{com}. tab sexe
+
+    {txt}Sexe de {c |}
+    l'élève {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+     garçon {c |}{res}      5,906       50.75       50.75
+{txt}      fille {c |}{res}      5,732       49.25      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}     11,638      100.00
+{txt}
+{com}. 
+. * 4.1.2. Situation familiale
+. tab situation
+
+    {txt}Situation {c |}
+familliale de {c |}
+      l'élève {c |}      Freq.     Percent        Cum.
+{hline 14}{c +}{hline 35}
+    Nucléaire {c |}{res}      6,977       59.95       59.95
+{txt}  Recompensée {c |}{res}      1,987       17.07       77.02
+{txt}Monoparentale {c |}{res}      2,674       22.98      100.00
+{txt}{hline 14}{c +}{hline 35}
+        Total {c |}{res}     11,638      100.00
+{txt}
+{com}. count if situation == 1 | situation == 3
+  {res}9,651
+{txt}
+{com}. 
+. * 4.1.3. Diagramme circulaire - Situation familiale
+. graph pie, over(situation) ///
+>     pie(1, color(navy)) ///
+>     pie(2, color(maroon) explode) ///
+>     pie(3, color(orange)) ///
+>     plabel(_all percent, size(*1.2) color(white) format(%4.1f)) ///
+>     legend(on position(3)) ///
+>     title("Répartition de la situation familiale des élèves") ///
+>     subtitle("Collégiens scolarisés en France Métropolitaine") ///
+>     note("Source : Enquête HBSC-alcool, 2024")
+{res}{txt}
+{com}. graph export "C:\Users\hp\Documents\STATA\Graphiques\pie_situation.png", replace
+{txt}{p 0 4 2}
+(file {bf}
+C:\Users\hp\Documents\STATA\Graphiques\pie_situation.png{rm}
+not found)
+{p_end}
+{p 0 4 2}
+file {bf}
+C:\Users\hp\Documents\STATA\Graphiques\pie_situation.png{rm}
+saved as
+PNG
+format
+{p_end}
+
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. graph pie, over(situation) ///
+>     pie(1, color(navy)) ///
+>     pie(2, color(maroon) explode) ///
+>     pie(3, color(orange)) ///
+>     plabel(_all percent, size(large) color(white) format(%4.1f)) ///
+>     legend(on position(3) rows(3) size(medlarge)) ///
+>     title("Repartition de la situation familiale des eleves", ///
+>           size(medlarge) margin(b+2)) ///
+>     subtitle("Collegiens scolarises en France Metropolitaine", ///
+>           size(medium) margin(b+2)) ///
+>     note("Source : Enquete HBSC-alcool, 2024", size(small)) ///
+>     graphregion(margin(l+5 r+5 t+5 b+5))
+{res}{txt}
+{com}. graph export "C:\Users\hp\Documents\STATA\Graphiques\pie_situation.png", ///
+>     replace width(1400) height(900)
+{txt}{p 0 4 2}
+(file {bf}
+C:\Users\hp\Documents\STATA\Graphiques\pie_situation.png{rm}
+not found)
+{p_end}
+{p 0 4 2}
+file {bf}
+C:\Users\hp\Documents\STATA\Graphiques\pie_situation.png{rm}
+saved as
+PNG
+format
+{p_end}
+
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. graph pie, over(situation) pie(1, color(green)) pie(2, explode color(red)) pie(3, color(orange)) plabel(_all per, size(*1) color(white) format(%8.0f)) legend(on) title("Répartition de la situation familiale des élèves") subtitle("Collégiens scolarisés en France Métropolitaine") note("Source : Auteurs, 2024")
+{res}{txt}
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. graph pie, over(situation) ///
+>     pie(1, color(green)) ///
+>     pie(2, explode color(red)) ///
+>     pie(3, color(orange)) ///
+>     plabel(_all percent, size(*1) color(white) format(%8.0f)) ///
+>     legend(on) ///
+>     title("Repartition de la situation familiale des eleves") ///
+>     subtitle("Collegiens scolarises en France Metropolitaine") ///
+>     note("Source : Auteurs, 2024")
+{res}{txt}
+{com}. graph export "C:\Users\hp\Documents\STATA\Graphiques\pie_situation.png", replace
+{txt}{p 0 4 2}
+(file {bf}
+C:\Users\hp\Documents\STATA\Graphiques\pie_situation.png{rm}
+not found)
+{p_end}
+{p 0 4 2}
+file {bf}
+C:\Users\hp\Documents\STATA\Graphiques\pie_situation.png{rm}
+saved as
+PNG
+format
+{p_end}
+
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. * Ouvrir la base de données concaténée et traitée
+. use "BaseConcat.dta", clear
+{txt}
+{com}. 
+. * Visualiser la base
+. browse
+{txt}
+{com}. 
+. * Description de la base de données
+. describe
+
+{txt}Contains data from {res}BaseConcat.dta
+{txt} Observations:{res}        11,638                  
+{txt}    Variables:{res}            15                  15 Feb 2026 10:47
+{txt}{hline}
+Variable      Storage   Display    Value
+    name         type    format    label      Variable label
+{hline}
+{p 0 48}{res}{bind:identifiant    }{txt}{bind: int     }{bind:{txt}%10.0g    }{space 1}{bind:         }{bind:  }{res}{res}identifiant{p_end}
+{p 0 48}{bind:age            }{txt}{bind: int     }{bind:{txt}%10.0g    }{space 1}{bind:         }{bind:  }{res}{res}Age de l'élève en année révolue{p_end}
+{p 0 48}{bind:classe_age     }{txt}{bind: int     }{bind:{txt}%15.0g    }{space 1}{txt}classe_age_chart{p_end}
+{p 0 48}{space 44}{bind:  }{res}{res}Classe d'âge de l'élève{p_end}
+{p 0 48}{bind:niveau         }{txt}{bind: byte    }{bind:{txt}%14.0g    }{space 1}{bind:niveau   }{bind:  }{res}{res}Niveau social des parents de l'élève{p_end}
+{p 0 48}{bind:situation      }{txt}{bind: byte    }{bind:{txt}%13.0g    }{space 1}{txt}situation{p_end}
+{p 0 48}{space 44}{bind:  }{res}{res}Situation familliale de l'élève{p_end}
+{p 0 48}{bind:activite       }{txt}{bind: double  }{bind:{txt}%10.0g    }{space 1}{bind:         }{bind:  }{res}{res}Nombre d'heure de sport par mois effectué par l'élève{p_end}
+{p 0 48}{bind:tabac          }{txt}{bind: byte    }{bind:{txt}%10.0g    }{space 1}{txt}tabac_chart{p_end}
+{p 0 48}{space 44}{bind:  }{res}{res}Tabagisme quotidien de l'élève{p_end}
+{p 0 48}{bind:experience     }{txt}{bind: byte    }{bind:{txt}%9.0g     }{space 1}{txt}experience_chart{p_end}
+{p 0 48}{space 44}{bind:  }{res}{res}Expérimentation des boissons alcoolisées par l'élève{p_end}
+{p 0 48}{bind:ivresse        }{txt}{bind: byte    }{bind:{txt}%9.0g     }{space 1}{txt}ivresse_chart{p_end}
+{p 0 48}{space 44}{bind:  }{res}{res}L'élève a t-il déjà été ivre au cours de sa vie?{p_end}
+{p 0 48}{bind:alcool         }{txt}{bind: long    }{bind:{txt}%18.0g    }{space 1}{bind:Alcool2  }{bind:  }{res}{res}Fréquence d'usage d'alcool par l'élève le mois précédent l'enquête{p_end}
+{p 0 48}{bind:note1          }{txt}{bind: double  }{bind:{txt}%10.0g    }{space 1}{bind:         }{bind:  }{res}{res}Moyenne générale en fin d'année précédente{p_end}
+{p 0 48}{bind:note2          }{txt}{bind: double  }{bind:{txt}%10.0g    }{space 1}{bind:         }{bind:  }{res}{res}Moyenne générale de l'année en cours{p_end}
+{p 0 48}{bind:note           }{txt}{bind: float   }{bind:{txt}%9.0g     }{space 1}{bind:         }{bind:  }{res}{res}Ecart de moyenne{p_end}
+{p 0 48}{bind:classe         }{txt}{bind: byte    }{bind:{txt}%10.0g    }{space 1}{bind:classe   }{bind:  }{res}{res}Classe que fait actuellement l'élève{p_end}
+{p 0 48}{bind:sexe           }{txt}{bind: byte    }{bind:{txt}%9.0g     }{space 1}{txt}sexe_chart{p_end}
+{p 0 48}{space 44}{bind:  }{res}{res}Sexe de l'élève{p_end}
+{txt}{hline}
+Sorted by: {res}identifiant
+{txt}
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. * Description détaillée des variables
+. codebook
+
+{txt}{hline}
+{res}identifiant{right:identifiant}
+{txt}{hline}
+
+{col 19}Type: Numeric ({res}int{txt})
+
+{col 18}Range: [{res}1{txt},{res}11638{txt}]{col 55}Units: {res}1
+{col 10}{txt}Unique values: {res}11,638{col 51}{txt}Missing .: {res}0{txt}/{res}11,638
+
+{txt}{col 19}Mean: {res}{ralign 7:5819.5}
+{txt}{col 14}Std. dev.: {res}{ralign 7:3359.75}
+
+{txt}{col 12}Percentiles: {col 25}{ralign 7:10%}{ralign 10:25%}{ralign 10:50%}{ralign 10:75%}{ralign 10:90%}
+{res}{col 25}{ralign 7:1164}{ralign 10:    2910}{ralign 10:  5819.5}{ralign 10:    8729}{ralign 10:   10475}
+
+{txt}{hline}
+{res}age{right:Age de l'élève en année révolue}
+{txt}{hline}
+
+{col 19}Type: Numeric ({res}int{txt})
+
+{col 18}Range: [{res}10{txt},{res}16{txt}]{col 55}Units: {res}1
+{col 10}{txt}Unique values: {res}7{col 51}{txt}Missing .: {res}0{txt}/{res}11,638
+
+{txt}{col 13}Tabulation: Freq.  Value
+{col 20}{res}         7{col 32}10
+{col 20}       980{col 32}11
+{col 20}     2,876{col 32}12
+{col 20}     2,882{col 32}13
+{col 20}     2,908{col 32}14
+{col 20}     1,919{col 32}15
+{col 20}        66{col 32}16
+
+{txt}{hline}
+{res}classe_age{right:Classe d'âge de l'élève}
+{txt}{hline}
+
+{col 19}Type: Numeric ({res}int{txt})
+{ralign 22:Label}: {res:classe_age_chart}
+
+{col 18}Range: [{res}1{txt},{res}2{txt}]{col 55}Units: {res}1
+{col 10}{txt}Unique values: {res}2{col 51}{txt}Missing .: {res}0{txt}/{res}11,638
+
+{txt}{col 13}Tabulation: Freq.   Numeric  Label
+{col 20}{res}     3,863{col 32}       1{col 42}{txt}Moins de 13 ans
+{col 20}{res}     7,775{col 32}       2{col 42}{txt}Plus de 13 ans
+
+{txt}{hline}
+{res}niveau{right:Niveau social des parents de l'élève}
+{txt}{hline}
+
+{col 19}Type: Numeric ({res}byte{txt})
+{ralign 22:Label}: {res:niveau}
+
+{col 18}Range: [{res}1{txt},{res}3{txt}]{col 55}Units: {res}1
+{col 10}{txt}Unique values: {res}3{col 51}{txt}Missing .: {res}0{txt}/{res}11,638
+
+{txt}{col 13}Tabulation: Freq.   Numeric  Label
+{col 20}{res}     2,349{col 32}       1{col 42}{txt}Défavorisé
+{col 20}{res}     6,956{col 32}       2{col 42}{txt}Intermédiaire
+{col 20}{res}     2,333{col 32}       3{col 42}{txt}Favorisé
+
+{txt}{hline}
+{res}situation{right:Situation familliale de l'élève}
+{txt}{hline}
+
+{col 19}Type: Numeric ({res}byte{txt})
+{ralign 22:Label}: {res:situation}
+
+{col 18}Range: [{res}1{txt},{res}3{txt}]{col 55}Units: {res}1
+{col 10}{txt}Unique values: {res}3{col 51}{txt}Missing .: {res}0{txt}/{res}11,638
+
+{txt}{col 13}Tabulation: Freq.   Numeric  Label
+{col 20}{res}     6,977{col 32}       1{col 42}{txt}Nucléaire
+{col 20}{res}     1,987{col 32}       2{col 42}{txt}Recompensée
+{col 20}{res}     2,674{col 32}       3{col 42}{txt}Monoparentale
+
+{txt}{hline}
+{res}activite{right:Nombre d'heure de sport par mois effectué par l'élève}
+{txt}{hline}
+
+{col 19}Type: Numeric ({res}double{txt})
+
+{col 18}Range: [{res}.7706548{txt},{res}61.985458{txt}]{col 55}Units: {res}1.000e-08
+{col 10}{txt}Unique values: {res}11,635{col 51}{txt}Missing .: {res}0{txt}/{res}11,638
+
+{txt}{col 19}Mean: {res}{ralign 7:23.5406}
+{txt}{col 14}Std. dev.: {res}{ralign 7:8.50399}
+
+{txt}{col 12}Percentiles: {col 25}{ralign 7:10%}{ralign 10:25%}{ralign 10:50%}{ralign 10:75%}{ralign 10:90%}
+{res}{col 25}{ralign 7:12.8496}{ralign 10:  18.321}{ralign 10: 23.2879}{ralign 10: 28.7221}{ralign 10: 34.3734}
+
+{txt}{hline}
+{res}tabac{right:Tabagisme quotidien de l'élève}
+{txt}{hline}
+
+{col 19}Type: Numeric ({res}byte{txt})
+{ralign 22:Label}: {res:tabac_chart}
+
+{col 18}Range: [{res}1{txt},{res}2{txt}]{col 55}Units: {res}1
+{col 10}{txt}Unique values: {res}2{col 51}{txt}Missing .: {res}0{txt}/{res}11,638
+
+{txt}{col 13}Tabulation: Freq.   Numeric  Label
+{col 20}{res}    10,906{col 32}       1{col 42}{txt}Non fumeur
+{col 20}{res}       732{col 32}       2{col 42}{txt}Fumeur
+
+{txt}{hline}
+{res}experience{right:Expérimentation des boissons alcoolisées par l'élève}
+{txt}{hline}
+
+{col 19}Type: Numeric ({res}byte{txt})
+{ralign 22:Label}: {res:experience_chart}
+
+{col 18}Range: [{res}1{txt},{res}2{txt}]{col 55}Units: {res}1
+{col 10}{txt}Unique values: {res}2{col 51}{txt}Missing .: {res}0{txt}/{res}11,638
+
+{txt}{col 13}Tabulation: Freq.   Numeric  Label
+{col 20}{res}     3,384{col 32}       1{col 42}{txt}Oui
+{col 20}{res}     8,254{col 32}       2{col 42}{txt}Aucune
+
+{txt}{hline}
+{res}ivresse{right:L'élève a t-il déjà été ivre au cours de sa vie?}
+{txt}{hline}
+
+{col 19}Type: Numeric ({res}byte{txt})
+{ralign 22:Label}: {res:ivresse_chart}
+
+{col 18}Range: [{res}1{txt},{res}2{txt}]{col 55}Units: {res}1
+{col 10}{txt}Unique values: {res}2{col 51}{txt}Missing .: {res}0{txt}/{res}11,638
+
+{txt}{col 13}Tabulation: Freq.   Numeric  Label
+{col 20}{res}     9,929{col 32}       1{col 42}{txt}Oui
+{col 20}{res}     1,709{col 32}       2{col 42}{txt}Jamais
+
+{txt}{hline}
+{res}alcool{right:Fréquence d'usage d'alcool par l'élève le mois précédent l'enquête}
+{txt}{hline}
+
+{col 19}Type: Numeric ({res}long{txt})
+{ralign 22:Label}: {res:Alcool2}
+
+{col 18}Range: [{res}0{txt},{res}1{txt}]{col 55}Units: {res}1
+{col 10}{txt}Unique values: {res}2{col 51}{txt}Missing .: {res}0{txt}/{res}11,638
+
+{txt}{col 13}Tabulation: Freq.   Numeric  Label
+{col 20}{res}    11,318{col 32}       0{col 42}{txt}Moins de 10 usages
+{col 20}{res}       320{col 32}       1{col 42}{txt}Plus de 10 usages
+
+{txt}{hline}
+{res}note1{right:Moyenne générale en fin d'année précédente}
+{txt}{hline}
+
+{col 19}Type: Numeric ({res}double{txt})
+
+{col 18}Range: [{res}5{txt},{res}130{txt}]{col 55}Units: {res}.01
+{col 10}{txt}Unique values: {res}997{col 51}{txt}Missing .: {res}13{txt}/{res}11,638
+
+{txt}{col 19}Mean: {res}{ralign 7:12.6913}
+{txt}{col 14}Std. dev.: {res}{ralign 7:2.14716}
+
+{txt}{col 12}Percentiles: {col 25}{ralign 7:10%}{ralign 10:25%}{ralign 10:50%}{ralign 10:75%}{ralign 10:90%}
+{res}{col 25}{ralign 7:10.28}{ralign 10:   11.46}{ralign 10:    12.7}{ralign 10:   13.93}{ralign 10:   15.02}
+
+{txt}{hline}
+{res}note2{right:Moyenne générale de l'année en cours}
+{txt}{hline}
+
+{col 19}Type: Numeric ({res}double{txt})
+
+{col 18}Range: [{res}2{txt},{res}16.12{txt}]{col 55}Units: {res}.01
+{col 10}{txt}Unique values: {res}1,015{col 51}{txt}Missing .: {res}0{txt}/{res}11,638
+
+{txt}{col 19}Mean: {res}{ralign 7:13.5}
+{txt}{col 14}Std. dev.: {res}{ralign 7:2.00011}
+
+{txt}{col 12}Percentiles: {col 25}{ralign 7:10%}{ralign 10:25%}{ralign 10:50%}{ralign 10:75%}{ralign 10:90%}
+{res}{col 25}{ralign 7:10.78}{ralign 10:      13}{ralign 10:   14.18}{ralign 10:   14.77}{ralign 10:   15.11}
+
+{txt}{hline}
+{res}note{right:Ecart de moyenne}
+{txt}{hline}
+
+{col 19}Type: Numeric ({res}float{txt})
+
+{col 18}Range: [{res}-7.6599998{txt},{res}115.57{txt}]{col 55}Units: {res}1.000e-09
+{col 10}{txt}Unique values: {res}2,292{col 51}{txt}Missing .: {res}13{txt}/{res}11,638
+
+{txt}{col 19}Mean: {res}{ralign 8:-.808163}
+{txt}{col 14}Std. dev.: {res}{ralign 8:2.78168}
+
+{txt}{col 12}Percentiles: {col 25}{ralign 8:10%}{ralign 10:25%}{ralign 10:50%}{ralign 10:75%}{ralign 10:90%}
+{res}{col 25}{ralign 8:-3.75}{ralign 10:   -2.53}{ralign 10:   -1.09}{ralign 10:     .55}{ralign 10:    2.45}
+
+{txt}{hline}
+{res}classe{right:Classe que fait actuellement l'élève}
+{txt}{hline}
+
+{col 19}Type: Numeric ({res}byte{txt})
+{ralign 22:Label}: {res:classe}
+
+{col 18}Range: [{res}3{txt},{res}6{txt}]{col 55}Units: {res}1
+{col 10}{txt}Unique values: {res}4{col 51}{txt}Missing .: {res}0{txt}/{res}11,638
+
+{txt}{col 13}Tabulation: Freq.   Numeric  Label
+{col 20}{res}     2,818{col 32}       3{col 42}{txt}Troisième
+{col 20}{res}     2,951{col 32}       4{col 42}{txt}Quatrième
+{col 20}{res}     2,900{col 32}       5{col 42}{txt}Cinquième
+{col 20}{res}     2,969{col 32}       6{col 42}{txt}Sixième
+
+{txt}{hline}
+{res}sexe{right:Sexe de l'élève}
+{txt}{hline}
+
+{col 19}Type: Numeric ({res}byte{txt})
+{ralign 22:Label}: {res:sexe_chart}
+
+{col 18}Range: [{res}1{txt},{res}2{txt}]{col 55}Units: {res}1
+{col 10}{txt}Unique values: {res}2{col 51}{txt}Missing .: {res}0{txt}/{res}11,638
+
+{txt}{col 13}Tabulation: Freq.   Numeric  Label
+{col 20}{res}     5,906{col 32}       1{col 42}{txt}garçon
+{col 20}{res}     5,732{col 32}       2{col 42}{txt}fille
+
+{com}. 
+. * Résumé statistique des variables
+. summarize
+
+{txt}    Variable {c |}        Obs        Mean    Std. dev.       Min        Max
+{hline 13}{c +}{hline 57}
+{space 1}identifiant {c |}{res}     11,638      5819.5    3359.746          1      11638
+{txt}{space 9}age {c |}{res}     11,638    13.17933    1.231994         10         16
+{txt}{space 2}classe_age {c |}{res}     11,638     1.66807    .4709262          1          2
+{txt}{space 6}niveau {c |}{res}     11,638    1.998625    .6342992          1          3
+{txt}{space 3}situation {c |}{res}     11,638    1.630263    .8322381          1          3
+{txt}{hline 13}{c +}{hline 57}
+{space 4}activite {c |}{res}     11,638    23.54065    8.503991   .7706548   61.98546
+{txt}{space 7}tabac {c |}{res}     11,638    1.062897    .2427888          1          2
+{txt}{space 2}experience {c |}{res}     11,638    1.709228    .4541379          1          2
+{txt}{space 5}ivresse {c |}{res}     11,638    1.146847    .3539681          1          2
+{txt}{space 6}alcool {c |}{res}     11,638    .0274961     .163531          0          1
+{txt}{hline 13}{c +}{hline 57}
+{space 7}note1 {c |}{res}     11,625    12.69133    2.147163          5        130
+{txt}{space 7}note2 {c |}{res}     11,638    13.50003    2.000109          2      16.12
+{txt}{space 8}note {c |}{res}     11,625   -.8081626    2.781681      -7.66     115.57
+{txt}{space 6}classe {c |}{res}     11,638    4.517271    1.115486          3          6
+{txt}{space 8}sexe {c |}{res}     11,638    1.492524    .4999656          1          2
+{txt}
+{com}. 
+. * Résumé détaillé des variables quantitatives
+. summarize age activite note1 note2 note, detail
+
+             {txt}Age de l'élève en année révolue
+{hline 61}
+      Percentiles      Smallest
+ 1%    {res}       11             10
+{txt} 5%    {res}       11             10
+{txt}10%    {res}       12             10       {txt}Obs         {res}     11,638
+{txt}25%    {res}       12             10       {txt}Sum of wgt. {res}     11,638
+
+{txt}50%    {res}       13                      {txt}Mean          {res} 13.17933
+                        {txt}Largest       Std. dev.     {res} 1.231994
+{txt}75%    {res}       14             16
+{txt}90%    {res}       15             16       {txt}Variance      {res} 1.517809
+{txt}95%    {res}       15             16       {txt}Skewness      {res}-.0198672
+{txt}99%    {res}       15             16       {txt}Kurtosis      {res} 2.050672
+
+       {txt}Nombre d'heure de sport par mois effectué par
+                          l'élève
+{hline 61}
+      Percentiles      Smallest
+ 1%    {res} 4.145043       .7706548
+{txt} 5%    {res}  8.78683       .7864812
+{txt}10%    {res}  12.8496       .9958211       {txt}Obs         {res}     11,638
+{txt}25%    {res} 18.32101       1.071309       {txt}Sum of wgt. {res}     11,638
+
+{txt}50%    {res} 23.28795                      {txt}Mean          {res} 23.54065
+                        {txt}Largest       Std. dev.     {res} 8.503991
+{txt}75%    {res}  28.7221        58.3664
+{txt}90%    {res} 34.37342       59.26327       {txt}Variance      {res} 72.31787
+{txt}95%    {res} 37.97349       60.53485       {txt}Skewness      {res} .1969632
+{txt}99%    {res} 45.17201       61.98546       {txt}Kurtosis      {res} 3.404222
+
+       {txt}Moyenne générale en fin d'année précédente
+{hline 61}
+      Percentiles      Smallest
+ 1%    {res}     8.27              5
+{txt} 5%    {res}     9.53           5.85
+{txt}10%    {res}    10.28           5.98       {txt}Obs         {res}     11,625
+{txt}25%    {res}    11.46           6.31       {txt}Sum of wgt. {res}     11,625
+
+{txt}50%    {res}     12.7                      {txt}Mean          {res} 12.69133
+                        {txt}Largest       Std. dev.     {res} 2.147163
+{txt}75%    {res}    13.93          18.74
+{txt}90%    {res}    15.02          19.14       {txt}Variance      {res} 4.610308
+{txt}95%    {res}    15.71           19.5       {txt}Skewness      {res}  13.9682
+{txt}99%    {res}     16.9            130       {txt}Kurtosis      {res} 768.1963
+
+           {txt}Moyenne générale de l'année en cours
+{hline 61}
+      Percentiles      Smallest
+ 1%    {res}     6.11              2
+{txt} 5%    {res}      8.9           2.91
+{txt}10%    {res}    10.78           3.17       {txt}Obs         {res}     11,638
+{txt}25%    {res}       13           3.37       {txt}Sum of wgt. {res}     11,638
+
+{txt}50%    {res}    14.18                      {txt}Mean          {res} 13.50003
+                        {txt}Largest       Std. dev.     {res} 2.000109
+{txt}75%    {res}    14.77             16
+{txt}90%    {res}    15.11          16.02       {txt}Variance      {res} 4.000436
+{txt}95%    {res}    15.29          16.02       {txt}Skewness      {res}  -1.9849
+{txt}99%    {res}     15.6          16.12       {txt}Kurtosis      {res} 7.147715
+
+                      {txt}Ecart de moyenne
+{hline 61}
+      Percentiles      Smallest
+ 1%    {res}    -5.75          -7.66
+{txt} 5%    {res}    -4.48          -7.29
+{txt}10%    {res}    -3.75          -7.25       {txt}Obs         {res}     11,625
+{txt}25%    {res}    -2.53          -7.25       {txt}Sum of wgt. {res}     11,625
+
+{txt}50%    {res}    -1.09                      {txt}Mean          {res}-.8081626
+                        {txt}Largest       Std. dev.     {res} 2.781681
+{txt}75%    {res} .5500002          11.16
+{txt}90%    {res}     2.45          12.66       {txt}Variance      {res} 7.737749
+{txt}95%    {res}     3.94           12.7       {txt}Skewness      {res} 6.907348
+{txt}99%    {res}        7         115.57       {txt}Kurtosis      {res}  266.664
+{txt}
+{com}. 
+. * Description des variables qualitatives
+. tab sexe
+
+    {txt}Sexe de {c |}
+    l'élève {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+     garçon {c |}{res}      5,906       50.75       50.75
+{txt}      fille {c |}{res}      5,732       49.25      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}     11,638      100.00
+{txt}
+{com}. tab classe
+
+ {txt}Classe que {c |}
+       fait {c |}
+actuellemen {c |}
+  t l'élève {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+  Troisième {c |}{res}      2,818       24.21       24.21
+{txt}  Quatrième {c |}{res}      2,951       25.36       49.57
+{txt}  Cinquième {c |}{res}      2,900       24.92       74.49
+{txt}    Sixième {c |}{res}      2,969       25.51      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}     11,638      100.00
+{txt}
+{com}. tab niveau
+
+{txt}Niveau social {c |}
+  des parents {c |}
+   de l'élève {c |}      Freq.     Percent        Cum.
+{hline 14}{c +}{hline 35}
+   Défavorisé {c |}{res}      2,349       20.18       20.18
+{txt}Intermédiaire {c |}{res}      6,956       59.77       79.95
+{txt}     Favorisé {c |}{res}      2,333       20.05      100.00
+{txt}{hline 14}{c +}{hline 35}
+        Total {c |}{res}     11,638      100.00
+{txt}
+{com}. tab situation
+
+    {txt}Situation {c |}
+familliale de {c |}
+      l'élève {c |}      Freq.     Percent        Cum.
+{hline 14}{c +}{hline 35}
+    Nucléaire {c |}{res}      6,977       59.95       59.95
+{txt}  Recompensée {c |}{res}      1,987       17.07       77.02
+{txt}Monoparentale {c |}{res}      2,674       22.98      100.00
+{txt}{hline 14}{c +}{hline 35}
+        Total {c |}{res}     11,638      100.00
+{txt}
+{com}. tab tabac
+
+  {txt}Tabagisme {c |}
+  quotidien {c |}
+         de {c |}
+    l'élève {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+ Non fumeur {c |}{res}     10,906       93.71       93.71
+{txt}     Fumeur {c |}{res}        732        6.29      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}     11,638      100.00
+{txt}
+{com}. tab experience
+
+ {txt}Expériment {c |}
+  ation des {c |}
+   boissons {c |}
+ alcoolisée {c |}
+      s par {c |}
+    l'élève {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+        Oui {c |}{res}      3,384       29.08       29.08
+{txt}     Aucune {c |}{res}      8,254       70.92      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}     11,638      100.00
+{txt}
+{com}. tab ivresse
+
+  {txt}L'élève a {c |}
+  t-il déjà {c |}
+   été ivre {c |}
+au cours de {c |}
+    sa vie? {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+        Oui {c |}{res}      9,929       85.32       85.32
+{txt}     Jamais {c |}{res}      1,709       14.68      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}     11,638      100.00
+{txt}
+{com}. tab alcool
+
+ {txt}Fréquence d'usage {c |}
+      d'alcool par {c |}
+   l'élève le mois {c |}
+         précédent {c |}
+         l'enquête {c |}      Freq.     Percent        Cum.
+{hline 19}{c +}{hline 35}
+Moins de 10 usages {c |}{res}     11,318       97.25       97.25
+{txt} Plus de 10 usages {c |}{res}        320        2.75      100.00
+{txt}{hline 19}{c +}{hline 35}
+             Total {c |}{res}     11,638      100.00
+{txt}
+{com}. 
+. * Liste des premières observations
+. list in 1/10
+
+     {txt}{c TLC}{hline 10}{c TT}{hline 5}{c TT}{hline 17}{c TT}{hline 15}{c TT}{hline 15}{c TT}{hline 11}{c TT}{hline 12}{c TT}{hline 10}{c TT}{hline 9}{c TRC}
+  1. {c |} identi~t {c |} age {c |}      classe_age {c |}        niveau {c |}     situation {c |}  activite {c |}      tabac {c |} experi~e {c |} ivresse {c |}
+     {c |} {res}       1 {txt}{c |} {res} 12 {txt}{c |} {res}Moins de 13 ans {txt}{c |} {res}Intermédiaire {txt}{c |} {res}    Nucléaire {txt}{c |} {res}17.616955 {txt}{c |} {res}Non fumeur {txt}{c |} {res}  Aucune {txt}{c |} {res}    Oui {txt}{c |}
+     {c LT}{hline 10}{c BT}{hline 5}{c BT}{hline 8}{c TT}{hline 8}{c BT}{hline 8}{c TT}{hline 6}{c BT}{hline 10}{c TT}{hline 4}{c BT}{hline 11}{c BT}{c TT}{hline 11}{c BT}{hline 5}{c TT}{hline 4}{c BT}{hline 9}{c RT}
+     {c |}               alcool    {c |}        note1    {c |}        note2    {c |}         note    {c |}       classe    {c |}      sexe    {c |}
+     {c |}   {res}Moins de 10 usages    {txt}{c |}    {res}    13.31    {txt}{c |}    {res}    12.93    {txt}{c |}    {res} .3800001    {txt}{c |}    {res}  Sixième    {txt}{c |}    {res} fille    {txt}{c |}
+     {c BLC}{hline 25}{c BT}{hline 17}{c BT}{hline 17}{c BT}{hline 17}{c BT}{hline 17}{c BT}{hline 14}{c BRC}
+
+     {c TLC}{hline 10}{c TT}{hline 5}{c TT}{hline 17}{c TT}{hline 15}{c TT}{hline 15}{c TT}{hline 11}{c TT}{hline 12}{c TT}{hline 10}{c TT}{hline 9}{c TRC}
+  2. {c |} identi~t {c |} age {c |}      classe_age {c |}        niveau {c |}     situation {c |}  activite {c |}      tabac {c |} experi~e {c |} ivresse {c |}
+     {c |} {res}       2 {txt}{c |} {res} 11 {txt}{c |} {res}Moins de 13 ans {txt}{c |} {res}Intermédiaire {txt}{c |} {res}    Nucléaire {txt}{c |} {res}17.316185 {txt}{c |} {res}Non fumeur {txt}{c |} {res}  Aucune {txt}{c |} {res}    Oui {txt}{c |}
+     {c LT}{hline 10}{c BT}{hline 5}{c BT}{hline 8}{c TT}{hline 8}{c BT}{hline 8}{c TT}{hline 6}{c BT}{hline 10}{c TT}{hline 4}{c BT}{hline 11}{c BT}{c TT}{hline 11}{c BT}{hline 5}{c TT}{hline 4}{c BT}{hline 9}{c RT}
+     {c |}               alcool    {c |}        note1    {c |}        note2    {c |}         note    {c |}       classe    {c |}      sexe    {c |}
+     {c |}   {res}Moins de 10 usages    {txt}{c |}    {res}9.9200001    {txt}{c |}    {res}    12.88    {txt}{c |}    {res}    -2.96    {txt}{c |}    {res}  Sixième    {txt}{c |}    {res} fille    {txt}{c |}
+     {c BLC}{hline 25}{c BT}{hline 17}{c BT}{hline 17}{c BT}{hline 17}{c BT}{hline 17}{c BT}{hline 14}{c BRC}
+
+     {c TLC}{hline 10}{c TT}{hline 5}{c TT}{hline 17}{c TT}{hline 15}{c TT}{hline 15}{c TT}{hline 11}{c TT}{hline 12}{c TT}{hline 10}{c TT}{hline 9}{c TRC}
+  3. {c |} identi~t {c |} age {c |}      classe_age {c |}        niveau {c |}     situation {c |}  activite {c |}      tabac {c |} experi~e {c |} ivresse {c |}
+     {c |} {res}       3 {txt}{c |} {res} 12 {txt}{c |} {res}Moins de 13 ans {txt}{c |} {res}Intermédiaire {txt}{c |} {res}    Nucléaire {txt}{c |} {res}14.381747 {txt}{c |} {res}Non fumeur {txt}{c |} {res}     Oui {txt}{c |} {res}    Oui {txt}{c |}
+     {c LT}{hline 10}{c BT}{hline 5}{c BT}{hline 8}{c TT}{hline 8}{c BT}{hline 8}{c TT}{hline 6}{c BT}{hline 10}{c TT}{hline 4}{c BT}{hline 11}{c BT}{c TT}{hline 11}{c BT}{hline 5}{c TT}{hline 4}{c BT}{hline 9}{c RT}
+     {c |}               alcool    {c |}        note1    {c |}        note2    {c |}         note    {c |}       classe    {c |}      sexe    {c |}
+     {c |}   {res}Moins de 10 usages    {txt}{c |}    {res}16.139999    {txt}{c |}    {res}    12.01    {txt}{c |}    {res} 4.129999    {txt}{c |}    {res}  Sixième    {txt}{c |}    {res} fille    {txt}{c |}
+     {c BLC}{hline 25}{c BT}{hline 17}{c BT}{hline 17}{c BT}{hline 17}{c BT}{hline 17}{c BT}{hline 14}{c BRC}
+
+     {c TLC}{hline 10}{c TT}{hline 5}{c TT}{hline 17}{c TT}{hline 15}{c TT}{hline 15}{c TT}{hline 11}{c TT}{hline 12}{c TT}{hline 10}{c TT}{hline 9}{c TRC}
+  4. {c |} identi~t {c |} age {c |}      classe_age {c |}        niveau {c |}     situation {c |}  activite {c |}      tabac {c |} experi~e {c |} ivresse {c |}
+     {c |} {res}       4 {txt}{c |} {res} 13 {txt}{c |} {res} Plus de 13 ans {txt}{c |} {res}   Défavorisé {txt}{c |} {res}Monoparentale {txt}{c |} {res}15.087019 {txt}{c |} {res}Non fumeur {txt}{c |} {res}     Oui {txt}{c |} {res}    Oui {txt}{c |}
+     {c LT}{hline 10}{c BT}{hline 5}{c BT}{hline 8}{c TT}{hline 8}{c BT}{hline 8}{c TT}{hline 6}{c BT}{hline 10}{c TT}{hline 4}{c BT}{hline 11}{c BT}{c TT}{hline 11}{c BT}{hline 5}{c TT}{hline 4}{c BT}{hline 9}{c RT}
+     {c |}               alcool    {c |}        note1    {c |}        note2    {c |}         note    {c |}       classe    {c |}      sexe    {c |}
+     {c |}   {res}Moins de 10 usages    {txt}{c |}    {res}    11.46    {txt}{c |}    {res}    12.31    {txt}{c |}    {res}-.8500004    {txt}{c |}    {res}Cinquième    {txt}{c |}    {res}garçon    {txt}{c |}
+     {c BLC}{hline 25}{c BT}{hline 17}{c BT}{hline 17}{c BT}{hline 17}{c BT}{hline 17}{c BT}{hline 14}{c BRC}
+
+     {c TLC}{hline 10}{c TT}{hline 5}{c TT}{hline 17}{c TT}{hline 15}{c TT}{hline 15}{c TT}{hline 11}{c TT}{hline 12}{c TT}{hline 10}{c TT}{hline 9}{c TRC}
+  5. {c |} identi~t {c |} age {c |}      classe_age {c |}        niveau {c |}     situation {c |}  activite {c |}      tabac {c |} experi~e {c |} ivresse {c |}
+     {c |} {res}       5 {txt}{c |} {res} 11 {txt}{c |} {res}Moins de 13 ans {txt}{c |} {res}Intermédiaire {txt}{c |} {res}  Recompensée {txt}{c |} {res}27.767996 {txt}{c |} {res}Non fumeur {txt}{c |} {res}     Oui {txt}{c |} {res}    Oui {txt}{c |}
+     {c LT}{hline 10}{c BT}{hline 5}{c BT}{hline 8}{c TT}{hline 8}{c BT}{hline 8}{c TT}{hline 6}{c BT}{hline 10}{c TT}{hline 4}{c BT}{hline 11}{c BT}{c TT}{hline 11}{c BT}{hline 5}{c TT}{hline 4}{c BT}{hline 9}{c RT}
+     {c |}               alcool    {c |}        note1    {c |}        note2    {c |}         note    {c |}       classe    {c |}      sexe    {c |}
+     {c |}   {res}Moins de 10 usages    {txt}{c |}    {res}    12.07    {txt}{c |}    {res}     15.6    {txt}{c |}    {res}-3.530001    {txt}{c |}    {res}  Sixième    {txt}{c |}    {res}garçon    {txt}{c |}
+     {c BLC}{hline 25}{c BT}{hline 17}{c BT}{hline 17}{c BT}{hline 17}{c BT}{hline 17}{c BT}{hline 14}{c BRC}
+
+     {c TLC}{hline 10}{c TT}{hline 5}{c TT}{hline 17}{c TT}{hline 15}{c TT}{hline 15}{c TT}{hline 11}{c TT}{hline 12}{c TT}{hline 10}{c TT}{hline 9}{c TRC}
+  6. {c |} identi~t {c |} age {c |}      classe_age {c |}        niveau {c |}     situation {c |}  activite {c |}      tabac {c |} experi~e {c |} ivresse {c |}
+     {c |} {res}       6 {txt}{c |} {res} 13 {txt}{c |} {res} Plus de 13 ans {txt}{c |} {res}   Défavorisé {txt}{c |} {res}  Recompensée {txt}{c |} {res}6.8189731 {txt}{c |} {res}Non fumeur {txt}{c |} {res}  Aucune {txt}{c |} {res}    Oui {txt}{c |}
+     {c LT}{hline 10}{c BT}{hline 5}{c BT}{hline 8}{c TT}{hline 8}{c BT}{hline 8}{c TT}{hline 6}{c BT}{hline 10}{c TT}{hline 4}{c BT}{hline 11}{c BT}{c TT}{hline 11}{c BT}{hline 5}{c TT}{hline 4}{c BT}{hline 9}{c RT}
+     {c |}               alcool    {c |}        note1    {c |}        note2    {c |}         note    {c |}       classe    {c |}      sexe    {c |}
+     {c |}   {res}Moins de 10 usages    {txt}{c |}    {res}    14.01    {txt}{c |}    {res}     7.79    {txt}{c |}    {res}     6.22    {txt}{c |}    {res}Quatrième    {txt}{c |}    {res} fille    {txt}{c |}
+     {c BLC}{hline 25}{c BT}{hline 17}{c BT}{hline 17}{c BT}{hline 17}{c BT}{hline 17}{c BT}{hline 14}{c BRC}
+
+     {c TLC}{hline 10}{c TT}{hline 5}{c TT}{hline 17}{c TT}{hline 15}{c TT}{hline 15}{c TT}{hline 11}{c TT}{hline 12}{c TT}{hline 10}{c TT}{hline 9}{c TRC}
+  7. {c |} identi~t {c |} age {c |}      classe_age {c |}        niveau {c |}     situation {c |}  activite {c |}      tabac {c |} experi~e {c |} ivresse {c |}
+     {c |} {res}       7 {txt}{c |} {res} 11 {txt}{c |} {res}Moins de 13 ans {txt}{c |} {res}Intermédiaire {txt}{c |} {res}    Nucléaire {txt}{c |} {res}17.938652 {txt}{c |} {res}Non fumeur {txt}{c |} {res}  Aucune {txt}{c |} {res}    Oui {txt}{c |}
+     {c LT}{hline 10}{c BT}{hline 5}{c BT}{hline 8}{c TT}{hline 8}{c BT}{hline 8}{c TT}{hline 6}{c BT}{hline 10}{c TT}{hline 4}{c BT}{hline 11}{c BT}{c TT}{hline 11}{c BT}{hline 5}{c TT}{hline 4}{c BT}{hline 9}{c RT}
+     {c |}               alcool    {c |}        note1    {c |}        note2    {c |}         note    {c |}       classe    {c |}      sexe    {c |}
+     {c |}   {res}Moins de 10 usages    {txt}{c |}    {res}    11.68    {txt}{c |}    {res}    12.76    {txt}{c |}    {res}    -1.08    {txt}{c |}    {res}  Sixième    {txt}{c |}    {res}garçon    {txt}{c |}
+     {c BLC}{hline 25}{c BT}{hline 17}{c BT}{hline 17}{c BT}{hline 17}{c BT}{hline 17}{c BT}{hline 14}{c BRC}
+
+     {c TLC}{hline 10}{c TT}{hline 5}{c TT}{hline 17}{c TT}{hline 15}{c TT}{hline 15}{c TT}{hline 11}{c TT}{hline 12}{c TT}{hline 10}{c TT}{hline 9}{c TRC}
+  8. {c |} identi~t {c |} age {c |}      classe_age {c |}        niveau {c |}     situation {c |}  activite {c |}      tabac {c |} experi~e {c |} ivresse {c |}
+     {c |} {res}       8 {txt}{c |} {res} 11 {txt}{c |} {res}Moins de 13 ans {txt}{c |} {res}   Défavorisé {txt}{c |} {res}    Nucléaire {txt}{c |} {res}3.4420819 {txt}{c |} {res}Non fumeur {txt}{c |} {res}     Oui {txt}{c |} {res}    Oui {txt}{c |}
+     {c LT}{hline 10}{c BT}{hline 5}{c BT}{hline 8}{c TT}{hline 8}{c BT}{hline 8}{c TT}{hline 6}{c BT}{hline 10}{c TT}{hline 4}{c BT}{hline 11}{c BT}{c TT}{hline 11}{c BT}{hline 5}{c TT}{hline 4}{c BT}{hline 9}{c RT}
+     {c |}               alcool    {c |}        note1    {c |}        note2    {c |}         note    {c |}       classe    {c |}      sexe    {c |}
+     {c |}   {res}Moins de 10 usages    {txt}{c |}    {res}    16.34    {txt}{c |}    {res}5.2399998    {txt}{c |}    {res}     11.1    {txt}{c |}    {res}  Sixième    {txt}{c |}    {res} fille    {txt}{c |}
+     {c BLC}{hline 25}{c BT}{hline 17}{c BT}{hline 17}{c BT}{hline 17}{c BT}{hline 17}{c BT}{hline 14}{c BRC}
+
+     {c TLC}{hline 10}{c TT}{hline 5}{c TT}{hline 17}{c TT}{hline 15}{c TT}{hline 15}{c TT}{hline 11}{c TT}{hline 12}{c TT}{hline 10}{c TT}{hline 9}{c TRC}
+  9. {c |} identi~t {c |} age {c |}      classe_age {c |}        niveau {c |}     situation {c |}  activite {c |}      tabac {c |} experi~e {c |} ivresse {c |}
+     {c |} {res}       9 {txt}{c |} {res} 12 {txt}{c |} {res}Moins de 13 ans {txt}{c |} {res}Intermédiaire {txt}{c |} {res}Monoparentale {txt}{c |} {res}20.419088 {txt}{c |} {res}Non fumeur {txt}{c |} {res}     Oui {txt}{c |} {res}    Oui {txt}{c |}
+     {c LT}{hline 10}{c BT}{hline 5}{c BT}{hline 8}{c TT}{hline 8}{c BT}{hline 8}{c TT}{hline 6}{c BT}{hline 10}{c TT}{hline 4}{c BT}{hline 11}{c BT}{c TT}{hline 11}{c BT}{hline 5}{c TT}{hline 4}{c BT}{hline 9}{c RT}
+     {c |}               alcool    {c |}        note1    {c |}        note2    {c |}         note    {c |}       classe    {c |}      sexe    {c |}
+     {c |}   {res}Moins de 10 usages    {txt}{c |}    {res}    14.35    {txt}{c |}    {res}    13.59    {txt}{c |}    {res} .7600002    {txt}{c |}    {res}  Sixième    {txt}{c |}    {res} fille    {txt}{c |}
+     {c BLC}{hline 25}{c BT}{hline 17}{c BT}{hline 17}{c BT}{hline 17}{c BT}{hline 17}{c BT}{hline 14}{c BRC}
+
+     {c TLC}{hline 10}{c TT}{hline 5}{c TT}{hline 17}{c TT}{hline 15}{c TT}{hline 15}{c TT}{hline 11}{c TT}{hline 12}{c TT}{hline 10}{c TT}{hline 9}{c TRC}
+ 10. {c |} identi~t {c |} age {c |}      classe_age {c |}        niveau {c |}     situation {c |}  activite {c |}      tabac {c |} experi~e {c |} ivresse {c |}
+     {c |} {res}      10 {txt}{c |} {res} 14 {txt}{c |} {res} Plus de 13 ans {txt}{c |} {res}Intermédiaire {txt}{c |} {res}    Nucléaire {txt}{c |} {res}31.075428 {txt}{c |} {res}Non fumeur {txt}{c |} {res}  Aucune {txt}{c |} {res} Jamais {txt}{c |}
+     {c LT}{hline 10}{c BT}{hline 5}{c BT}{hline 8}{c TT}{hline 8}{c BT}{hline 8}{c TT}{hline 6}{c BT}{hline 10}{c TT}{hline 4}{c BT}{hline 11}{c BT}{c TT}{hline 11}{c BT}{hline 5}{c TT}{hline 4}{c BT}{hline 9}{c RT}
+     {c |}               alcool    {c |}        note1    {c |}        note2    {c |}         note    {c |}       classe    {c |}      sexe    {c |}
+     {c |}   {res}Moins de 10 usages    {txt}{c |}    {res}    13.66    {txt}{c |}    {res}     14.6    {txt}{c |}    {res}-.9400005    {txt}{c |}    {res}Troisième    {txt}{c |}    {res} fille    {txt}{c |}
+     {c BLC}{hline 25}{c BT}{hline 17}{c BT}{hline 17}{c BT}{hline 17}{c BT}{hline 17}{c BT}{hline 14}{c BRC}
+
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. * 4.1.4. Classe des élèves
+. tab classe, sort
+
+ {txt}Classe que {c |}
+       fait {c |}
+actuellemen {c |}
+  t l'élève {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+    Sixième {c |}{res}      2,969       25.51       25.51
+{txt}  Quatrième {c |}{res}      2,951       25.36       50.87
+{txt}  Cinquième {c |}{res}      2,900       24.92       75.79
+{txt}  Troisième {c |}{res}      2,818       24.21      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}     11,638      100.00
+{txt}
+{com}. count if classe != 3
+  {res}8,820
+{txt}
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. *4.1.5. Diagrammes - Classe
+. graph bar (percent), over(classe, sort(1) descending) ///
+>     bar(1, color(teal)) ///
+>     blabel(bar, format(%8.0f)) ///
+>     title("Repartition des eleves selon la classe") ///
+>     subtitle("Collegiens scolarises en France Metropolitaine") ///
+>     note("Source : Auteurs, 2026")
+{res}{txt}
+{com}. graph export "C:\Users\hp\Documents\STATA\Graphiques\bar_classe.png", replace
+{txt}{p 0 4 2}
+(file {bf}
+C:\Users\hp\Documents\STATA\Graphiques\bar_classe.png{rm}
+not found)
+{p_end}
+{p 0 4 2}
+file {bf}
+C:\Users\hp\Documents\STATA\Graphiques\bar_classe.png{rm}
+saved as
+PNG
+format
+{p_end}
+
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. graph pie, over(situation) ///
+>     pie(1, color(green)) ///
+>     pie(2, explode color(red)) ///
+>     pie(3, color(orange)) ///
+>     plabel(_all percent, size(*1) color(white) format(%8.0f)) ///
+>     legend(on) ///
+>     title("Répartition de la situation familiale des élèves") ///
+>     subtitle("Collegiens scolarisés en France Métropolitaine") ///
+>     note("Source : Auteurs, 2026")
+{res}{txt}
+{com}. graph export "C:\Users\hp\Documents\STATA\Graphiques\pie_situation.png", replace
+{txt}{p 0 4 2}
+(file {bf}
+C:\Users\hp\Documents\STATA\Graphiques\pie_situation.png{rm}
+not found)
+{p_end}
+{p 0 4 2}
+file {bf}
+C:\Users\hp\Documents\STATA\Graphiques\pie_situation.png{rm}
+saved as
+PNG
+format
+{p_end}
+
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. graph bar (percent), over(classe, sort(1) descending) ///
+>     bar(1, color(teal)) ///
+>     blabel(bar, format(%8.0f)) ///
+>     title("Répartition des élèves selon la classe") ///
+>     subtitle("Collegiens scolarises en France Metropolitaine") ///
+>     note("Source : Auteurs, 2026")
+{res}{txt}
+{com}. graph export "C:\Users\hp\Documents\STATA\Graphiques\bar_classe.png", replace
+{txt}{p 0 4 2}
+(file {bf}
+C:\Users\hp\Documents\STATA\Graphiques\bar_classe.png{rm}
+not found)
+{p_end}
+{p 0 4 2}
+file {bf}
+C:\Users\hp\Documents\STATA\Graphiques\bar_classe.png{rm}
+saved as
+PNG
+format
+{p_end}
+
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. graph pie, over(classe) /// 
+> plabel(_all percent, size(*1) color(white) format(%8.0f)) /// 
+> legend(on) /// title("Repartition des eleves selon la classe") /// 
+> subtitle("Collegiens scolarises en France Metropolitaine") /// 
+> note("Source : Auteurs, 2026") graph export "C:\Users\hp\Documents\STATA\Graphiques\pie_classe.png", replace
+{err}invalid 'replace' 
+{txt}{search r(198), local:r(198);}
+
+end of do-file
+
+{search r(198), local:r(198);}
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. graph pie, over(classe) /// 
+> plabel(_all percent, size(*1) color(white) format(%8.0f)) /// 
+> legend(on) /// title("Répartition des élèves selon la classe") /// 
+> subtitle("Collégiens scolarisés en France Métropolitaine") /// 
+> note("Source : Auteurs, 2026") graph export "C:\Users\hp\Documents\STATA\Graphiques\pie_classe.png", replace
+{err}invalid 'replace' 
+{txt}{search r(198), local:r(198);}
+
+end of do-file
+
+{search r(198), local:r(198);}
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. graph pie, over(classe) /// 
+>     plabel(_all percent, size(*1) color(white) format(%8.0f)) /// 
+>     legend(on) /// 
+>     title("Répartition des élèves selon la classe") /// 
+>     subtitle("Collégiens scolarisés en France Métropolitaine") /// 
+>     note("Source : Auteurs, 2026")
+{res}{txt}
+{com}. graph export "C:\Users\hp\Documents\STATA\Graphiques\pie_classe.png", replace
+{txt}{p 0 4 2}
+(file {bf}
+C:\Users\hp\Documents\STATA\Graphiques\pie_classe.png{rm}
+not found)
+{p_end}
+{p 0 4 2}
+file {bf}
+C:\Users\hp\Documents\STATA\Graphiques\pie_classe.png{rm}
+saved as
+PNG
+format
+{p_end}
+
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. *4.1.6. Création de dummies - Niveau social
+. tab niveau, gen(niveau_dum)
+
+{txt}Niveau social {c |}
+  des parents {c |}
+   de l'élève {c |}      Freq.     Percent        Cum.
+{hline 14}{c +}{hline 35}
+   Défavorisé {c |}{res}      2,349       20.18       20.18
+{txt}Intermédiaire {c |}{res}      6,956       59.77       79.95
+{txt}     Favorisé {c |}{res}      2,333       20.05      100.00
+{txt}{hline 14}{c +}{hline 35}
+        Total {c |}{res}     11,638      100.00
+{txt}
+{com}. describe niveau_dum*
+
+{txt}Variable      Storage   Display    Value
+    name         type    format    label      Variable label
+{hline}
+{p 0 48}{res}{bind:niveau_dum1    }{txt}{bind: byte    }{bind:{txt}%8.0g     }{space 1}{bind:         }{bind:  }{res}{res}niveau==Défavorisé{p_end}
+{p 0 48}{bind:niveau_dum2    }{txt}{bind: byte    }{bind:{txt}%8.0g     }{space 1}{bind:         }{bind:  }{res}{res}niveau==Intermédiaire{p_end}
+{p 0 48}{bind:niveau_dum3    }{txt}{bind: byte    }{bind:{txt}%8.0g     }{space 1}{bind:         }{bind:  }{res}{res}niveau==Favorisé{p_end}
+{txt}
+{com}. list identifiant niveau niveau_dum* in 1/5
+{txt}
+     {c TLC}{hline 10}{c -}{hline 15}{c -}{hline 10}{c -}{hline 10}{c -}{hline 10}{c TRC}
+     {c |} {res}identi~t          niveau   niveau~1   niveau~2   niveau~3 {txt}{c |}
+     {c LT}{hline 10}{c -}{hline 15}{c -}{hline 10}{c -}{hline 10}{c -}{hline 10}{c RT}
+  1. {c |} {res}       1   Intermédiaire          0          1          0 {txt}{c |}
+  2. {c |} {res}       2   Intermédiaire          0          1          0 {txt}{c |}
+  3. {c |} {res}       3   Intermédiaire          0          1          0 {txt}{c |}
+  4. {c |} {res}       4      Défavorisé          1          0          0 {txt}{c |}
+  5. {c |} {res}       5   Intermédiaire          0          1          0 {txt}{c |}
+     {c BLC}{hline 10}{c -}{hline 15}{c -}{hline 10}{c -}{hline 10}{c -}{hline 10}{c BRC}
+
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. *4.2.1. Description de l'âge
+. summarize age, detail 
+
+             {txt}Age de l'élève en année révolue
+{hline 61}
+      Percentiles      Smallest
+ 1%    {res}       11             10
+{txt} 5%    {res}       11             10
+{txt}10%    {res}       12             10       {txt}Obs         {res}     11,638
+{txt}25%    {res}       12             10       {txt}Sum of wgt. {res}     11,638
+
+{txt}50%    {res}       13                      {txt}Mean          {res} 13.17933
+                        {txt}Largest       Std. dev.     {res} 1.231994
+{txt}75%    {res}       14             16
+{txt}90%    {res}       15             16       {txt}Variance      {res} 1.517809
+{txt}95%    {res}       15             16       {txt}Skewness      {res}-.0198672
+{txt}99%    {res}       15             16       {txt}Kurtosis      {res} 2.050672
+{txt}
+{com}. tabstat age, statistics(n mean sd min p25 p50 p75 max) columns(statistics)
+
+{txt}{ralign 12:Variable} {...}
+{c |}         N      Mean        SD       Min       p25       p50       p75       Max
+{hline 13}{c +}{hline 80}
+{ralign 12:age} {...}
+{c |}{...}
+ {res}    11638  13.17933  1.231994        10        12        13        14        16
+{txt}{hline 13}{c BT}{hline 80}
+
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. *4.2.2. Représentation graphique de l'âge
+. histogram age, percent discrete ///
+>     fcolor(orange) lcolor(white) ///
+>     title("Distribution de l'age des eleves") ///
+>     subtitle("Collegiens scolarises en France Metropolitaine") ///
+>     note("Source : Auteurs, 2024")
+{txt}(start={res}10{txt}, width={res}1{txt})
+{res}{txt}
+{com}. graph export "C:\Users\hp\Documents\STATA\Graphiques\hist_age.png", replace
+{txt}{p 0 4 2}
+(file {bf}
+C:\Users\hp\Documents\STATA\Graphiques\hist_age.png{rm}
+not found)
+{p_end}
+{p 0 4 2}
+file {bf}
+C:\Users\hp\Documents\STATA\Graphiques\hist_age.png{rm}
+saved as
+PNG
+format
+{p_end}
+
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. histogram age, percent discrete ///
+>     fcolor(orange) lcolor(white) ///
+>     title("Distribution de l'age des eleves") ///
+>     subtitle("Collegiens scolarises en France Metropolitaine") ///
+>     note("Source : Auteurs, 2026")
+{txt}(start={res}10{txt}, width={res}1{txt})
+{res}{txt}
+{com}. graph export "C:\Users\hp\Documents\STATA\Graphiques\hist_age.png", replace
+{txt}{p 0 4 2}
+(file {bf}
+C:\Users\hp\Documents\STATA\Graphiques\hist_age.png{rm}
+not found)
+{p_end}
+{p 0 4 2}
+file {bf}
+C:\Users\hp\Documents\STATA\Graphiques\hist_age.png{rm}
+saved as
+PNG
+format
+{p_end}
+
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. summarize activite, detail 
+
+       {txt}Nombre d'heure de sport par mois effectué par
+                          l'élève
+{hline 61}
+      Percentiles      Smallest
+ 1%    {res} 4.145043       .7706548
+{txt} 5%    {res}  8.78683       .7864812
+{txt}10%    {res}  12.8496       .9958211       {txt}Obs         {res}     11,638
+{txt}25%    {res} 18.32101       1.071309       {txt}Sum of wgt. {res}     11,638
+
+{txt}50%    {res} 23.28795                      {txt}Mean          {res} 23.54065
+                        {txt}Largest       Std. dev.     {res} 8.503991
+{txt}75%    {res}  28.7221        58.3664
+{txt}90%    {res} 34.37342       59.26327       {txt}Variance      {res} 72.31787
+{txt}95%    {res} 37.97349       60.53485       {txt}Skewness      {res} .1969632
+{txt}99%    {res} 45.17201       61.98546       {txt}Kurtosis      {res} 3.404222
+{txt}
+{com}. swilk activite
+
+                   {txt}Shapiro–Wilk W test for normal data
+
+    Variable {c |}        Obs{col 33}W{col 45}V{col 55}z       Prob>z
+{hline 13}{c +}{hline 54}
+    activite {c |} {res}    11,638    0.99422     32.780     9.380    0.00000
+
+{p 0 6 2 67}
+{txt}Note: The normal approximation to the
+sampling distribution of W' is valid for
+4<=n<=2000.{p_end}
+
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. *Représentation graphique activité
+. histogram activite, percent normal ///
+>     fcolor(ltblue) lcolor(navy) ///
+>     title("Distribution de l'activité sportive mensuelle") ///
+>     subtitle("Collégiens scolarisés en France Métropolitaine") ///
+>     note("Source : Auteurs, 2026")
+{txt}(bin={res}40{txt}, start={res}.7706548{txt}, width={res}1.5303701{txt})
+{res}{txt}
+{com}. graph export "C:\Users\hp\Documents\STATA\Graphiques\hist_activite.png", replace
+{txt}{p 0 4 2}
+(file {bf}
+C:\Users\hp\Documents\STATA\Graphiques\hist_activite.png{rm}
+not found)
+{p_end}
+{p 0 4 2}
+file {bf}
+C:\Users\hp\Documents\STATA\Graphiques\hist_activite.png{rm}
+saved as
+PNG
+format
+{p_end}
+
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. *4.2.5. Comparaison des notes
+. tabstat note1 note2, statistics(n mean sd min p50 max) columns(statistics)
+
+{txt}{ralign 12:Variable} {...}
+{c |}         N      Mean        SD       Min       p50       Max
+{hline 13}{c +}{hline 60}
+{ralign 12:note1} {...}
+{c |}{...}
+ {res}    11625  12.69133  2.147163         5      12.7       130
+{txt}{ralign 12:note2} {...}
+{c |}{...}
+ {res}    11638  13.50003  2.000109         2     14.18     16.12
+{txt}{hline 13}{c BT}{hline 60}
+
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. *4.2.6. Progression des notes
+. gen note = note1 - note2
+{err}variable {bf}note{sf} already defined
+{txt}{search r(110), local:r(110);}
+
+end of do-file
+
+{search r(110), local:r(110);}
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. *4.2.6. Progression des notes
+. capture drop note
+{txt}
+{com}. gen note = note1 - note2
+{txt}(13 missing values generated)
+
+{com}. label variable note "Ecart de moyenne (Note1 - Note2)"
+{txt}
+{com}. summarize note, detail
+
+              {txt}Ecart de moyenne (Note1 - Note2)
+{hline 61}
+      Percentiles      Smallest
+ 1%    {res}    -5.75          -7.66
+{txt} 5%    {res}    -4.48          -7.29
+{txt}10%    {res}    -3.75          -7.25       {txt}Obs         {res}     11,625
+{txt}25%    {res}    -2.53          -7.25       {txt}Sum of wgt. {res}     11,625
+
+{txt}50%    {res}    -1.09                      {txt}Mean          {res}-.8081626
+                        {txt}Largest       Std. dev.     {res} 2.781681
+{txt}75%    {res} .5500002          11.16
+{txt}90%    {res}     2.45          12.66       {txt}Variance      {res} 7.737749
+{txt}95%    {res}     3.94           12.7       {txt}Skewness      {res} 6.907348
+{txt}99%    {res}        7         115.57       {txt}Kurtosis      {res}  266.664
+{txt}
+{com}. tabstat note, statistics(p25 p50 p75) columns(statistics)
+
+{txt}{ralign 12:Variable} {...}
+{c |}       p25       p50       p75
+{hline 13}{c +}{hline 30}
+{ralign 12:note} {...}
+{c |}{...}
+ {res}    -2.53     -1.09  .5500002
+{txt}{hline 13}{c BT}{hline 30}
+
+{com}. quietly summarize note, detail
+{txt}
+{com}. local iqr = r(p75) - r(p25)
+{txt}
+{com}. display "Intervalle interquartile : " `iqr'
+{res}Intervalle interquartile : 3.0799999
+{txt}
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. *4.2.7. Box plot de l'âge
+. graph box age, marker(1, mcolor(red) msize(small)) ///
+>     title("Distribution de l'age des eleves") ///
+>     subtitle("Collegiens scolarises en France Metropolitaine") ///
+>     note("Source : Auteurs, 2026")
+{res}{txt}
+{com}. graph export "C:\Users\hp\Documents\STATA\Graphiques\boxplot_age.png", replace
+{txt}{p 0 4 2}
+(file {bf}
+C:\Users\hp\Documents\STATA\Graphiques\boxplot_age.png{rm}
+not found)
+{p_end}
+{p 0 4 2}
+file {bf}
+C:\Users\hp\Documents\STATA\Graphiques\boxplot_age.png{rm}
+saved as
+PNG
+format
+{p_end}
+
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. *4.3. D'une variable quantitative à une variable qualitative
+. 
+. *4.3.1. Création groupe_age
+. recode age (10/14=1 "Moins de 15 ans") (15/16=2 "15 ans et plus"), ///
+>     gen(groupe_age) label(groupe_age)
+{txt}(11638 differences between {bf:age} and {bf:groupe_age})
+
+{com}. label variable groupe_age "Groupe d'age"
+{txt}
+{com}. tab groupe_age
+
+   {txt}Groupe d'age {c |}      Freq.     Percent        Cum.
+{hline 16}{c +}{hline 35}
+Moins de 15 ans {c |}{res}      9,653       82.94       82.94
+{txt} 15 ans et plus {c |}{res}      1,985       17.06      100.00
+{txt}{hline 16}{c +}{hline 35}
+          Total {c |}{res}     11,638      100.00
+{txt}
+{com}. count if groupe_age == 2
+  {res}1,985
+{txt}
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. *4.3.2. Création variable progression
+. gen progression = .
+{txt}(11,638 missing values generated)
+
+{com}. replace progression = 1 if note < 0
+{txt}(7,893 real changes made)
+
+{com}. replace progression = 2 if note >= 0
+{txt}(3,745 real changes made)
+
+{com}. label define progression 1 "A progresse" 2 "A regresse"
+{txt}
+{com}. label value progression progression
+{txt}
+{com}. label variable progression "Evolution de la moyenne entre les deux annees"
+{txt}
+{com}. tab progression
+
+  {txt}Evolution {c |}
+      de la {c |}
+    moyenne {c |}
+  entre les {c |}
+deux annees {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+A progresse {c |}{res}      7,893       67.82       67.82
+{txt} A regresse {c |}{res}      3,745       32.18      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}     11,638      100.00
+{txt}
+{com}. count if progression == 2
+  {res}3,745
+{txt}
+{com}. 
+. save "BaseConcat.dta", replace
+{txt}{p 0 4 2}
+file {bf}
+BaseConcat.dta{rm}
+saved
+{p_end}
+
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. *==============================================================================
+. * SECTION 5 : STATISTIQUES DESCRIPTIVES BIVARIÉES
+. *==============================================================================
+. 
+. *5.1. Cas de deux variables qualitatives
+. 
+. *5.1.1. Tableau de contingence niveau × situation
+. tab niveau situation
+
+ {txt}Niveau social {c |}     Situation familliale de
+des parents de {c |}             l'élève
+       l'élève {c |} Nucléaire  Recompens  Monoparen {c |}     Total
+{hline 15}{c +}{hline 33}{c +}{hline 10}
+    Défavorisé {c |}{res}       940        496        913 {txt}{c |}{res}     2,349 
+{txt} Intermédiaire {c |}{res}     4,591      1,191      1,174 {txt}{c |}{res}     6,956 
+{txt}      Favorisé {c |}{res}     1,446        300        587 {txt}{c |}{res}     2,333 
+{txt}{hline 15}{c +}{hline 33}{c +}{hline 10}
+         Total {c |}{res}     6,977      1,987      2,674 {txt}{c |}{res}    11,638 
+{txt}
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. *5.1.2. Profils lignes
+. tab niveau situation, row nofreq
+
+ {txt}Niveau social {c |}     Situation familliale de
+des parents de {c |}             l'élève
+       l'élève {c |} Nucléaire  Recompens  Monoparen {c |}     Total
+{hline 15}{c +}{hline 33}{c +}{hline 10}
+    Défavorisé {c |}{res}     40.02      21.12      38.87 {txt}{c |}{res}    100.00 
+{txt} Intermédiaire {c |}{res}     66.00      17.12      16.88 {txt}{c |}{res}    100.00 
+{txt}      Favorisé {c |}{res}     61.98      12.86      25.16 {txt}{c |}{res}    100.00 
+{txt}{hline 15}{c +}{hline 33}{c +}{hline 10}
+         Total {c |}{res}     59.95      17.07      22.98 {txt}{c |}{res}    100.00 
+{txt}
+{com}. 
+. *5.1.3. Profils colonnes
+. tab niveau situation, col nofreq
+
+ {txt}Niveau social {c |}     Situation familliale de
+des parents de {c |}             l'élève
+       l'élève {c |} Nucléaire  Recompens  Monoparen {c |}     Total
+{hline 15}{c +}{hline 33}{c +}{hline 10}
+    Défavorisé {c |}{res}     13.47      24.96      34.14 {txt}{c |}{res}     20.18 
+{txt} Intermédiaire {c |}{res}     65.80      59.94      43.90 {txt}{c |}{res}     59.77 
+{txt}      Favorisé {c |}{res}     20.73      15.10      21.95 {txt}{c |}{res}     20.05 
+{txt}{hline 15}{c +}{hline 33}{c +}{hline 10}
+         Total {c |}{res}    100.00     100.00     100.00 {txt}{c |}{res}    100.00 
+{txt}
+{com}. 
+. *5.1.4. Fréquences conjointes
+. tab niveau situation, cell nofreq
+
+ {txt}Niveau social {c |}     Situation familliale de
+des parents de {c |}             l'élève
+       l'élève {c |} Nucléaire  Recompens  Monoparen {c |}     Total
+{hline 15}{c +}{hline 33}{c +}{hline 10}
+    Défavorisé {c |}{res}      8.08       4.26       7.84 {txt}{c |}{res}     20.18 
+{txt} Intermédiaire {c |}{res}     39.45      10.23      10.09 {txt}{c |}{res}     59.77 
+{txt}      Favorisé {c |}{res}     12.42       2.58       5.04 {txt}{c |}{res}     20.05 
+{txt}{hline 15}{c +}{hline 33}{c +}{hline 10}
+         Total {c |}{res}     59.95      17.07      22.98 {txt}{c |}{res}    100.00 
+{txt}
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. *5.1.5. Diagramme en barres groupées
+. graph bar (percent), over(situation) over(niveau) asyvars ///
+>     bar(1, color(navy)) ///
+>     bar(2, color(maroon)) ///
+>     bar(3, color(orange)) ///
+>     legend(on) ///
+>     title("Niveau social selon la situation familiale") ///
+>     subtitle("Collegiens scolarises en France Metropolitaine") ///
+>     note("Source : Auteurs, 2026")
+{res}{txt}
+{com}. graph export "C:\Users\hp\Documents\STATA\Graphiques\bar_niveau_situation.png", replace
+{txt}{p 0 4 2}
+(file {bf}
+C:\Users\hp\Documents\STATA\Graphiques\bar_niveau_situation.png{rm}
+not found)
+{p_end}
+{p 0 4 2}
+file {bf}
+C:\Users\hp\Documents\STATA\Graphiques\bar_niveau_situation.png{rm}
+saved as
+PNG
+format
+{p_end}
+
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. *5.1.6. Croisements avec progression
+. tab sexe progression, col nofreq
+
+           {txt}{c |}    Evolution de la
+           {c |}   moyenne entre les
+   Sexe de {c |}      deux annees
+   l'élève {c |} A progres  A regress {c |}     Total
+{hline 11}{c +}{hline 22}{c +}{hline 10}
+    garçon {c |}{res}     53.57      44.81 {txt}{c |}{res}     50.75 
+{txt}     fille {c |}{res}     46.43      55.19 {txt}{c |}{res}     49.25 
+{txt}{hline 11}{c +}{hline 22}{c +}{hline 10}
+     Total {c |}{res}    100.00     100.00 {txt}{c |}{res}    100.00 
+{txt}
+{com}. tab niveau progression, col nofreq
+
+               {txt}{c |}    Evolution de la
+ Niveau social {c |}   moyenne entre les
+des parents de {c |}      deux annees
+       l'élève {c |} A progres  A regress {c |}     Total
+{hline 15}{c +}{hline 22}{c +}{hline 10}
+    Défavorisé {c |}{res}     10.49      40.61 {txt}{c |}{res}     20.18 
+{txt} Intermédiaire {c |}{res}     67.59      43.28 {txt}{c |}{res}     59.77 
+{txt}      Favorisé {c |}{res}     21.92      16.10 {txt}{c |}{res}     20.05 
+{txt}{hline 15}{c +}{hline 22}{c +}{hline 10}
+         Total {c |}{res}    100.00     100.00 {txt}{c |}{res}    100.00 
+{txt}
+{com}. tab situation progression, col nofreq
+
+              {txt}{c |}    Evolution de la
+    Situation {c |}   moyenne entre les
+familliale de {c |}      deux annees
+      l'élève {c |} A progres  A regress {c |}     Total
+{hline 14}{c +}{hline 22}{c +}{hline 10}
+    Nucléaire {c |}{res}     62.26      55.09 {txt}{c |}{res}     59.95 
+{txt}  Recompensée {c |}{res}     16.60      18.08 {txt}{c |}{res}     17.07 
+{txt}Monoparentale {c |}{res}     21.15      26.84 {txt}{c |}{res}     22.98 
+{txt}{hline 14}{c +}{hline 22}{c +}{hline 10}
+        Total {c |}{res}    100.00     100.00 {txt}{c |}{res}    100.00 
+{txt}
+{com}. tab tabac progression, col nofreq
+
+ {txt}Tabagisme {c |}    Evolution de la
+ quotidien {c |}   moyenne entre les
+        de {c |}      deux annees
+   l'élève {c |} A progres  A regress {c |}     Total
+{hline 11}{c +}{hline 22}{c +}{hline 10}
+Non fumeur {c |}{res}     93.82      93.48 {txt}{c |}{res}     93.71 
+{txt}    Fumeur {c |}{res}      6.18       6.52 {txt}{c |}{res}      6.29 
+{txt}{hline 11}{c +}{hline 22}{c +}{hline 10}
+     Total {c |}{res}    100.00     100.00 {txt}{c |}{res}    100.00 
+{txt}
+{com}. tab experience progression, col nofreq
+
+ {txt}Expérimen {c |}
+tation des {c |}
+  boissons {c |}    Evolution de la
+ alcoolisé {c |}   moyenne entre les
+    es par {c |}      deux annees
+   l'élève {c |} A progres  A regress {c |}     Total
+{hline 11}{c +}{hline 22}{c +}{hline 10}
+       Oui {c |}{res}     29.13      28.97 {txt}{c |}{res}     29.08 
+{txt}    Aucune {c |}{res}     70.87      71.03 {txt}{c |}{res}     70.92 
+{txt}{hline 11}{c +}{hline 22}{c +}{hline 10}
+     Total {c |}{res}    100.00     100.00 {txt}{c |}{res}    100.00 
+{txt}
+{com}. tab ivresse progression, col nofreq
+
+   {txt}L'élève {c |}
+    a t-il {c |}
+      déjà {c |}    Evolution de la
+  été ivre {c |}   moyenne entre les
+  au cours {c |}      deux annees
+de sa vie? {c |} A progres  A regress {c |}     Total
+{hline 11}{c +}{hline 22}{c +}{hline 10}
+       Oui {c |}{res}     86.10      83.66 {txt}{c |}{res}     85.32 
+{txt}    Jamais {c |}{res}     13.90      16.34 {txt}{c |}{res}     14.68 
+{txt}{hline 11}{c +}{hline 22}{c +}{hline 10}
+     Total {c |}{res}    100.00     100.00 {txt}{c |}{res}    100.00 
+{txt}
+{com}. tab alcool progression, col nofreq
+
+ {txt}Fréquence d'usage {c |}
+      d'alcool par {c |}    Evolution de la
+   l'élève le mois {c |}   moyenne entre les
+         précédent {c |}      deux annees
+         l'enquête {c |} A progres  A regress {c |}     Total
+{hline 19}{c +}{hline 22}{c +}{hline 10}
+Moins de 10 usages {c |}{res}     97.52      96.69 {txt}{c |}{res}     97.25 
+{txt} Plus de 10 usages {c |}{res}      2.48       3.31 {txt}{c |}{res}      2.75 
+{txt}{hline 19}{c +}{hline 22}{c +}{hline 10}
+             Total {c |}{res}    100.00     100.00 {txt}{c |}{res}    100.00 
+{txt}
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. *5.2.1. Covariance et corrélation
+. correlate note2 activite, covariance
+{txt}(obs=11,638)
+
+             {c |}    note2 activite
+{hline 13}{c +}{hline 18}
+       note2 {c |}{res}  4.00044
+    {txt}activite {c |}{res}  10.9743  72.3179
+
+{txt}
+{com}. correlate note2 activite
+{txt}(obs=11,638)
+
+             {c |}    note2 activite
+{hline 13}{c +}{hline 18}
+       note2 {c |}{res}   1.0000
+    {txt}activite {c |}{res}   0.6452   1.0000
+
+{txt}
+{com}. 
+. *5.2.2. Nuage de points
+. twoway scatter note2 activite, ///
+>     msymbol(circle_hollow) mcolor(navy) msize(small) ///
+>     title("Relation entre la note actuelle et l'activite sportive") ///
+>     subtitle("Collegiens scolarises en France Metropolitaine") ///
+>     note("Source : Auteurs, 2026")
+{res}{txt}
+{com}. graph export "C:\Users\hp\Documents\STATA\Graphiques\scatter_note2_activite.png", replace
+{txt}{p 0 4 2}
+(file {bf}
+C:\Users\hp\Documents\STATA\Graphiques\scatter_note2_activite.png{rm}
+not found)
+{p_end}
+{p 0 4 2}
+file {bf}
+C:\Users\hp\Documents\STATA\Graphiques\scatter_note2_activite.png{rm}
+saved as
+PNG
+format
+{p_end}
+
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. *5.2.3. Matrice de corrélation
+. pwcorr age activite note1 note2 note, star(0.05)
+
+             {txt}{c |}      age activite    note1    note2     note
+{hline 13}{c +}{hline 45}
+         age {c |} {res}  1.0000 
+    {txt}activite {c |} {res} -0.0145   1.0000 
+       {txt}note1 {c |} {res} -0.0520*  0.0415*  1.0000 
+       {txt}note2 {c |} {res} -0.0160   0.6452*  0.1020*  1.0000 
+        {txt}note {c |} {res} -0.0285* -0.4321*  0.6985* -0.6406*  1.0000 
+{txt}
+{com}. 
+. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. *5.2.4. Régression linéaire simple
+. regress note2 activite
+
+{txt}      Source {c |}       SS           df       MS      Number of obs   ={res}    11,638
+{txt}{hline 13}{c +}{hline 34}   F(1, 11636)     = {res}  8298.75
+{txt}       Model {c |} {res} 19379.8477         1  19379.8477   {txt}Prob > F        ={res}    0.0000
+{txt}    Residual {c |} {res} 27173.2251    11,636  2.33527201   {txt}R-squared       ={res}    0.4163
+{txt}{hline 13}{c +}{hline 34}   Adj R-squared   ={res}    0.4162
+{txt}       Total {c |} {res} 46553.0728    11,637  4.00043592   {txt}Root MSE        =   {res} 1.5282
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}       note2{col 14}{c |} Coefficient{col 26}  Std. err.{col 38}      t{col 46}   P>|t|{col 54}     [95% con{col 67}f. interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 4}activite {c |}{col 14}{res}{space 2} .1517511{col 26}{space 2} .0016658{col 37}{space 1}   91.10{col 46}{space 3}0.000{col 54}{space 4} .1484858{col 67}{space 3} .1550164
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} 9.927707{col 26}{space 2} .0416943{col 37}{space 1}  238.11{col 46}{space 3}0.000{col 54}{space 4} 9.845979{col 67}{space 3} 10.00943
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}{txt}
+{com}. 
+. *5.2.5. Régressions simples avec écart de notes
+. regress note age
+
+{txt}      Source {c |}       SS           df       MS      Number of obs   ={res}    11,625
+{txt}{hline 13}{c +}{hline 34}   F(1, 11623)     = {res}     9.44
+{txt}       Model {c |} {res} 73.0223024         1  73.0223024   {txt}Prob > F        ={res}    0.0021
+{txt}    Residual {c |} {res}  89870.569    11,623   7.7321319   {txt}R-squared       ={res}    0.0008
+{txt}{hline 13}{c +}{hline 34}   Adj R-squared   ={res}    0.0007
+{txt}       Total {c |} {res} 89943.5913    11,624  7.73774874   {txt}Root MSE        =   {res} 2.7807
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}        note{col 14}{c |} Coefficient{col 26}  Std. err.{col 38}      t{col 46}   P>|t|{col 54}     [95% con{col 67}f. interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 9}age {c |}{col 14}{res}{space 2}-.0643526{col 26}{space 2} .0209405{col 37}{space 1}   -3.07{col 46}{space 3}0.002{col 54}{space 4}-.1053996{col 67}{space 3}-.0233056
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} .0399962{col 26}{space 2}  .277196{col 37}{space 1}    0.14{col 46}{space 3}0.885{col 54}{space 4}-.5033545{col 67}{space 3} .5833469
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}{txt}
+{com}. regress note activite
+
+{txt}      Source {c |}       SS           df       MS      Number of obs   ={res}    11,625
+{txt}{hline 13}{c +}{hline 34}   F(1, 11623)     = {res}  2667.98
+{txt}       Model {c |} {res} 16791.5741         1  16791.5741   {txt}Prob > F        ={res}    0.0000
+{txt}    Residual {c |} {res} 73152.0173    11,623  6.29372944   {txt}R-squared       ={res}    0.1867
+{txt}{hline 13}{c +}{hline 34}   Adj R-squared   ={res}    0.1866
+{txt}       Total {c |} {res} 89943.5913    11,624  7.73774874   {txt}Root MSE        =   {res} 2.5087
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}        note{col 14}{c |} Coefficient{col 26}  Std. err.{col 38}      t{col 46}   P>|t|{col 54}     [95% con{col 67}f. interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 4}activite {c |}{col 14}{res}{space 2}-.1413168{col 26}{space 2} .0027359{col 37}{space 1}  -51.65{col 46}{space 3}0.000{col 54}{space 4}-.1466796{col 67}{space 3}-.1359539
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} 2.518246{col 26}{space 2} .0684742{col 37}{space 1}   36.78{col 46}{space 3}0.000{col 54}{space 4} 2.384025{col 67}{space 3} 2.652467
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}{txt}
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. *5.3.1. Activité sportive selon le sexe
+. tabstat activite, by(sexe) statistics(n mean sd min p25 p50 p75 max) columns(statistics)
+
+{txt}Summary for variables: activite
+Group variable: sexe (Sexe de l'élève)
+
+{ralign 6:sexe} {...}
+{c |}         N      Mean        SD       Min       p25       p50       p75       Max
+{hline 7}{c +}{hline 80}
+{ralign 6:garçon} {...}
+{c |}{...}
+ {res}     5906  24.57163  8.493841  .7864812  19.42162  24.31334  29.83812  61.98546
+{txt}{ralign 6:fille} {...}
+{c |}{...}
+ {res}     5732  22.47837  8.383571  .7706548  17.32665  22.19415  27.40207  60.53485
+{txt}{hline 7}{c +}{hline 80}
+{ralign 6:Total} {...}
+{c |}{...}
+ {res}    11638  23.54065  8.503991  .7706548  18.32101  23.28795   28.7221  61.98546
+{txt}{hline 7}{c BT}{hline 80}
+
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. *5.3.2. Box plot groupé
+. graph box activite, over(sexe) ///
+>     title("Activite sportive selon le sexe") ///
+>     subtitle("Collegiens scolarises en France Metropolitaine") ///
+>     note("Source : Auteurs, 2026")
+{res}{txt}
+{com}. graph export "C:\Users\hp\Documents\STATA\Graphiques\boxplot_activite_sexe.png", replace
+{txt}{p 0 4 2}
+(file {bf}
+C:\Users\hp\Documents\STATA\Graphiques\boxplot_activite_sexe.png{rm}
+not found)
+{p_end}
+{p 0 4 2}
+file {bf}
+C:\Users\hp\Documents\STATA\Graphiques\boxplot_activite_sexe.png{rm}
+saved as
+PNG
+format
+{p_end}
+
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. *5.3.3. Activité selon niveau social
+. tabstat activite, by(niveau) statistics(n mean sd min p25 p50 p75 max) columns(statistics)
+
+{txt}Summary for variables: activite
+Group variable: niveau (Niveau social des parents de l'élève)
+
+{ralign 13:niveau} {...}
+{c |}         N      Mean        SD       Min       p25       p50       p75       Max
+{hline 14}{c +}{hline 80}
+{ralign 13:Défavorisé} {...}
+{c |}{...}
+ {res}     2349  13.87535  6.811756  .7706548  8.845698   13.0436  17.82836  44.23147
+{txt}{ralign 13:Intermédiaire} {...}
+{c |}{...}
+ {res}     6956    26.015   7.01037  12.33865  20.94604  24.99123  30.16811  61.98546
+{txt}{ralign 13:Favorisé} {...}
+{c |}{...}
+ {res}     2333  25.89479  7.048424  12.57617  20.77451  24.74911  29.86556  59.26327
+{txt}{hline 14}{c +}{hline 80}
+{ralign 13:Total} {...}
+{c |}{...}
+ {res}    11638  23.54065  8.503991  .7706548  18.32101  23.28795   28.7221  61.98546
+{txt}{hline 14}{c BT}{hline 80}
+
+{com}. 
+. *5.3.4. Histogramme groupé
+. histogram activite, by(niveau, ///
+>     title("Distribution de l'activite sportive par niveau social") ///
+>     subtitle("Collegiens scolarises en France Metropolitaine") ///
+>     note("Source : Auteurs, 2026")) ///
+>     percent fcolor(ltblue) lcolor(navy)
+{res}{txt}
+{com}. graph export "C:\Users\hp\Documents\STATA\Graphiques\hist_activite_niveau.png", replace
+{txt}{p 0 4 2}
+(file {bf}
+C:\Users\hp\Documents\STATA\Graphiques\hist_activite_niveau.png{rm}
+not found)
+{p_end}
+{p 0 4 2}
+file {bf}
+C:\Users\hp\Documents\STATA\Graphiques\hist_activite_niveau.png{rm}
+saved as
+PNG
+format
+{p_end}
+
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. *5.3.5. Écart de notes selon variables catégorielles
+. tabstat note, by(sexe) statistics(n mean sd min p50 max) columns(statistics)
+
+{txt}Summary for variables: note
+Group variable: sexe (Sexe de l'élève)
+
+{ralign 6:sexe} {...}
+{c |}         N      Mean        SD       Min       p50       Max
+{hline 7}{c +}{hline 60}
+{ralign 6:garçon} {...}
+{c |}{...}
+ {res}     5897  -1.07046  2.445137     -7.29     -1.33     10.49
+{txt}{ralign 6:fille} {...}
+{c |}{...}
+ {res}     5728 -.5381267  3.066967     -7.66 -.8449998    115.57
+{txt}{hline 7}{c +}{hline 60}
+{ralign 6:Total} {...}
+{c |}{...}
+ {res}    11625 -.8081626  2.781681     -7.66     -1.09    115.57
+{txt}{hline 7}{c BT}{hline 60}
+
+{com}. tabstat note, by(niveau) statistics(n mean sd min p50 max) columns(statistics)
+
+{txt}Summary for variables: note
+Group variable: niveau (Niveau social des parents de l'élève)
+
+{ralign 13:niveau} {...}
+{c |}         N      Mean        SD       Min       p50       Max
+{hline 14}{c +}{hline 60}
+{ralign 13:Défavorisé} {...}
+{c |}{...}
+ {res}     2347   1.40153  3.197456     -7.25      1.32      12.7
+{txt}{ralign 13:Intermédiaire} {...}
+{c |}{...}
+ {res}     6947 -1.412941  2.005347     -7.29     -1.48      10.9
+{txt}{ralign 13:Favorisé} {...}
+{c |}{...}
+ {res}     2331 -1.230622  3.183195     -7.66     -1.25    115.57
+{txt}{hline 14}{c +}{hline 60}
+{ralign 13:Total} {...}
+{c |}{...}
+ {res}    11625 -.8081626  2.781681     -7.66     -1.09    115.57
+{txt}{hline 14}{c BT}{hline 60}
+
+{com}. tabstat note, by(situation) statistics(n mean sd min p50 max) columns(statistics)
+
+{txt}Summary for variables: note
+Group variable: situation (Situation familliale de l'élève)
+
+{ralign 13:situation} {...}
+{c |}         N      Mean        SD       Min       p50       Max
+{hline 14}{c +}{hline 60}
+{ralign 13:Nucléaire} {...}
+{c |}{...}
+ {res}     6969 -1.005392  2.414544     -7.66     -1.21     12.66
+{txt}{ralign 13:Recompensée} {...}
+{c |}{...}
+ {res}     1986 -.6694209  2.648791     -7.25     -1.01      9.53
+{txt}{ralign 13:Monoparentale} {...}
+{c |}{...}
+ {res}     2670 -.3965693  3.602141     -7.24     -.855    115.57
+{txt}{hline 14}{c +}{hline 60}
+{ralign 13:Total} {...}
+{c |}{...}
+ {res}    11625 -.8081626  2.781681     -7.66     -1.09    115.57
+{txt}{hline 14}{c BT}{hline 60}
+
+{com}. tabstat note, by(tabac) statistics(n mean sd min p50 max) columns(statistics)
+
+{txt}Summary for variables: note
+Group variable: tabac (Tabagisme quotidien de l'élève)
+
+{ralign 10:tabac} {...}
+{c |}         N      Mean        SD       Min       p50       Max
+{hline 11}{c +}{hline 60}
+{ralign 10:Non fumeur} {...}
+{c |}{...}
+ {res}    10894 -.8105627  2.796252     -7.66     -1.09    115.57
+{txt}{ralign 10:Fumeur} {...}
+{c |}{...}
+ {res}      731  -.772394  2.556211     -6.65 -1.099999      9.49
+{txt}{hline 11}{c +}{hline 60}
+{ralign 10:Total} {...}
+{c |}{...}
+ {res}    11625 -.8081626  2.781681     -7.66     -1.09    115.57
+{txt}{hline 11}{c BT}{hline 60}
+
+{com}. tabstat note, by(experience) statistics(n mean sd min p50 max) columns(statistics)
+
+{txt}Summary for variables: note
+Group variable: experience (Expérimentation des boissons alcoolisées par l'élève)
+
+{ralign 10:experience} {...}
+{c |}         N      Mean        SD       Min       p50       Max
+{hline 11}{c +}{hline 60}
+{ralign 10:Oui} {...}
+{c |}{...}
+ {res}     3380 -.7974822  3.247085     -7.66     -1.09    115.57
+{txt}{ralign 10:Aucune} {...}
+{c |}{...}
+ {res}     8245 -.8125409  2.566825     -7.29 -1.099999     11.16
+{txt}{hline 11}{c +}{hline 60}
+{ralign 10:Total} {...}
+{c |}{...}
+ {res}    11625 -.8081626  2.781681     -7.66     -1.09    115.57
+{txt}{hline 11}{c BT}{hline 60}
+
+{com}. tabstat note, by(ivresse) statistics(n mean sd min p50 max) columns(statistics)
+
+{txt}Summary for variables: note
+Group variable: ivresse (L'élève a t-il déjà été ivre au cours de sa vie?)
+
+{ralign 7:ivresse} {...}
+{c |}         N      Mean        SD       Min       p50       Max
+{hline 8}{c +}{hline 60}
+{ralign 7:Oui} {...}
+{c |}{...}
+ {res}     9917 -.8522396  2.791788     -7.66 -1.120001    115.57
+{txt}{ralign 7:Jamais} {...}
+{c |}{...}
+ {res}     1708 -.5522424  2.708915     -6.81 -.8900003     11.16
+{txt}{hline 8}{c +}{hline 60}
+{ralign 7:Total} {...}
+{c |}{...}
+ {res}    11625 -.8081626  2.781681     -7.66     -1.09    115.57
+{txt}{hline 8}{c BT}{hline 60}
+
+{com}. tabstat note, by(alcool) statistics(n mean sd min p50 max) columns(statistics)
+
+{txt}Summary for variables: note
+Group variable: alcool (Fréquence d'usage d'alcool par l'élève le mois précédent l'enquête)
+
+{ralign 16:alcool} {...}
+{c |}         N      Mean        SD       Min       p50       Max
+{hline 17}{c +}{hline 60}
+{ralign 16:Moins de 10 usag} {...}
+{c |}{...}
+ {res}    11305 -.8221973  2.781105     -7.66      -1.1    115.57
+{txt}{ralign 16:Plus de 10 usage} {...}
+{c |}{...}
+ {res}      320 -.3123438   2.76078     -6.08 -.6150002     11.16
+{txt}{hline 17}{c +}{hline 60}
+{ralign 16:Total} {...}
+{c |}{...}
+ {res}    11625 -.8081626  2.781681     -7.66     -1.09    115.57
+{txt}{hline 17}{c BT}{hline 60}
+
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. *==============================================================================
+. * SECTION 6 : STATISTIQUES DESCRIPTIVES TRI-VARIÉES
+. *==============================================================================
+. 
+. *6.1. Notes selon sexe
+. tabstat note1 note2, by(sexe) statistics(n mean sd min p50 max) columns(statistics)
+
+{txt}Summary for variables: note1 note2
+Group variable: sexe (Sexe de l'élève)
+
+{ralign 6:sexe} {...}
+{c |}         N      Mean        SD       Min       p50       Max
+{hline 7}{c +}{hline 60}
+{ralign 6:garçon} {...}
+{c |}{...}
+ {res}     5897  12.58997    1.8424      5.85     12.61     18.59
+{space 6} {...}
+{txt}{c |}{...}
+ {res}     5906   13.6611  1.881388         2     14.32     16.12
+{txt}{hline 7}{c +}{hline 60}
+{ralign 6:fille} {...}
+{c |}{...}
+ {res}     5728  12.79568  2.416898         5     12.79       130
+{space 6} {...}
+{txt}{c |}{...}
+ {res}     5732  13.33406  2.102773      2.91     14.05     16.02
+{txt}{hline 7}{c +}{hline 60}
+{ralign 6:Total} {...}
+{c |}{...}
+ {res}    11625  12.69133  2.147163         5      12.7       130
+{space 6} {...}
+{txt}{c |}{...}
+ {res}    11638  13.50003  2.000109         2     14.18     16.12
+{txt}{hline 7}{c BT}{hline 60}
+
+{com}. 
+. *6.2. Graphique tri-varié
+. twoway (scatter note1 note2 if sexe==1, msymbol(circle) mcolor(pink) msize(small)) ///
+>        (scatter note1 note2 if sexe==2, msymbol(square) mcolor(blue) msize(small)), ///
+>     legend(order(1 "Garcons" 2 "Filles")) ///
+>     title("Relation entre notes selon le sexe") ///
+>     subtitle("Collegiens scolarises en France Metropolitaine") ///
+>     note("Source : Auteurs, 2026")
+{res}{txt}
+{com}. graph export "C:\Users\hp\Documents\STATA\Graphiques\scatter_notes_sexe.png", replace
+{txt}{p 0 4 2}
+(file {bf}
+C:\Users\hp\Documents\STATA\Graphiques\scatter_notes_sexe.png{rm}
+not found)
+{p_end}
+{p 0 4 2}
+file {bf}
+C:\Users\hp\Documents\STATA\Graphiques\scatter_notes_sexe.png{rm}
+saved as
+PNG
+format
+{p_end}
+
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. *==============================================================================
+. * SECTION 7 : ANALYSE INFÉRENTIELLE
+. *==============================================================================
+. 
+. *7.1. Tests Chi2
+. 
+. *7.1.1 et 7.1.2. Test Chi2 niveau × situation
+. tab niveau situation
+
+ {txt}Niveau social {c |}     Situation familliale de
+des parents de {c |}             l'élève
+       l'élève {c |} Nucléaire  Recompens  Monoparen {c |}     Total
+{hline 15}{c +}{hline 33}{c +}{hline 10}
+    Défavorisé {c |}{res}       940        496        913 {txt}{c |}{res}     2,349 
+{txt} Intermédiaire {c |}{res}     4,591      1,191      1,174 {txt}{c |}{res}     6,956 
+{txt}      Favorisé {c |}{res}     1,446        300        587 {txt}{c |}{res}     2,333 
+{txt}{hline 15}{c +}{hline 33}{c +}{hline 10}
+         Total {c |}{res}     6,977      1,987      2,674 {txt}{c |}{res}    11,638 
+{txt}
+{com}. tab niveau situation, row nofreq
+
+ {txt}Niveau social {c |}     Situation familliale de
+des parents de {c |}             l'élève
+       l'élève {c |} Nucléaire  Recompens  Monoparen {c |}     Total
+{hline 15}{c +}{hline 33}{c +}{hline 10}
+    Défavorisé {c |}{res}     40.02      21.12      38.87 {txt}{c |}{res}    100.00 
+{txt} Intermédiaire {c |}{res}     66.00      17.12      16.88 {txt}{c |}{res}    100.00 
+{txt}      Favorisé {c |}{res}     61.98      12.86      25.16 {txt}{c |}{res}    100.00 
+{txt}{hline 15}{c +}{hline 33}{c +}{hline 10}
+         Total {c |}{res}     59.95      17.07      22.98 {txt}{c |}{res}    100.00 
+{txt}
+{com}. tab niveau situation, col nofreq
+
+ {txt}Niveau social {c |}     Situation familliale de
+des parents de {c |}             l'élève
+       l'élève {c |} Nucléaire  Recompens  Monoparen {c |}     Total
+{hline 15}{c +}{hline 33}{c +}{hline 10}
+    Défavorisé {c |}{res}     13.47      24.96      34.14 {txt}{c |}{res}     20.18 
+{txt} Intermédiaire {c |}{res}     65.80      59.94      43.90 {txt}{c |}{res}     59.77 
+{txt}      Favorisé {c |}{res}     20.73      15.10      21.95 {txt}{c |}{res}     20.05 
+{txt}{hline 15}{c +}{hline 33}{c +}{hline 10}
+         Total {c |}{res}    100.00     100.00     100.00 {txt}{c |}{res}    100.00 
+{txt}
+{com}. tab niveau situation, cell nofreq
+
+ {txt}Niveau social {c |}     Situation familliale de
+des parents de {c |}             l'élève
+       l'élève {c |} Nucléaire  Recompens  Monoparen {c |}     Total
+{hline 15}{c +}{hline 33}{c +}{hline 10}
+    Défavorisé {c |}{res}      8.08       4.26       7.84 {txt}{c |}{res}     20.18 
+{txt} Intermédiaire {c |}{res}     39.45      10.23      10.09 {txt}{c |}{res}     59.77 
+{txt}      Favorisé {c |}{res}     12.42       2.58       5.04 {txt}{c |}{res}     20.05 
+{txt}{hline 15}{c +}{hline 33}{c +}{hline 10}
+         Total {c |}{res}     59.95      17.07      22.98 {txt}{c |}{res}    100.00 
+{txt}
+{com}. tab niveau situation, chi2 expected
+{txt}
+{c TLC}{hline 20}{c TRC}
+{c |} Key{col 22}{c |}
+{c LT}{hline 20}{c RT}
+{c |}{space 5}{it:frequency}{col 22}{c |}
+{c |}{space 1}{it:expected frequency}{col 22}{c |}
+{c BLC}{hline 20}{c BRC}
+
+ Niveau social {c |}     Situation familliale de
+des parents de {c |}             l'élève
+       l'élève {c |} Nucléaire  Recompens  Monoparen {c |}     Total
+{hline 15}{c +}{hline 33}{c +}{hline 10}
+    Défavorisé {c |}{res}       940        496        913 {txt}{c |}{res}     2,349 
+               {txt}{c |}{res}   1,408.2      401.1      539.7 {txt}{c |}{res}   2,349.0 
+{txt}{hline 15}{c +}{hline 33}{c +}{hline 10}
+ Intermédiaire {c |}{res}     4,591      1,191      1,174 {txt}{c |}{res}     6,956 
+               {txt}{c |}{res}   4,170.1    1,187.6    1,598.2 {txt}{c |}{res}   6,956.0 
+{txt}{hline 15}{c +}{hline 33}{c +}{hline 10}
+      Favorisé {c |}{res}     1,446        300        587 {txt}{c |}{res}     2,333 
+               {txt}{c |}{res}   1,398.6      398.3      536.0 {txt}{c |}{res}   2,333.0 
+{txt}{hline 15}{c +}{hline 33}{c +}{hline 10}
+         Total {c |}{res}     6,977      1,987      2,674 {txt}{c |}{res}    11,638 
+               {txt}{c |}{res}   6,977.0    1,987.0    2,674.0 {txt}{c |}{res}  11,638.0 
+
+{txt}          Pearson chi2({res}4{txt}) = {res}622.1500  {txt} Pr = {res}0.000
+{txt}
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. *7.2. Tests de corrélation
+. 
+. *7.2.1. Test corrélation note2 ~ activite
+. pwcorr note2 activite, star(0.05) sig
+
+             {txt}{c |}    note2 activite
+{hline 13}{c +}{hline 18}
+       note2 {c |} {res}  1.0000 
+             {txt}{c |}
+             {c |}
+    activite {c |} {res}  0.6452*  1.0000 
+             {txt}{c |}{res}   0.0000
+             {txt}{c |}
+
+{com}. 
+. *7.2.2. Matrice de corrélation avec p-values
+. pwcorr age activite note1 note2 note, star(0.05) sig
+
+             {txt}{c |}      age activite    note1    note2     note
+{hline 13}{c +}{hline 45}
+         age {c |} {res}  1.0000 
+             {txt}{c |}
+             {c |}
+    activite {c |} {res} -0.0145   1.0000 
+             {txt}{c |}{res}   0.1166
+             {txt}{c |}
+       note1 {c |} {res} -0.0520*  0.0415*  1.0000 
+             {txt}{c |}{res}   0.0000   0.0000
+             {txt}{c |}
+       note2 {c |} {res} -0.0160   0.6452*  0.1020*  1.0000 
+             {txt}{c |}{res}   0.0841   0.0000   0.0000
+             {txt}{c |}
+        note {c |} {res} -0.0285* -0.4321*  0.6985* -0.6406*  1.0000 
+             {txt}{c |}{res}   0.0021   0.0000   0.0000   0.0000
+             {txt}{c |}
+
+{com}. 
+. *7.2.3. Régression avec tests
+. regress note2 activite
+
+{txt}      Source {c |}       SS           df       MS      Number of obs   ={res}    11,638
+{txt}{hline 13}{c +}{hline 34}   F(1, 11636)     = {res}  8298.75
+{txt}       Model {c |} {res} 19379.8477         1  19379.8477   {txt}Prob > F        ={res}    0.0000
+{txt}    Residual {c |} {res} 27173.2251    11,636  2.33527201   {txt}R-squared       ={res}    0.4163
+{txt}{hline 13}{c +}{hline 34}   Adj R-squared   ={res}    0.4162
+{txt}       Total {c |} {res} 46553.0728    11,637  4.00043592   {txt}Root MSE        =   {res} 1.5282
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}       note2{col 14}{c |} Coefficient{col 26}  Std. err.{col 38}      t{col 46}   P>|t|{col 54}     [95% con{col 67}f. interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 4}activite {c |}{col 14}{res}{space 2} .1517511{col 26}{space 2} .0016658{col 37}{space 1}   91.10{col 46}{space 3}0.000{col 54}{space 4} .1484858{col 67}{space 3} .1550164
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} 9.927707{col 26}{space 2} .0416943{col 37}{space 1}  238.11{col 46}{space 3}0.000{col 54}{space 4} 9.845979{col 67}{space 3} 10.00943
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}{txt}
+{com}. lincom _cons + 16*activite
+
+{p 0 7}{space 1}{text:( 1)}{space 1} {res}16{res}*{res}activite + _cons = 0{p_end}
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}       note2{col 14}{c |} Coefficient{col 26}  Std. err.{col 38}      t{col 46}   P>|t|{col 54}     [95% con{col 67}f. interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 9}(1) {c |}{col 14}{res}{space 2} 12.35572{col 26}{space 2} .0189326{col 37}{space 1}  652.61{col 46}{space 3}0.000{col 54}{space 4} 12.31861{col 67}{space 3} 12.39284
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+
+{com}. 
+. *7.2.4. Régressions simples - écart de notes
+. regress note age
+
+{txt}      Source {c |}       SS           df       MS      Number of obs   ={res}    11,625
+{txt}{hline 13}{c +}{hline 34}   F(1, 11623)     = {res}     9.44
+{txt}       Model {c |} {res} 73.0223024         1  73.0223024   {txt}Prob > F        ={res}    0.0021
+{txt}    Residual {c |} {res}  89870.569    11,623   7.7321319   {txt}R-squared       ={res}    0.0008
+{txt}{hline 13}{c +}{hline 34}   Adj R-squared   ={res}    0.0007
+{txt}       Total {c |} {res} 89943.5913    11,624  7.73774874   {txt}Root MSE        =   {res} 2.7807
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}        note{col 14}{c |} Coefficient{col 26}  Std. err.{col 38}      t{col 46}   P>|t|{col 54}     [95% con{col 67}f. interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 9}age {c |}{col 14}{res}{space 2}-.0643526{col 26}{space 2} .0209405{col 37}{space 1}   -3.07{col 46}{space 3}0.002{col 54}{space 4}-.1053996{col 67}{space 3}-.0233056
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} .0399962{col 26}{space 2}  .277196{col 37}{space 1}    0.14{col 46}{space 3}0.885{col 54}{space 4}-.5033545{col 67}{space 3} .5833469
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}{txt}
+{com}. regress note activite
+
+{txt}      Source {c |}       SS           df       MS      Number of obs   ={res}    11,625
+{txt}{hline 13}{c +}{hline 34}   F(1, 11623)     = {res}  2667.98
+{txt}       Model {c |} {res} 16791.5741         1  16791.5741   {txt}Prob > F        ={res}    0.0000
+{txt}    Residual {c |} {res} 73152.0173    11,623  6.29372944   {txt}R-squared       ={res}    0.1867
+{txt}{hline 13}{c +}{hline 34}   Adj R-squared   ={res}    0.1866
+{txt}       Total {c |} {res} 89943.5913    11,624  7.73774874   {txt}Root MSE        =   {res} 2.5087
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}        note{col 14}{c |} Coefficient{col 26}  Std. err.{col 38}      t{col 46}   P>|t|{col 54}     [95% con{col 67}f. interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 4}activite {c |}{col 14}{res}{space 2}-.1413168{col 26}{space 2} .0027359{col 37}{space 1}  -51.65{col 46}{space 3}0.000{col 54}{space 4}-.1466796{col 67}{space 3}-.1359539
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} 2.518246{col 26}{space 2} .0684742{col 37}{space 1}   36.78{col 46}{space 3}0.000{col 54}{space 4} 2.384025{col 67}{space 3} 2.652467
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}{txt}
+{com}. 
+. *7.3. Tests de comparaison
+. 
+. *7.3.1. Test t activité ~ sexe
+. tabstat activite, by(sexe) statistics(n mean sd) columns(statistics)
+
+{txt}Summary for variables: activite
+Group variable: sexe (Sexe de l'élève)
+
+{ralign 6:sexe} {...}
+{c |}         N      Mean        SD
+{hline 7}{c +}{hline 30}
+{ralign 6:garçon} {...}
+{c |}{...}
+ {res}     5906  24.57163  8.493841
+{txt}{ralign 6:fille} {...}
+{c |}{...}
+ {res}     5732  22.47837  8.383571
+{txt}{hline 7}{c +}{hline 30}
+{ralign 6:Total} {...}
+{c |}{...}
+ {res}    11638  23.54065  8.503991
+{txt}{hline 7}{c BT}{hline 30}
+
+{com}. ttest activite, by(sexe)
+
+{txt}Two-sample t test with equal variances
+{hline 9}{c TT}{hline 68}
+   Group{col 10}{c |}{col 16}Obs{col 27}Mean{col 35}Std. err.{col 47}Std. dev.{col 59}[95% conf. interval]
+{hline 9}{c +}{hline 68}
+  garçon {c |}{res}{col 12}  5,906{col 22} 24.57163{col 34} .1105242{col 46} 8.493841{col 58} 24.35496{col 70} 24.78829
+   {txt}fille {c |}{res}{col 12}  5,732{col 22} 22.47837{col 34} .1107327{col 46} 8.383571{col 58} 22.26129{col 70} 22.69545
+{txt}{hline 9}{c +}{hline 68}
+Combined {c |}{res}{col 12} 11,638{col 22} 23.54065{col 34} .0788286{col 46} 8.503991{col 58} 23.38613{col 70} 23.69516
+{txt}{hline 9}{c +}{hline 68}
+    diff {c |}{res}{col 22} 2.093254{col 34} .1564829{col 58} 1.786521{col 70} 2.399986
+{txt}{hline 9}{c BT}{hline 68}
+    diff = mean({res}garçon{txt}) - mean({res}fille{txt})                             t = {res} 13.3769
+{txt}H0: diff = 0                                     Degrees of freedom = {res}   11636
+
+    {txt}Ha: diff < 0                 Ha: diff != 0                 Ha: diff > 0
+ Pr(T < t) = {res}1.0000         {txt}Pr(|T| > |t|) = {res}0.0000          {txt}Pr(T > t) = {res}0.0000
+{txt}
+{com}. 
+. *7.3.2. ANOVA activité ~ niveau
+. tabstat activite, by(niveau) statistics(n mean sd) columns(statistics)
+
+{txt}Summary for variables: activite
+Group variable: niveau (Niveau social des parents de l'élève)
+
+{ralign 13:niveau} {...}
+{c |}         N      Mean        SD
+{hline 14}{c +}{hline 30}
+{ralign 13:Défavorisé} {...}
+{c |}{...}
+ {res}     2349  13.87535  6.811756
+{txt}{ralign 13:Intermédiaire} {...}
+{c |}{...}
+ {res}     6956    26.015   7.01037
+{txt}{ralign 13:Favorisé} {...}
+{c |}{...}
+ {res}     2333  25.89479  7.048424
+{txt}{hline 14}{c +}{hline 30}
+{ralign 13:Total} {...}
+{c |}{...}
+ {res}    11638  23.54065  8.503991
+{txt}{hline 14}{c BT}{hline 30}
+
+{com}. oneway activite niveau, tabulate
+
+     {txt}Niveau {c |}
+ social des {c |} Summary of Nombre d'heure de sport
+ parents de {c |}    par mois effectué par l'élève
+    l'élève {c |}        Mean   Std. dev.       Freq.
+{hline 12}{c +}{hline 36}
+  Défavoris {c |}  {res} 13.875347   6.8117561       2,349
+  {txt}Intermédi {c |}  {res} 26.014996   7.0103701       6,956
+  {txt} Favorisé {c |}  {res}  25.89479   7.0484242       2,333
+{txt}{hline 12}{c +}{hline 36}
+      Total {c |}  {res} 23.540647   8.5039912      11,638
+
+                        {txt}Analysis of variance
+    Source              SS         df      MS            F     Prob > F
+{hline 72}
+Between groups     {res} 274955.856      2   137477.928   2823.04     0.0000
+{txt} Within groups     {res} 566607.154  11635   48.6985092
+{txt}{hline 72}
+    Total          {res} 841563.011  11637   72.3178663
+
+{txt}Bartlett's equal-variances test: chi2({res}2{txt}) = {res}  3.4586{txt}    Prob>chi2 = {res}0.177
+{txt}
+{com}. 
+. *7.3.3. Tests avec écart de notes
+. ttest note, by(sexe)
+
+{txt}Two-sample t test with equal variances
+{hline 9}{c TT}{hline 68}
+   Group{col 10}{c |}{col 16}Obs{col 27}Mean{col 35}Std. err.{col 47}Std. dev.{col 59}[95% conf. interval]
+{hline 9}{c +}{hline 68}
+  garçon {c |}{res}{col 12}  5,897{col 22} -1.07046{col 34} .0318411{col 46} 2.445137{col 58} -1.13288{col 70}-1.008039
+   {txt}fille {c |}{res}{col 12}  5,728{col 22}-.5381267{col 34} .0405236{col 46} 3.066967{col 58}-.6175683{col 70}-.4586852
+{txt}{hline 9}{c +}{hline 68}
+Combined {c |}{res}{col 12} 11,625{col 22}-.8081626{col 34} .0257995{col 46} 2.781681{col 58}-.8587339{col 70}-.7575913
+{txt}{hline 9}{c +}{hline 68}
+    diff {c |}{res}{col 22}-.5323328{col 34} .0513699{col 58}-.6330264{col 70}-.4316393
+{txt}{hline 9}{c BT}{hline 68}
+    diff = mean({res}garçon{txt}) - mean({res}fille{txt})                             t = {res}-10.3627
+{txt}H0: diff = 0                                     Degrees of freedom = {res}   11623
+
+    {txt}Ha: diff < 0                 Ha: diff != 0                 Ha: diff > 0
+ Pr(T < t) = {res}0.0000         {txt}Pr(|T| > |t|) = {res}0.0000          {txt}Pr(T > t) = {res}1.0000
+{txt}
+{com}. oneway note niveau
+
+                        {txt}Analysis of variance
+    Source              SS         df      MS            F     Prob > F
+{hline 72}
+Between groups     {res} 14416.7201      2   7208.36007   1109.22     0.0000
+{txt} Within groups     {res} 75526.8712  11622   6.49861222
+{txt}{hline 72}
+    Total          {res} 89943.5913  11624   7.73774874
+
+{txt}Bartlett's equal-variances test: chi2({res}2{txt}) = {res} 1.2e+03{txt}    Prob>chi2 = {res}0.000
+{txt}
+{com}. oneway note situation
+
+                        {txt}Analysis of variance
+    Source              SS         df      MS            F     Prob > F
+{hline 72}
+Between groups     {res} 761.642588      2   380.821294     49.63     0.0000
+{txt} Within groups     {res} 89181.9488  11622   7.67354575
+{txt}{hline 72}
+    Total          {res} 89943.5913  11624   7.73774874
+
+{txt}Bartlett's equal-variances test: chi2({res}2{txt}) = {res}690.2385{txt}    Prob>chi2 = {res}0.000
+{txt}
+{com}. ttest note, by(tabac)
+
+{txt}Two-sample t test with equal variances
+{hline 9}{c TT}{hline 68}
+   Group{col 10}{c |}{col 16}Obs{col 27}Mean{col 35}Std. err.{col 47}Std. dev.{col 59}[95% conf. interval]
+{hline 9}{c +}{hline 68}
+Non fume {c |}{res}{col 12} 10,894{col 22}-.8105627{col 34} .0267906{col 46} 2.796252{col 58}-.8630772{col 70}-.7580482
+  {txt}Fumeur {c |}{res}{col 12}    731{col 22} -.772394{col 34} .0945449{col 46} 2.556211{col 58}-.9580063{col 70}-.5867817
+{txt}{hline 9}{c +}{hline 68}
+Combined {c |}{res}{col 12} 11,625{col 22}-.8081626{col 34} .0257995{col 46} 2.781681{col 58}-.8587339{col 70}-.7575913
+{txt}{hline 9}{c +}{hline 68}
+    diff {c |}{res}{col 22}-.0381687{col 34}  .106284{col 58}-.2465031{col 70} .1701657
+{txt}{hline 9}{c BT}{hline 68}
+    diff = mean({res}Non fume{txt}) - mean({res}Fumeur{txt})                          t = {res} -0.3591
+{txt}H0: diff = 0                                     Degrees of freedom = {res}   11623
+
+    {txt}Ha: diff < 0                 Ha: diff != 0                 Ha: diff > 0
+ Pr(T < t) = {res}0.3598         {txt}Pr(|T| > |t|) = {res}0.7195          {txt}Pr(T > t) = {res}0.6402
+{txt}
+{com}. ttest note, by(experience)
+
+{txt}Two-sample t test with equal variances
+{hline 9}{c TT}{hline 68}
+   Group{col 10}{c |}{col 16}Obs{col 27}Mean{col 35}Std. err.{col 47}Std. dev.{col 59}[95% conf. interval]
+{hline 9}{c +}{hline 68}
+     Oui {c |}{res}{col 12}  3,380{col 22}-.7974822{col 34} .0558516{col 46} 3.247085{col 58}-.9069885{col 70} -.687976
+  {txt}Aucune {c |}{res}{col 12}  8,245{col 22}-.8125409{col 34} .0282684{col 46} 2.566825{col 58}-.8679541{col 70}-.7571278
+{txt}{hline 9}{c +}{hline 68}
+Combined {c |}{res}{col 12} 11,625{col 22}-.8081626{col 34} .0257995{col 46} 2.781681{col 58}-.8587339{col 70}-.7575913
+{txt}{hline 9}{c +}{hline 68}
+    diff {c |}{res}{col 22} .0150587{col 34} .0568156{col 58}-.0963094{col 70} .1264268
+{txt}{hline 9}{c BT}{hline 68}
+    diff = mean({res}Oui{txt}) - mean({res}Aucune{txt})                               t = {res}  0.2650
+{txt}H0: diff = 0                                     Degrees of freedom = {res}   11623
+
+    {txt}Ha: diff < 0                 Ha: diff != 0                 Ha: diff > 0
+ Pr(T < t) = {res}0.6045         {txt}Pr(|T| > |t|) = {res}0.7910          {txt}Pr(T > t) = {res}0.3955
+{txt}
+{com}. ttest note, by(ivresse)
+
+{txt}Two-sample t test with equal variances
+{hline 9}{c TT}{hline 68}
+   Group{col 10}{c |}{col 16}Obs{col 27}Mean{col 35}Std. err.{col 47}Std. dev.{col 59}[95% conf. interval]
+{hline 9}{c +}{hline 68}
+     Oui {c |}{res}{col 12}  9,917{col 22}-.8522396{col 34} .0280345{col 46} 2.791788{col 58}-.9071928{col 70}-.7972863
+  {txt}Jamais {c |}{res}{col 12}  1,708{col 22}-.5522424{col 34} .0655468{col 46} 2.708915{col 58}-.6808029{col 70}-.4236819
+{txt}{hline 9}{c +}{hline 68}
+Combined {c |}{res}{col 12} 11,625{col 22}-.8081626{col 34} .0257995{col 46} 2.781681{col 58}-.8587339{col 70}-.7575913
+{txt}{hline 9}{c +}{hline 68}
+    diff {c |}{res}{col 22}-.2999972{col 34} .0728235{col 58}-.4427435{col 70}-.1572509
+{txt}{hline 9}{c BT}{hline 68}
+    diff = mean({res}Oui{txt}) - mean({res}Jamais{txt})                               t = {res} -4.1195
+{txt}H0: diff = 0                                     Degrees of freedom = {res}   11623
+
+    {txt}Ha: diff < 0                 Ha: diff != 0                 Ha: diff > 0
+ Pr(T < t) = {res}0.0000         {txt}Pr(|T| > |t|) = {res}0.0000          {txt}Pr(T > t) = {res}1.0000
+{txt}
+{com}. ttest note, by(alcool)
+
+{txt}Two-sample t test with equal variances
+{hline 9}{c TT}{hline 68}
+   Group{col 10}{c |}{col 16}Obs{col 27}Mean{col 35}Std. err.{col 47}Std. dev.{col 59}[95% conf. interval]
+{hline 9}{c +}{hline 68}
+Moins de {c |}{res}{col 12} 11,305{col 22}-.8221973{col 34} .0261567{col 46} 2.781105{col 58}-.8734688{col 70}-.7709257
+ {txt}Plus de {c |}{res}{col 12}    320{col 22}-.3123438{col 34} .1543323{col 46}  2.76078{col 58}-.6159815{col 70}-.0087061
+{txt}{hline 9}{c +}{hline 68}
+Combined {c |}{res}{col 12} 11,625{col 22}-.8081626{col 34} .0257995{col 46} 2.781681{col 58}-.8587339{col 70}-.7575913
+{txt}{hline 9}{c +}{hline 68}
+    diff {c |}{res}{col 22}-.5098535{col 34}  .157622{col 58}-.8188191{col 70}-.2008878
+{txt}{hline 9}{c BT}{hline 68}
+    diff = mean({res}Moins de{txt}) - mean({res}Plus de{txt})                         t = {res} -3.2347
+{txt}H0: diff = 0                                     Degrees of freedom = {res}   11623
+
+    {txt}Ha: diff < 0                 Ha: diff != 0                 Ha: diff > 0
+ Pr(T < t) = {res}0.0006         {txt}Pr(|T| > |t|) = {res}0.0012          {txt}Pr(T > t) = {res}0.9994
+{txt}
+{com}. 
+. *==============================================================================
+. * SECTION 8 : RÉGRESSION LINÉAIRE
+. *==============================================================================
+. 
+. *8.1. Analyse univariée
+. regress note age
+
+{txt}      Source {c |}       SS           df       MS      Number of obs   ={res}    11,625
+{txt}{hline 13}{c +}{hline 34}   F(1, 11623)     = {res}     9.44
+{txt}       Model {c |} {res} 73.0223024         1  73.0223024   {txt}Prob > F        ={res}    0.0021
+{txt}    Residual {c |} {res}  89870.569    11,623   7.7321319   {txt}R-squared       ={res}    0.0008
+{txt}{hline 13}{c +}{hline 34}   Adj R-squared   ={res}    0.0007
+{txt}       Total {c |} {res} 89943.5913    11,624  7.73774874   {txt}Root MSE        =   {res} 2.7807
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}        note{col 14}{c |} Coefficient{col 26}  Std. err.{col 38}      t{col 46}   P>|t|{col 54}     [95% con{col 67}f. interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 9}age {c |}{col 14}{res}{space 2}-.0643526{col 26}{space 2} .0209405{col 37}{space 1}   -3.07{col 46}{space 3}0.002{col 54}{space 4}-.1053996{col 67}{space 3}-.0233056
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} .0399962{col 26}{space 2}  .277196{col 37}{space 1}    0.14{col 46}{space 3}0.885{col 54}{space 4}-.5033545{col 67}{space 3} .5833469
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}{txt}
+{com}. regress note activite
+
+{txt}      Source {c |}       SS           df       MS      Number of obs   ={res}    11,625
+{txt}{hline 13}{c +}{hline 34}   F(1, 11623)     = {res}  2667.98
+{txt}       Model {c |} {res} 16791.5741         1  16791.5741   {txt}Prob > F        ={res}    0.0000
+{txt}    Residual {c |} {res} 73152.0173    11,623  6.29372944   {txt}R-squared       ={res}    0.1867
+{txt}{hline 13}{c +}{hline 34}   Adj R-squared   ={res}    0.1866
+{txt}       Total {c |} {res} 89943.5913    11,624  7.73774874   {txt}Root MSE        =   {res} 2.5087
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}        note{col 14}{c |} Coefficient{col 26}  Std. err.{col 38}      t{col 46}   P>|t|{col 54}     [95% con{col 67}f. interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 4}activite {c |}{col 14}{res}{space 2}-.1413168{col 26}{space 2} .0027359{col 37}{space 1}  -51.65{col 46}{space 3}0.000{col 54}{space 4}-.1466796{col 67}{space 3}-.1359539
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} 2.518246{col 26}{space 2} .0684742{col 37}{space 1}   36.78{col 46}{space 3}0.000{col 54}{space 4} 2.384025{col 67}{space 3} 2.652467
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}{txt}
+{com}. regress note i.sexe
+
+{txt}      Source {c |}       SS           df       MS      Number of obs   ={res}    11,625
+{txt}{hline 13}{c +}{hline 34}   F(1, 11623)     = {res}   107.39
+{txt}       Model {c |} {res}  823.39389         1   823.39389   {txt}Prob > F        ={res}    0.0000
+{txt}    Residual {c |} {res} 89120.1975    11,623   7.6675727   {txt}R-squared       ={res}    0.0092
+{txt}{hline 13}{c +}{hline 34}   Adj R-squared   ={res}    0.0091
+{txt}       Total {c |} {res} 89943.5913    11,624  7.73774874   {txt}Root MSE        =   {res}  2.769
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}        note{col 14}{c |} Coefficient{col 26}  Std. err.{col 38}      t{col 46}   P>|t|{col 54}     [95% con{col 67}f. interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 8}sexe {c |}
+{space 6}fille  {c |}{col 14}{res}{space 2} .5323328{col 26}{space 2} .0513699{col 37}{space 1}   10.36{col 46}{space 3}0.000{col 54}{space 4} .4316393{col 67}{space 3} .6330264
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} -1.07046{col 26}{space 2}  .036059{col 37}{space 1}  -29.69{col 46}{space 3}0.000{col 54}{space 4}-1.141141{col 67}{space 3}-.9997779
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}{txt}
+{com}. regress note i.classe_age
+
+{txt}      Source {c |}       SS           df       MS      Number of obs   ={res}    11,625
+{txt}{hline 13}{c +}{hline 34}   F(1, 11623)     = {res}     3.47
+{txt}       Model {c |} {res} 26.8585618         1  26.8585618   {txt}Prob > F        ={res}    0.0624
+{txt}    Residual {c |} {res} 89916.7328    11,623  7.73610365   {txt}R-squared       ={res}    0.0003
+{txt}{hline 13}{c +}{hline 34}   Adj R-squared   ={res}    0.0002
+{txt}       Total {c |} {res} 89943.5913    11,624  7.73774874   {txt}Root MSE        =   {res} 2.7814
+
+{txt}{hline 16}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}           note{col 17}{c |} Coefficient{col 29}  Std. err.{col 41}      t{col 49}   P>|t|{col 57}     [95% con{col 70}f. interval]
+{hline 16}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 5}classe_age {c |}
+Plus de 13 ans  {c |}{col 17}{res}{space 2}-.1020908{col 29}{space 2} .0547907{col 40}{space 1}   -1.86{col 49}{space 3}0.062{col 57}{space 4}-.2094897{col 70}{space 3} .0053081
+{txt}{space 10}_cons {c |}{col 17}{res}{space 2}-.7399352{col 29}{space 2} .0447912{col 40}{space 1}  -16.52{col 49}{space 3}0.000{col 57}{space 4}-.8277334{col 70}{space 3}-.6521369
+{txt}{hline 16}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}{txt}
+{com}. regress note i.classe
+
+{txt}      Source {c |}       SS           df       MS      Number of obs   ={res}    11,625
+{txt}{hline 13}{c +}{hline 34}   F(3, 11621)     = {res}     1.70
+{txt}       Model {c |} {res} 39.3412321         3   13.113744   {txt}Prob > F        ={res}    0.1657
+{txt}    Residual {c |} {res} 89904.2501    11,621  7.73636091   {txt}R-squared       ={res}    0.0004
+{txt}{hline 13}{c +}{hline 34}   Adj R-squared   ={res}    0.0002
+{txt}       Total {c |} {res} 89943.5913    11,624  7.73774874   {txt}Root MSE        =   {res} 2.7814
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}        note{col 14}{c |} Coefficient{col 26}  Std. err.{col 38}      t{col 46}   P>|t|{col 54}     [95% con{col 67}f. interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 6}classe {c |}
+{space 2}Quatrième  {c |}{col 14}{res}{space 2} .0585729{col 26}{space 2} .0732915{col 37}{space 1}    0.80{col 46}{space 3}0.424{col 54}{space 4}-.0850908{col 67}{space 3} .2022366
+{txt}{space 2}Cinquième  {c |}{col 14}{res}{space 2}-.1018054{col 26}{space 2} .0736121{col 37}{space 1}   -1.38{col 46}{space 3}0.167{col 54}{space 4}-.2460974{col 67}{space 3} .0424866
+{txt}{space 4}Sixième  {c |}{col 14}{res}{space 2} .0063294{col 26}{space 2} .0732009{col 37}{space 1}    0.09{col 46}{space 3}0.931{col 54}{space 4}-.1371566{col 67}{space 3} .1498155
+{txt}{space 12} {c |}
+{space 7}_cons {c |}{col 14}{res}{space 2}-.7992647{col 26}{space 2} .0524239{col 37}{space 1}  -15.25{col 46}{space 3}0.000{col 54}{space 4}-.9020243{col 67}{space 3} -.696505
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}{txt}
+{com}. regress note i.niveau
+
+{txt}      Source {c |}       SS           df       MS      Number of obs   ={res}    11,625
+{txt}{hline 13}{c +}{hline 34}   F(2, 11622)     = {res}  1109.22
+{txt}       Model {c |} {res} 14416.7201         2  7208.36007   {txt}Prob > F        ={res}    0.0000
+{txt}    Residual {c |} {res} 75526.8712    11,622  6.49861222   {txt}R-squared       ={res}    0.1603
+{txt}{hline 13}{c +}{hline 34}   Adj R-squared   ={res}    0.1601
+{txt}       Total {c |} {res} 89943.5913    11,624  7.73774874   {txt}Root MSE        =   {res} 2.5492
+
+{txt}{hline 15}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}          note{col 16}{c |} Coefficient{col 28}  Std. err.{col 40}      t{col 48}   P>|t|{col 56}     [95% con{col 69}f. interval]
+{hline 15}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 8}niveau {c |}
+Intermédiaire  {c |}{col 16}{res}{space 2} -2.81447{col 28}{space 2} .0608634{col 39}{space 1}  -46.24{col 48}{space 3}0.000{col 56}{space 4}-2.933773{col 69}{space 3}-2.695168
+{txt}{space 5}Favorisé  {c |}{col 16}{res}{space 2}-2.632152{col 28}{space 2}  .074544{col 39}{space 1}  -35.31{col 48}{space 3}0.000{col 56}{space 4} -2.77827{col 69}{space 3}-2.486033
+{txt}{space 14} {c |}
+{space 9}_cons {c |}{col 16}{res}{space 2}  1.40153{col 28}{space 2} .0526204{col 39}{space 1}   26.63{col 48}{space 3}0.000{col 56}{space 4} 1.298385{col 69}{space 3} 1.504674
+{txt}{hline 15}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}{txt}
+{com}. regress note i.situation
+
+{txt}      Source {c |}       SS           df       MS      Number of obs   ={res}    11,625
+{txt}{hline 13}{c +}{hline 34}   F(2, 11622)     = {res}    49.63
+{txt}       Model {c |} {res} 761.642588         2  380.821294   {txt}Prob > F        ={res}    0.0000
+{txt}    Residual {c |} {res} 89181.9488    11,622  7.67354575   {txt}R-squared       ={res}    0.0085
+{txt}{hline 13}{c +}{hline 34}   Adj R-squared   ={res}    0.0083
+{txt}       Total {c |} {res} 89943.5913    11,624  7.73774874   {txt}Root MSE        =   {res} 2.7701
+
+{txt}{hline 15}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}          note{col 16}{c |} Coefficient{col 28}  Std. err.{col 40}      t{col 48}   P>|t|{col 56}     [95% con{col 69}f. interval]
+{hline 15}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 5}situation {c |}
+{space 2}Recompensée  {c |}{col 16}{res}{space 2} .3359715{col 28}{space 2} .0704622{col 39}{space 1}    4.77{col 48}{space 3}0.000{col 56}{space 4} .1978538{col 69}{space 3} .4740892
+{txt}Monoparentale  {c |}{col 16}{res}{space 2} .6088232{col 28}{space 2} .0630483{col 39}{space 1}    9.66{col 48}{space 3}0.000{col 56}{space 4}  .485238{col 69}{space 3} .7324084
+{txt}{space 14} {c |}
+{space 9}_cons {c |}{col 16}{res}{space 2}-1.005392{col 28}{space 2} .0331828{col 39}{space 1}  -30.30{col 48}{space 3}0.000{col 56}{space 4}-1.070436{col 69}{space 3}-.9403486
+{txt}{hline 15}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}{txt}
+{com}. regress note i.tabac
+
+{txt}      Source {c |}       SS           df       MS      Number of obs   ={res}    11,625
+{txt}{hline 13}{c +}{hline 34}   F(1, 11623)     = {res}     0.13
+{txt}       Model {c |} {res} .997990935         1  .997990935   {txt}Prob > F        ={res}    0.7195
+{txt}    Residual {c |} {res} 89942.5934    11,623   7.7383286   {txt}R-squared       ={res}    0.0000
+{txt}{hline 13}{c +}{hline 34}   Adj R-squared   ={res}   -0.0001
+{txt}       Total {c |} {res} 89943.5913    11,624  7.73774874   {txt}Root MSE        =   {res} 2.7818
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}        note{col 14}{c |} Coefficient{col 26}  Std. err.{col 38}      t{col 46}   P>|t|{col 54}     [95% con{col 67}f. interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 7}tabac {c |}
+{space 5}Fumeur  {c |}{col 14}{res}{space 2} .0381687{col 26}{space 2}  .106284{col 37}{space 1}    0.36{col 46}{space 3}0.720{col 54}{space 4}-.1701657{col 67}{space 3} .2465031
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2}-.8105627{col 26}{space 2}  .026652{col 37}{space 1}  -30.41{col 46}{space 3}0.000{col 54}{space 4}-.8628051{col 67}{space 3}-.7583203
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}{txt}
+{com}. regress note i.experience
+
+{txt}      Source {c |}       SS           df       MS      Number of obs   ={res}    11,625
+{txt}{hline 13}{c +}{hline 34}   F(1, 11623)     = {res}     0.07
+{txt}       Model {c |} {res}  .54361168         1   .54361168   {txt}Prob > F        ={res}    0.7910
+{txt}    Residual {c |} {res} 89943.0477    11,623   7.7383677   {txt}R-squared       ={res}    0.0000
+{txt}{hline 13}{c +}{hline 34}   Adj R-squared   ={res}   -0.0001
+{txt}       Total {c |} {res} 89943.5913    11,624  7.73774874   {txt}Root MSE        =   {res} 2.7818
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}        note{col 14}{c |} Coefficient{col 26}  Std. err.{col 38}      t{col 46}   P>|t|{col 54}     [95% con{col 67}f. interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 2}experience {c |}
+{space 5}Aucune  {c |}{col 14}{res}{space 2}-.0150587{col 26}{space 2} .0568156{col 37}{space 1}   -0.27{col 46}{space 3}0.791{col 54}{space 4}-.1264268{col 67}{space 3} .0963094
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2}-.7974822{col 26}{space 2} .0478483{col 37}{space 1}  -16.67{col 46}{space 3}0.000{col 54}{space 4}-.8912729{col 67}{space 3}-.7036916
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}{txt}
+{com}. regress note i.ivresse
+
+{txt}      Source {c |}       SS           df       MS      Number of obs   ={res}    11,625
+{txt}{hline 13}{c +}{hline 34}   F(1, 11623)     = {res}    16.97
+{txt}       Model {c |} {res} 131.132279         1  131.132279   {txt}Prob > F        ={res}    0.0000
+{txt}    Residual {c |} {res} 89812.4591    11,623  7.72713233   {txt}R-squared       ={res}    0.0015
+{txt}{hline 13}{c +}{hline 34}   Adj R-squared   ={res}    0.0014
+{txt}       Total {c |} {res} 89943.5913    11,624  7.73774874   {txt}Root MSE        =   {res} 2.7798
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}        note{col 14}{c |} Coefficient{col 26}  Std. err.{col 38}      t{col 46}   P>|t|{col 54}     [95% con{col 67}f. interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 5}ivresse {c |}
+{space 5}Jamais  {c |}{col 14}{res}{space 2} .2999972{col 26}{space 2} .0728235{col 37}{space 1}    4.12{col 46}{space 3}0.000{col 54}{space 4} .1572509{col 67}{space 3} .4427435
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2}-.8522396{col 26}{space 2} .0279138{col 37}{space 1}  -30.53{col 46}{space 3}0.000{col 54}{space 4}-.9069553{col 67}{space 3}-.7975238
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}{txt}
+{com}. regress note i.alcool
+
+{txt}      Source {c |}       SS           df       MS      Number of obs   ={res}    11,625
+{txt}{hline 13}{c +}{hline 34}   F(1, 11623)     = {res}    10.46
+{txt}       Model {c |} {res} 80.8943727         1  80.8943727   {txt}Prob > F        ={res}    0.0012
+{txt}    Residual {c |} {res}  89862.697    11,623  7.73145461   {txt}R-squared       ={res}    0.0009
+{txt}{hline 13}{c +}{hline 34}   Adj R-squared   ={res}    0.0008
+{txt}       Total {c |} {res} 89943.5913    11,624  7.73774874   {txt}Root MSE        =   {res} 2.7805
+
+{txt}{hline 19}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}              note{col 20}{c |} Coefficient{col 32}  Std. err.{col 44}      t{col 52}   P>|t|{col 60}     [95% con{col 73}f. interval]
+{hline 19}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 12}alcool {c |}
+Plus de 10 usages  {c |}{col 20}{res}{space 2} .5098535{col 32}{space 2}  .157622{col 43}{space 1}    3.23{col 52}{space 3}0.001{col 60}{space 4} .2008878{col 73}{space 3} .8188191
+{txt}{space 13}_cons {c |}{col 20}{res}{space 2}-.8221973{col 32}{space 2} .0261514{col 43}{space 1}  -31.44{col 52}{space 3}0.000{col 60}{space 4}-.8734584{col 73}{space 3}-.7709361
+{txt}{hline 19}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}{txt}
+{com}. 
+. *8.2. Analyse multivariée
+. regress note age activite i.sexe i.niveau i.situation i.tabac i.experience i.ivresse i.alcool
+
+{txt}      Source {c |}       SS           df       MS      Number of obs   ={res}    11,625
+{txt}{hline 13}{c +}{hline 34}   F(11, 11613)    = {res}   310.46
+{txt}       Model {c |} {res} 20439.3038        11  1858.11853   {txt}Prob > F        ={res}    0.0000
+{txt}    Residual {c |} {res} 69504.2875    11,613  5.98504155   {txt}R-squared       ={res}    0.2272
+{txt}{hline 13}{c +}{hline 34}   Adj R-squared   ={res}    0.2265
+{txt}       Total {c |} {res} 89943.5913    11,624  7.73774874   {txt}Root MSE        =   {res} 2.4464
+
+{txt}{hline 19}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}              note{col 20}{c |} Coefficient{col 32}  Std. err.{col 44}      t{col 52}   P>|t|{col 60}     [95% con{col 73}f. interval]
+{hline 19}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 15}age {c |}{col 20}{res}{space 2} -.096101{col 32}{space 2} .0196276{col 43}{space 1}   -4.90{col 52}{space 3}0.000{col 60}{space 4}-.1345745{col 73}{space 3}-.0576276
+{txt}{space 10}activite {c |}{col 20}{res}{space 2}-.0956319{col 32}{space 2} .0032884{col 43}{space 1}  -29.08{col 52}{space 3}0.000{col 60}{space 4}-.1020778{col 73}{space 3} -.089186
+{txt}{space 18} {c |}
+{space 14}sexe {c |}
+{space 12}fille  {c |}{col 20}{res}{space 2} .3322076{col 32}{space 2} .0461011{col 43}{space 1}    7.21{col 52}{space 3}0.000{col 60}{space 4} .2418417{col 73}{space 3} .4225734
+{txt}{space 18} {c |}
+{space 12}niveau {c |}
+{space 4}Intermédiaire  {c |}{col 20}{res}{space 2}-1.627849{col 32}{space 2} .0724489{col 43}{space 1}  -22.47{col 52}{space 3}0.000{col 60}{space 4}-1.769861{col 73}{space 3}-1.485837
+{txt}{space 9}Favorisé  {c |}{col 20}{res}{space 2}-1.465037{col 32}{space 2} .0826942{col 43}{space 1}  -17.72{col 52}{space 3}0.000{col 60}{space 4}-1.627132{col 73}{space 3}-1.302943
+{txt}{space 18} {c |}
+{space 9}situation {c |}
+{space 6}Recompensée  {c |}{col 20}{res}{space 2} .0150934{col 32}{space 2} .0626373{col 43}{space 1}    0.24{col 52}{space 3}0.810{col 60}{space 4}-.1076863{col 73}{space 3} .1378731
+{txt}{space 4}Monoparentale  {c |}{col 20}{res}{space 2} .0561479{col 32}{space 2} .0571377{col 43}{space 1}    0.98{col 52}{space 3}0.326{col 60}{space 4}-.0558517{col 73}{space 3} .1681474
+{txt}{space 18} {c |}
+{space 13}tabac {c |}
+{space 11}Fumeur  {c |}{col 20}{res}{space 2} .1119015{col 32}{space 2} .0956207{col 43}{space 1}    1.17{col 52}{space 3}0.242{col 60}{space 4}-.0755312{col 73}{space 3} .2993342
+{txt}{space 18} {c |}
+{space 8}experience {c |}
+{space 11}Aucune  {c |}{col 20}{res}{space 2}-.0026354{col 32}{space 2} .0519084{col 43}{space 1}   -0.05{col 52}{space 3}0.960{col 60}{space 4}-.1043846{col 73}{space 3} .0991139
+{txt}{space 18} {c |}
+{space 11}ivresse {c |}
+{space 11}Jamais  {c |}{col 20}{res}{space 2}  .052399{col 32}{space 2} .0673753{col 43}{space 1}    0.78{col 52}{space 3}0.437{col 60}{space 4}-.0796679{col 73}{space 3} .1844659
+{txt}{space 18} {c |}
+{space 12}alcool {c |}
+Plus de 10 usages  {c |}{col 20}{res}{space 2} .5010013{col 32}{space 2} .1410412{col 43}{space 1}    3.55{col 52}{space 3}0.000{col 60}{space 4} .2245368{col 73}{space 3} .7774658
+{txt}{space 13}_cons {c |}{col 20}{res}{space 2} 3.770216{col 32}{space 2} .2645122{col 43}{space 1}   14.25{col 52}{space 3}0.000{col 60}{space 4} 3.251727{col 73}{space 3} 4.288704
+{txt}{hline 19}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}{txt}
+{com}. stepwise, pr(0.10): regress note age activite i.sexe i.niveau i.situation i.tabac i.experience i.ivresse i.alcool
+{res}{txt}note: {bf:1b.sexe} omitted because of estimability.
+note: {bf:1b.niveau} omitted because of estimability.
+note: {bf:1b.situation} omitted because of estimability.
+note: {bf:1b.tabac} omitted because of estimability.
+note: {bf:1b.experience} omitted because of estimability.
+note: {bf:1b.ivresse} omitted because of estimability.
+note: {bf:0b.alcool} omitted because of estimability.
+
+{p2colset 0 23 32 2}{...}
+Wald test, begin with full model:
+{p2col:p = {res:0.9595} >= 0.1000,}removing {res:2.experience}{p_end}
+{p2col:p = {res:0.8099} >= 0.1000,}removing {res:2.situation}{p_end}
+{p2col:p = {res:0.4339} >= 0.1000,}removing {res:2.ivresse}{p_end}
+{p2col:p = {res:0.3472} >= 0.1000,}removing {res:3.situation}{p_end}
+{p2col:p = {res:0.2344} >= 0.1000,}removing {res:2.tabac}{p_end}
+{p2colset 0 12 32 2}{...}
+{p2colreset}{...}
+
+      Source {c |}       SS           df       MS      Number of obs   ={res}    11,625
+{txt}{hline 13}{c +}{hline 34}   F(6, 11618)     = {res}   568.78
+{txt}       Model {c |} {res}  20421.529         6  3403.58816   {txt}Prob > F        ={res}    0.0000
+{txt}    Residual {c |} {res} 69522.0624    11,618  5.98399573   {txt}R-squared       ={res}    0.2270
+{txt}{hline 13}{c +}{hline 34}   Adj R-squared   ={res}    0.2266
+{txt}       Total {c |} {res} 89943.5913    11,624  7.73774874   {txt}Root MSE        =   {res} 2.4462
+
+{txt}{hline 19}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}              note{col 20}{c |} Coefficient{col 32}  Std. err.{col 44}      t{col 52}   P>|t|{col 60}     [95% con{col 73}f. interval]
+{hline 19}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 15}age {c |}{col 20}{res}{space 2}-.0886514{col 32}{space 2} .0186481{col 43}{space 1}   -4.75{col 52}{space 3}0.000{col 60}{space 4}-.1252047{col 73}{space 3} -.052098
+{txt}{space 10}activite {c |}{col 20}{res}{space 2}-.0955218{col 32}{space 2} .0032872{col 43}{space 1}  -29.06{col 52}{space 3}0.000{col 60}{space 4}-.1019652{col 73}{space 3}-.0890784
+{txt}{space 18} {c |}
+{space 14}sexe {c |}
+{space 12}fille  {c |}{col 20}{res}{space 2} .3305153{col 32}{space 2} .0460103{col 43}{space 1}    7.18{col 52}{space 3}0.000{col 60}{space 4} .2403273{col 73}{space 3} .4207033
+{txt}{space 18} {c |}
+{space 12}niveau {c |}
+{space 4}Intermédiaire  {c |}{col 20}{res}{space 2}-1.647447{col 32}{space 2}  .070692{col 43}{space 1}  -23.30{col 52}{space 3}0.000{col 60}{space 4}-1.786015{col 73}{space 3}-1.508878
+{txt}{space 9}Favorisé  {c |}{col 20}{res}{space 2}-1.479653{col 32}{space 2} .0817089{col 43}{space 1}  -18.11{col 52}{space 3}0.000{col 60}{space 4}-1.639817{col 73}{space 3} -1.31949
+{txt}{space 18} {c |}
+{space 12}alcool {c |}
+Plus de 10 usages  {c |}{col 20}{res}{space 2} .5100509{col 32}{space 2} .1408729{col 43}{space 1}    3.62{col 52}{space 3}0.000{col 60}{space 4} .2339164{col 73}{space 3} .7861855
+{txt}{space 13}_cons {c |}{col 20}{res}{space 2} 3.713006{col 32}{space 2} .2567013{col 43}{space 1}   14.46{col 52}{space 3}0.000{col 60}{space 4} 3.209828{col 73}{space 3} 4.216184
+{txt}{hline 19}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+
+{com}. estat ic
+
+{txt}Akaike's information criterion and Bayesian information criterion
+
+{hline 13}{c TT}{hline 63}
+       Model {c |}          N   ll(null)  ll(model)      df        AIC        BIC
+{hline 13}{c +}{hline 63}
+{ralign 12:.}{col 14}{c |}{res}{col 16}    11,625{col 28}-28387.68{col 39}-26890.74{col 50}     7{col 58} 53795.47{col 69}    53847
+{txt}{hline 13}{c BT}{hline 63}
+{p 0 6 0 77}Note: BIC uses N = number of observations. See {helpb bic_note:{bind:[R] BIC note}}.{p_end}
+
+{com}. 
+. *==============================================================================
+. * SECTION 9 : PROGRAMMATION
+. *==============================================================================
+. 
+. *9.1. Instruction if
+. 
+. *9.1.1 à 9.1.5
+. count if age < 15
+  {res}9,653
+{txt}
+{com}. count if age < 15 & situation == 1 & niveau == 1
+  {res}774
+{txt}
+{com}. count if age == 15 & (ivresse == 1 | alcool == 2)
+  {res}1,382
+{txt}
+{com}. count if age < 15 & (niveau == 2 | niveau == 3) & activite > 20
+  {res}6,180
+{txt}
+{com}. count if sexe == 1 & age >= 15 & activite > 12 & (niveau == 1 | niveau == 2) & (note1 > 13 | note2 > 13)
+  {res}655
+{txt}
+{com}. 
+. *9.1.6
+. tab sexe if age > 15, col nofreq
+{err}option {bf:col} not allowed
+{txt}{search r(198), local:r(198);}
+
+end of do-file
+
+{search r(198), local:r(198);}
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. *7.1.3. Niveau social selon sexe
+. tab niveau sexe, chi2
+
+ {txt}Niveau social {c |}
+des parents de {c |}    Sexe de l'élève
+       l'élève {c |}    garçon      fille {c |}     Total
+{hline 15}{c +}{hline 22}{c +}{hline 10}
+    Défavorisé {c |}{res}     1,168      1,181 {txt}{c |}{res}     2,349 
+{txt} Intermédiaire {c |}{res}     3,560      3,396 {txt}{c |}{res}     6,956 
+{txt}      Favorisé {c |}{res}     1,178      1,155 {txt}{c |}{res}     2,333 
+{txt}{hline 15}{c +}{hline 22}{c +}{hline 10}
+         Total {c |}{res}     5,906      5,732 {txt}{c |}{res}    11,638 
+
+{txt}          Pearson chi2({res}2{txt}) = {res}  1.5642  {txt} Pr = {res}0.457
+{txt}
+{com}. 
+. *7.1.4. Tests Chi2 avec progression
+. tab sexe progression, chi2 col nofreq
+
+           {txt}{c |}    Evolution de la
+           {c |}   moyenne entre les
+   Sexe de {c |}      deux annees
+   l'élève {c |} A progres  A regress {c |}     Total
+{hline 11}{c +}{hline 22}{c +}{hline 10}
+    garçon {c |}{res}     53.57      44.81 {txt}{c |}{res}     50.75 
+{txt}     fille {c |}{res}     46.43      55.19 {txt}{c |}{res}     49.25 
+{txt}{hline 11}{c +}{hline 22}{c +}{hline 10}
+     Total {c |}{res}    100.00     100.00 {txt}{c |}{res}    100.00 
+
+{txt}          Pearson chi2({res}1{txt}) = {res} 77.9803  {txt} Pr = {res}0.000
+{txt}
+{com}. tab niveau progression, chi2 col nofreq
+
+               {txt}{c |}    Evolution de la
+ Niveau social {c |}   moyenne entre les
+des parents de {c |}      deux annees
+       l'élève {c |} A progres  A regress {c |}     Total
+{hline 15}{c +}{hline 22}{c +}{hline 10}
+    Défavorisé {c |}{res}     10.49      40.61 {txt}{c |}{res}     20.18 
+{txt} Intermédiaire {c |}{res}     67.59      43.28 {txt}{c |}{res}     59.77 
+{txt}      Favorisé {c |}{res}     21.92      16.10 {txt}{c |}{res}     20.05 
+{txt}{hline 15}{c +}{hline 22}{c +}{hline 10}
+         Total {c |}{res}    100.00     100.00 {txt}{c |}{res}    100.00 
+
+{txt}          Pearson chi2({res}2{txt}) = {res} 1.4e+03  {txt} Pr = {res}0.000
+{txt}
+{com}. tab situation progression, chi2 col nofreq
+
+              {txt}{c |}    Evolution de la
+    Situation {c |}   moyenne entre les
+familliale de {c |}      deux annees
+      l'élève {c |} A progres  A regress {c |}     Total
+{hline 14}{c +}{hline 22}{c +}{hline 10}
+    Nucléaire {c |}{res}     62.26      55.09 {txt}{c |}{res}     59.95 
+{txt}  Recompensée {c |}{res}     16.60      18.08 {txt}{c |}{res}     17.07 
+{txt}Monoparentale {c |}{res}     21.15      26.84 {txt}{c |}{res}     22.98 
+{txt}{hline 14}{c +}{hline 22}{c +}{hline 10}
+        Total {c |}{res}    100.00     100.00 {txt}{c |}{res}    100.00 
+
+{txt}          Pearson chi2({res}2{txt}) = {res} 60.8418  {txt} Pr = {res}0.000
+{txt}
+{com}. tab tabac progression, chi2 col nofreq
+
+ {txt}Tabagisme {c |}    Evolution de la
+ quotidien {c |}   moyenne entre les
+        de {c |}      deux annees
+   l'élève {c |} A progres  A regress {c |}     Total
+{hline 11}{c +}{hline 22}{c +}{hline 10}
+Non fumeur {c |}{res}     93.82      93.48 {txt}{c |}{res}     93.71 
+{txt}    Fumeur {c |}{res}      6.18       6.52 {txt}{c |}{res}      6.29 
+{txt}{hline 11}{c +}{hline 22}{c +}{hline 10}
+     Total {c |}{res}    100.00     100.00 {txt}{c |}{res}    100.00 
+
+{txt}          Pearson chi2({res}1{txt}) = {res}  0.4769  {txt} Pr = {res}0.490
+{txt}
+{com}. tab experience progression, chi2 col nofreq
+
+ {txt}Expérimen {c |}
+tation des {c |}
+  boissons {c |}    Evolution de la
+ alcoolisé {c |}   moyenne entre les
+    es par {c |}      deux annees
+   l'élève {c |} A progres  A regress {c |}     Total
+{hline 11}{c +}{hline 22}{c +}{hline 10}
+       Oui {c |}{res}     29.13      28.97 {txt}{c |}{res}     29.08 
+{txt}    Aucune {c |}{res}     70.87      71.03 {txt}{c |}{res}     70.92 
+{txt}{hline 11}{c +}{hline 22}{c +}{hline 10}
+     Total {c |}{res}    100.00     100.00 {txt}{c |}{res}    100.00 
+
+{txt}          Pearson chi2({res}1{txt}) = {res}  0.0296  {txt} Pr = {res}0.863
+{txt}
+{com}. tab ivresse progression, chi2 col nofreq
+
+   {txt}L'élève {c |}
+    a t-il {c |}
+      déjà {c |}    Evolution de la
+  été ivre {c |}   moyenne entre les
+  au cours {c |}      deux annees
+de sa vie? {c |} A progres  A regress {c |}     Total
+{hline 11}{c +}{hline 22}{c +}{hline 10}
+       Oui {c |}{res}     86.10      83.66 {txt}{c |}{res}     85.32 
+{txt}    Jamais {c |}{res}     13.90      16.34 {txt}{c |}{res}     14.68 
+{txt}{hline 11}{c +}{hline 22}{c +}{hline 10}
+     Total {c |}{res}    100.00     100.00 {txt}{c |}{res}    100.00 
+
+{txt}          Pearson chi2({res}1{txt}) = {res} 12.1036  {txt} Pr = {res}0.001
+{txt}
+{com}. tab alcool progression, chi2 col nofreq
+
+ {txt}Fréquence d'usage {c |}
+      d'alcool par {c |}    Evolution de la
+   l'élève le mois {c |}   moyenne entre les
+         précédent {c |}      deux annees
+         l'enquête {c |} A progres  A regress {c |}     Total
+{hline 19}{c +}{hline 22}{c +}{hline 10}
+Moins de 10 usages {c |}{res}     97.52      96.69 {txt}{c |}{res}     97.25 
+{txt} Plus de 10 usages {c |}{res}      2.48       3.31 {txt}{c |}{res}      2.75 
+{txt}{hline 19}{c +}{hline 22}{c +}{hline 10}
+             Total {c |}{res}    100.00     100.00 {txt}{c |}{res}    100.00 
+
+{txt}          Pearson chi2({res}1{txt}) = {res}  6.5099  {txt} Pr = {res}0.011
+{txt}
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. *9.1.7
+. summarize age if sexe == 2, detail
+
+             {txt}Age de l'élève en année révolue
+{hline 61}
+      Percentiles      Smallest
+ 1%    {res}       11             10
+{txt} 5%    {res}       11             10
+{txt}10%    {res}       12             11       {txt}Obs         {res}      5,732
+{txt}25%    {res}       12             11       {txt}Sum of wgt. {res}      5,732
+
+{txt}50%    {res}       13                      {txt}Mean          {res} 13.17359
+                        {txt}Largest       Std. dev.     {res} 1.222019
+{txt}75%    {res}       14             16
+{txt}90%    {res}       15             16       {txt}Variance      {res} 1.493331
+{txt}95%    {res}       15             16       {txt}Skewness      {res}-.0143245
+{txt}99%    {res}       15             16       {txt}Kurtosis      {res} 2.045256
+{txt}
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. *9.1.8
+. tab niveau situation if ivresse == 2, col nofreq
+
+ {txt}Niveau social {c |}     Situation familliale de
+des parents de {c |}             l'élève
+       l'élève {c |} Nucléaire  Recompens  Monoparen {c |}     Total
+{hline 15}{c +}{hline 33}{c +}{hline 10}
+    Défavorisé {c |}{res}     20.24      42.21      47.89 {txt}{c |}{res}     30.72 
+{txt} Intermédiaire {c |}{res}     59.02      44.48      35.73 {txt}{c |}{res}     50.91 
+{txt}      Favorisé {c |}{res}     20.74      13.31      16.38 {txt}{c |}{res}     18.37 
+{txt}{hline 15}{c +}{hline 33}{c +}{hline 10}
+         Total {c |}{res}    100.00     100.00     100.00 {txt}{c |}{res}    100.00 
+{txt}
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. *9.1.9
+. tabstat activite if sexe == 2 & age < 15 & note2 > 15, by(niveau) statistics(n mean sd)
+
+{txt}Summary for variables: activite
+Group variable: niveau (Niveau social des parents de l'élève)
+
+{ralign 13:niveau} {...}
+{c |}         N      Mean        SD
+{hline 14}{c +}{hline 30}
+{ralign 13:Défavorisé} {...}
+{c |}{...}
+ {res}       13  28.77546  2.570418
+{txt}{ralign 13:Intermédiaire} {...}
+{c |}{...}
+ {res}      421   28.7297   2.93574
+{txt}{ralign 13:Favorisé} {...}
+{c |}{...}
+ {res}      149  28.94488  2.982388
+{txt}{hline 14}{c +}{hline 30}
+{ralign 13:Total} {...}
+{c |}{...}
+ {res}      583  28.78571   2.93708
+{txt}{hline 14}{c BT}{hline 30}
+
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. *9.1.10
+. graph box note2 if alcool == 1, over(situation) ///
+>     title("Note selon situation familiale (<10 usages alcool)") ///
+>     subtitle("Collegiens scolarises en France Metropolitaine") ///
+>     note("Source : Auteurs, 2026")
+{res}{txt}
+{com}. graph export "C:\Users\hp\Documents\STATA\Graphiques\boxplot_note2_situation_alcool.png", replace
+{txt}{p 0 4 2}
+(file {bf}
+C:\Users\hp\Documents\STATA\Graphiques\boxplot_note2_situation_alcool.png{rm}
+not found)
+{p_end}
+{p 0 4 2}
+file {bf}
+C:\Users\hp\Documents\STATA\Graphiques\boxplot_note2_situation_alcool.png{rm}
+saved as
+PNG
+format
+{p_end}
+
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. *9.2. Boucle foreach
+. foreach var in activite note1 note2 {c -(}
+{txt}  2{com}.     gen `var'_futur = `var' + 2
+{txt}  3{com}.     label variable `var'_futur "`var' dans 2 ans (+2)"
+{txt}  4{com}. {c )-}
+{txt}(13 missing values generated)
+
+{com}. 
+. *9.3. Boucle forvalues
+. forvalues i = 2/6 {c -(}
+{txt}  2{com}.     gen activite_ecole`i' = activite / `i'
+{txt}  3{com}.     label variable activite_ecole`i' "Heures de sport ecole `i' (÷`i')"
+{txt}  4{com}. {c )-}
+{txt}
+{com}. 
+. *9.4. Combinaison levelsof + foreach + if
+. levelsof situation, local(situations)
+{res}{txt}1 2 3
+
+{com}. foreach sit of local situations {c -(}
+{txt}  2{com}.     display _newline "═══ Situation : `sit' ═══"
+{txt}  3{com}.     oneway activite niveau if situation == `sit', tabulate
+{txt}  4{com}. 
+{err}unexpected end of file
+{txt}{search r(612), local:r(612);}
+
+end of do-file
+
+{search r(612), local:r(612);}
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. *9.2. Boucle foreach
+. foreach var in activite note1 note2 {c -(}
+{txt}  2{com}.     gen `var'_futur = `var' + 2
+{txt}  3{com}.     label variable `var'_futur "`var' dans 2 ans (+2)"
+{txt}  4{com}. {c )-}
+{err}variable {bf}activite_futur{sf} already defined
+{txt}{search r(110), local:r(110);}
+
+end of do-file
+
+{search r(110), local:r(110);}
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. *9.4. Combinaison levelsof + foreach + if
+. levelsof situation, local(situations)
+{res}{txt}1 2 3
+
+{com}. foreach sit of local situations {c -(}
+{txt}  2{com}.     display _newline "═══ Situation : `sit' ═══"
+{txt}  3{com}.     oneway activite niveau if situation == `sit', tabulate
+{txt}  4{com}. {c )-}
+
+═══ Situation : 1 ═══
+
+     {txt}Niveau {c |}
+ social des {c |} Summary of Nombre d'heure de sport
+ parents de {c |}    par mois effectué par l'élève
+    l'élève {c |}        Mean   Std. dev.       Freq.
+{hline 12}{c +}{hline 36}
+  Défavoris {c |}  {res} 13.821686   6.9975252         940
+  {txt}Intermédi {c |}  {res}  25.96665   6.9531901       4,591
+  {txt} Favorisé {c |}  {res} 25.732169   6.9683288       1,446
+{txt}{hline 12}{c +}{hline 36}
+      Total {c |}  {res} 24.281781   8.0936651       6,977
+
+                        {txt}Analysis of variance
+    Source              SS         df      MS            F     Prob > F
+{hline 72}
+Between groups     {res} 118923.464      2   59461.7322   1226.68     0.0000
+{txt} Within groups     {res} 338056.264   6974   48.4737975
+{txt}{hline 72}
+    Total          {res} 456979.728   6976   65.5074152
+
+{txt}Bartlett's equal-variances test: chi2({res}2{txt}) = {res}  0.0659{txt}    Prob>chi2 = {res}0.968
+
+═══ Situation : 2 ═══
+
+     {txt}Niveau {c |}
+ social des {c |} Summary of Nombre d'heure de sport
+ parents de {c |}    par mois effectué par l'élève
+    l'élève {c |}        Mean   Std. dev.       Freq.
+{hline 12}{c +}{hline 36}
+  Défavoris {c |}  {res} 13.544008   6.5779367         496
+  {txt}Intermédi {c |}  {res} 26.000859   7.1572298       1,191
+  {txt} Favorisé {c |}  {res} 25.800234   6.8621515         300
+{txt}{hline 12}{c +}{hline 36}
+      Total {c |}  {res} 22.861057   8.8014404       1,987
+
+                        {txt}Analysis of variance
+    Source              SS         df      MS            F     Prob > F
+{hline 72}
+Between groups     {res} 57389.3961      2    28694.698    590.22     0.0000
+{txt} Within groups     {res} 96456.7943   1984   48.6173358
+{txt}{hline 72}
+    Total          {res}  153846.19   1986   77.4653526
+
+{txt}Bartlett's equal-variances test: chi2({res}2{txt}) = {res}  5.0346{txt}    Prob>chi2 = {res}0.081
+
+═══ Situation : 3 ═══
+
+     {txt}Niveau {c |}
+ social des {c |} Summary of Nombre d'heure de sport
+ parents de {c |}    par mois effectué par l'élève
+    l'élève {c |}        Mean   Std. dev.       Freq.
+{hline 12}{c +}{hline 36}
+  Défavoris {c |}  {res} 14.110598   6.7410444         913
+  {txt}Intermédi {c |}  {res}   26.2184   7.0846197       1,174
+  {txt} Favorisé {c |}  {res} 26.343711   7.3258869         587
+{txt}{hline 12}{c +}{hline 36}
+      Total {c |}  {res} 22.111868   9.0830717       2,674
+
+                        {txt}Analysis of variance
+    Source              SS         df      MS            F     Prob > F
+{hline 72}
+Between groups     {res} 88760.7125      2   44380.3562    899.61     0.0000
+{txt} Within groups     {res} 131767.646   2671   49.3327016
+{txt}{hline 72}
+    Total          {res} 220528.359   2673   82.5021918
+
+{txt}Bartlett's equal-variances test: chi2({res}2{txt}) = {res}  5.3072{txt}    Prob>chi2 = {res}0.070
+{txt}
+{com}. 
+{txt}end of do-file
+
+{com}. do "C:\Users\hp\AppData\Local\Temp\STD3624_000000.tmp"
+{txt}
+{com}. *==============================================================================
+. * SAUVEGARDE FINALE
+. *==============================================================================
+. 
+. save "BaseConcat.dta", replace
+{txt}{p 0 4 2}
+file {bf}
+BaseConcat.dta{rm}
+saved
+{p_end}
+
+{com}. export excel using "C:\Users\hp\Documents\STATA\Resultats\BaseConcat_Final.xlsx", replace firstrow(variables)
+{res}{txt}file {bf:C:\Users\hp\Documents\STATA\Resultats\BaseConcat_Final.xlsx} saved
+
+{com}. 
+. log close
+      {txt}name:  {res}<unnamed>
+       {txt}log:  {res}C:\Users\hp\Documents\STATA\Resultats_TD.smcl
+  {txt}log type:  {res}smcl
+ {txt}closed on:  {res}16 Feb 2026, 02:18:04
+{txt}{.-}
+{smcl}
+{txt}{sf}{ul off}
